@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-28T21:31",
+ "gegenereerd": "2026-11-28T21:45",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2239,8 +2239,8 @@
     "instagram": "https://www.instagram.com/reel/DgTAruzBYaj/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2256,6 +2256,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-11-28T19:01+01:00"
+    },
+    "instagram": {
+     "views": 2,
+     "reach": 1,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2293,6 +2303,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 2,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -22135,11 +22156,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-26T19:02:45",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-11-26T20:31:48",
    "soort": "info",
    "tekst": "2026-11-26-3 ook als story geplaatst"
@@ -22439,6 +22455,11 @@
    "t": "2026-11-28T20:32:07",
    "soort": "info",
    "tekst": "2026-11-28-2 online op instagram: Psalm 112:7"
+  },
+  {
+   "t": "2026-11-28T21:45:46",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -22647,7 +22668,7 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-11-28T12:02"
+   "ok": "2026-11-28T21:31"
   },
   "nieuws": {
    "ok": "2026-11-28T17:01",
@@ -22812,8 +22833,8 @@
  "weken": {
   "deze": {
    "posts": 34,
-   "reach": 402,
-   "views": 444,
+   "reach": 403,
+   "views": 446,
    "likes": 9,
    "comments": 0,
    "saves": 0,
