@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:46:02",
+ "updated": "2026-11-29T22:05:19",
  "agents": {
   "verskiezer": {
    "t": "2026-11-29T09:02:32",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-11-29T20:31:56",
-   "task": "Postte Johannes 14:18 op instagram",
+   "t": "2026-11-29T22:05:19",
+   "task": "Postte Psalm 127:2 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 4,
-  "posts_total": 110,
+  "posts_today": 5,
+  "posts_total": 111,
   "reach_7d": 457,
   "best_time": "17:45",
-  "next_post": "2026-11-29T22:00:00"
+  "next_post": "2026-11-30T04:00:00"
  },
  "learned": "Na de eerste week met cijfers vertelt de Analist hier wat werkt.",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "22:05",
+   "msg": "2026-11-29-4 online op instagram: Psalm 127:2"
+  },
+  {
+   "t": "22:05",
+   "msg": "2026-11-29-4 ook als story geplaatst"
+  },
   {
    "t": "21:46",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "14:35",
    "msg": "Dagelijkse run (zelfstandig): 5 posts voor 30 nov en 5 voor 1 dec gecontroleerd; reserveverzen voor 1 dec inge"
-  },
-  {
-   "t": "14:33",
-   "msg": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); Actions vult muziek aan"
-  },
-  {
-   "t": "14:23",
-   "msg": "Snel leren: strategie bijgewerkt met de cijfers van gisteren"
   }
  ],
  "lampen": [
