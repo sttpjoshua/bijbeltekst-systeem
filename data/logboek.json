@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-11-15T17:46:51",
-  "soort": "info",
-  "tekst": "2026-11-15-5 overgeslagen: daglimiet bereikt"
- },
- {
   "t": "2026-11-15T18:01:04",
   "soort": "info",
   "tekst": "2026-11-15-5 overgeslagen: daglimiet bereikt"
@@ -2543,5 +2538,12 @@
   "t": "2026-11-29T14:35:07",
   "soort": "info",
   "tekst": "Dagelijkse run (zelfstandig): 5 posts voor 30 nov en 5 voor 1 dec gecontroleerd; reserveverzen voor 1 dec ingevuld, dubbel reservevers bij 30 nov (Psalm 119:50) vervangen door Jesaja 54:10"
+ },
+ {
+  "t": "2026-11-29T17:01:42",
+  "soort": "fout",
+  "tekst": "Nieuws (politiek, NOS): \"Wekdienst 29/11: Verkiezingen in Spanje • Klassieker Ajax-Feyenoord\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+  "code": "nieuws_voorstel",
+  "post": "n112907010"
  }
 ]
