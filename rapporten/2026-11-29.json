@@ -1,0 +1,696 @@
+{
+ "datum": "2026-11-29",
+ "aantal_metingen": 36,
+ "dimensies": {
+  "huisstijl": {
+   "avond": {
+    "n": 1,
+    "gem": 0.74,
+    "oordeel": "weinig data",
+    "oud": 0.35,
+    "nieuw": 0.35
+   },
+   "zand": {
+    "n": 6,
+    "gem": 1.56,
+    "oordeel": "waarschijnlijk beter",
+    "oud": 1.0,
+    "nieuw": 1.06
+   },
+   "salie": {
+    "n": 2,
+    "gem": 1.55,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "zonsopgang": {
+    "n": 1,
+    "gem": 0.69,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "hemelsblauw": {
+    "n": 2,
+    "gem": 0.86,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "paars": {
+    "n": 2,
+    "gem": 0.74,
+    "oordeel": "weinig data",
+    "oud": 0.6,
+    "nieuw": 0.6
+   },
+   "roze": {
+    "n": 2,
+    "gem": 1.93,
+    "oordeel": "weinig data",
+    "oud": 0.6,
+    "nieuw": 0.6
+   },
+   "bosgroen": {
+    "n": 1,
+    "gem": 1.92,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "mint": {
+    "n": 2,
+    "gem": 1.18,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "perzik": {
+    "n": 3,
+    "gem": 1.59,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "postit": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.3,
+    "nieuw": 1.3
+   },
+   "papier_rood": {
+    "n": 2,
+    "gem": 1.03,
+    "oordeel": "weinig data",
+    "oud": 1.3,
+    "nieuw": 1.3
+   },
+   "papier_groen": {
+    "n": 3,
+    "gem": 0.89,
+    "oordeel": "weinig data",
+    "oud": 1.3,
+    "nieuw": 1.3
+   },
+   "papier_blauw": {
+    "n": 2,
+    "gem": 1.06,
+    "oordeel": "weinig data",
+    "oud": 1.3,
+    "nieuw": 1.3
+   },
+   "schaduw_rood": {
+    "n": 5,
+    "gem": 0.62,
+    "oordeel": "waarschijnlijk slechter",
+    "oud": 0.96,
+    "nieuw": 0.9
+   },
+   "schaduw_groen": {
+    "n": 1,
+    "gem": 1.28,
+    "oordeel": "weinig data",
+    "oud": 1.3,
+    "nieuw": 1.3
+   },
+   "schaduw_blauw": {
+    "n": 1,
+    "gem": 0.87,
+    "oordeel": "weinig data",
+    "oud": 1.3,
+    "nieuw": 1.3
+   }
+  },
+  "thema": {
+   "troost": {
+    "n": 6,
+    "gem": 2.05,
+    "oordeel": "waarschijnlijk beter",
+    "oud": 1.0,
+    "nieuw": 1.06
+   },
+   "moed": {
+    "n": 5,
+    "gem": 1.56,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.18,
+    "nieuw": 1.24
+   },
+   "liefde": {
+    "n": 3,
+    "gem": 1.17,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "hoop": {
+    "n": 4,
+    "gem": 0.95,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "vertrouwen": {
+    "n": 1,
+    "gem": 2.19,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "wijsheid": {
+    "n": 2,
+    "gem": 0.18,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "humor_herkenbaar": {
+    "n": 7,
+    "gem": 1.0,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 0.899,
+    "nieuw": 0.959
+   },
+   "dankbaarheid": {
+    "n": 1,
+    "gem": 0.27,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "identiteit": {
+    "n": 2,
+    "gem": 1.79,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "vrede_rust": {
+    "n": 5,
+    "gem": 0.7,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 0.827,
+    "nieuw": 0.835
+   }
+  },
+  "hook_stijl": {
+   "vraag": {
+    "n": 7,
+    "gem": 1.09,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.04,
+    "nieuw": 1.06
+   },
+   "herkenning": {
+    "n": 12,
+    "gem": 1.34,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.197,
+    "nieuw": 1.255
+   },
+   "uitdaging": {
+    "n": 7,
+    "gem": 1.03,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.01,
+    "nieuw": 1.017
+   },
+   "rustig": {
+    "n": 3,
+    "gem": 1.22,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "geen": {
+    "n": 7,
+    "gem": 1.07,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.044,
+    "nieuw": 1.046
+   }
+  },
+  "formaat": {
+   "video": {
+    "n": 36,
+    "gem": 1.17,
+    "oordeel": "waarschijnlijk beter",
+    "oud": 1.11,
+    "nieuw": 1.152
+   },
+   "carrousel": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   }
+  },
+  "uitleg_op_beeld": {
+   "True": {
+    "n": 11,
+    "gem": 0.81,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 0.849,
+    "nieuw": 0.861
+   },
+   "False": {
+    "n": 25,
+    "gem": 1.42,
+    "oordeel": "waarschijnlijk beter",
+    "oud": 1.252,
+    "nieuw": 1.312
+   }
+  },
+  "achtergrondbron": {
+   "verloop": {
+    "n": 22,
+    "gem": 1.18,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.099,
+    "nieuw": 1.156
+   },
+   "beeld": {
+    "n": 14,
+    "gem": 1.15,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.099,
+    "nieuw": 1.114
+   }
+  },
+  "boekgroep": {
+   "psalmen": {
+    "n": 7,
+    "gem": 1.35,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.198,
+    "nieuw": 1.223
+   },
+   "spreuken": {
+    "n": 4,
+    "gem": 0.23,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "wijsheid": {
+    "n": 2,
+    "gem": 0.18,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "profeten": {
+    "n": 3,
+    "gem": 0.67,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "evangelien": {
+    "n": 4,
+    "gem": 1.87,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "brieven": {
+    "n": 15,
+    "gem": 1.39,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.295,
+    "nieuw": 1.307
+   }
+  },
+  "lengte": {
+   "kort": {
+    "n": 11,
+    "gem": 1.32,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.004,
+    "nieuw": 1.064
+   },
+   "middel": {
+    "n": 19,
+    "gem": 1.04,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.01,
+    "nieuw": 1.036
+   },
+   "lang": {
+    "n": 5,
+    "gem": 1.34,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.179,
+    "nieuw": 1.189
+   }
+  },
+  "bron": {
+   "bekend": {
+    "n": 33,
+    "gem": 1.18,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.075,
+    "nieuw": 1.135
+   },
+   "ontdekking": {
+    "n": 2,
+    "gem": 1.02,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   }
+  },
+  "vraag_onderaan": {
+   "True": {
+    "n": 20,
+    "gem": 1.1,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.03,
+    "nieuw": 1.081
+   },
+   "False": {
+    "n": 15,
+    "gem": 1.27,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.106,
+    "nieuw": 1.166
+   }
+  },
+  "reel_stijl": {
+   "klassiek": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "kinetisch": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "beeld": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "situatie": {
+    "n": 17,
+    "gem": 1.07,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.032,
+    "nieuw": 1.054
+   },
+   "markeren": {
+    "n": 17,
+    "gem": 1.22,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.125,
+    "nieuw": 1.179
+   }
+  },
+  "carrousel_stijl": {
+   "standaard": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "markeren": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   }
+  },
+  "reel_kleur": {
+   "abrikoos": {
+    "n": 3,
+    "gem": 1.11,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "mint": {
+    "n": 3,
+    "gem": 1.39,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "hemel": {
+    "n": 6,
+    "gem": 1.36,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.198,
+    "nieuw": 1.216
+   },
+   "roze": {
+    "n": 3,
+    "gem": 1.14,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "goud": {
+    "n": 2,
+    "gem": 0.86,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   }
+  },
+  "markeer_achtergrond": {
+   "kleur": {
+    "n": 2,
+    "gem": 1.58,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "papier": {
+    "n": 6,
+    "gem": 1.21,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.116,
+    "nieuw": 1.129
+   },
+   "schaduw": {
+    "n": 2,
+    "gem": 0.8,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "foto": {
+    "n": 2,
+    "gem": 0.41,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   }
+  },
+  "markeer_streep": {
+   "regel": {
+    "n": 4,
+    "gem": 0.99,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "woord": {
+    "n": 8,
+    "gem": 1.11,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 0.982,
+    "nieuw": 1.042
+   }
+  },
+  "markeer_opening": {
+   "vers": {
+    "n": 6,
+    "gem": 0.97,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.0,
+    "nieuw": 0.983
+   },
+   "sterk": {
+    "n": 6,
+    "gem": 1.17,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.086,
+    "nieuw": 1.103
+   }
+  },
+  "reel_plaatsing": {
+   "midden": {
+    "n": 11,
+    "gem": 1.16,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.094,
+    "nieuw": 1.115
+   },
+   "boven": {
+    "n": 6,
+    "gem": 0.9,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 0.932,
+    "nieuw": 0.94
+   }
+  },
+  "reel_scene": {
+   "natuur": {
+    "n": 4,
+    "gem": 0.87,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "dichtbij": {
+    "n": 6,
+    "gem": 1.08,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.025,
+    "nieuw": 1.046
+   },
+   "onderweg": {
+    "n": 7,
+    "gem": 1.17,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.083,
+    "nieuw": 1.11
+   }
+  },
+  "reel_haak": {
+   "geen": {
+    "n": 34,
+    "gem": 1.14,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.086,
+    "nieuw": 1.129
+   },
+   "vraag": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   }
+  },
+  "opening": {
+   "vers": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "stopper": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "verhaal": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   }
+  },
+  "hashtag_stijl": {
+   "mix": {
+    "n": 12,
+    "gem": 1.05,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.036,
+    "nieuw": 1.037
+   },
+   "zoekwoord": {
+    "n": 12,
+    "gem": 1.18,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.119,
+    "nieuw": 1.138
+   },
+   "zonder": {
+    "n": 10,
+    "gem": 1.21,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.049,
+    "nieuw": 1.109
+   }
+  },
+  "toon": {
+   "standaard": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "noor": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   }
+  },
+  "tijdslot": {
+   "04:00": {
+    "n": 3,
+    "gem": 1.23,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "12:15": {
+    "n": 7,
+    "gem": 0.68,
+    "oordeel": "waarschijnlijk slechter",
+    "oud": 0.721,
+    "nieuw": 0.781
+   },
+   "17:45": {
+    "n": 7,
+    "gem": 1.35,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.226,
+    "nieuw": 1.223
+   },
+   "19:00": {
+    "n": 0,
+    "gem": null,
+    "oordeel": "weinig data",
+    "oud": 1.0,
+    "nieuw": 1.0
+   },
+   "20:30": {
+    "n": 10,
+    "gem": 1.26,
+    "oordeel": "geen duidelijk verschil",
+    "oud": 1.233,
+    "nieuw": 1.188
+   },
+   "22:00": {
+    "n": 8,
+    "gem": 1.2,
+    "oordeel": "waarschijnlijk beter",
+    "oud": 1.068,
+    "nieuw": 1.128
+   }
+  }
+ }
+}
