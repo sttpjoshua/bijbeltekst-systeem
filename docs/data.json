@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-29T17:30",
+ "gegenereerd": "2026-11-29T17:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2045,7 +2045,7 @@
    "ref": "Kolossenzen 3:14",
    "tekst": "En boven dit alles doet aan de liefde, dewelke is de band der volmaaktheid.",
    "hook": "Voor iedereen die een relatie wil versterken.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "zonsopgang",
     "thema": "liefde",
@@ -2094,8 +2094,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-29-3-3.jpg"
    ],
    "thumb": "thumbs/2026-11-29-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/p/DgVSmRloJsV/",
+    "facebook": "https://www.facebook.com/1015160368352770_122136070388879910"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2126,11 +2132,14 @@
     "video_uitleg": "n.v.t."
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-11-29T17:46+01:00",
+    "facebook": "2026-11-29T17:46+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-11-29T17:46+01:00"
   },
   {
    "id": "2026-11-29-2",
@@ -2185,8 +2194,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-29-2.mp4"
    ],
    "thumb": "thumbs/2026-11-29-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1201907419191521"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2217,11 +2230,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-11-29T17:46+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-11-29T17:46+01:00"
   },
   {
    "id": "2026-11-29-1",
@@ -23162,26 +23177,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-27T14:34:41",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gekoppeld in deze run (add_repo ontbrak); posts stonden al klaar, GitHub Actions vult muziek aan"
-  },
-  {
-   "t": "2026-11-27T14:34:41",
-   "soort": "info",
-   "tekst": "Dagelijkse run (zelfstandig): 5 posts voor 28 nov en 5 voor 29 nov gecontroleerd, reserveverzen voor 29 nov ingevuld"
-  },
-  {
-   "t": "2026-11-27T14:49:43",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 19 posts"
-  },
-  {
-   "t": "2026-11-27T14:53:13",
-   "soort": "info",
-   "tekst": "Snel leren: strategie bijgewerkt met de cijfers van gisteren"
-  },
-  {
    "t": "2026-11-27T17:46:51",
    "soort": "info",
    "tekst": "2026-11-27-3 ook als story geplaatst"
@@ -23464,6 +23459,26 @@
    "tekst": "Nieuws (politiek, NOS): \"Wekdienst 29/11: Verkiezingen in Spanje • Klassieker Ajax-Feyenoord\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n112907010"
+  },
+  {
+   "t": "2026-11-29T17:46:06",
+   "soort": "info",
+   "tekst": "2026-11-29-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-11-29T17:46:06",
+   "soort": "info",
+   "tekst": "2026-11-29-3 online op instagram: Kolossenzen 3:14"
+  },
+  {
+   "t": "2026-11-29T17:46:12",
+   "soort": "info",
+   "tekst": "2026-11-29-3 online op facebook: Kolossenzen 3:14"
+  },
+  {
+   "t": "2026-11-29T17:46:18",
+   "soort": "info",
+   "tekst": "2026-11-29-2 online op facebook: Johannes 14:18"
   }
  ],
  "recente_fouten": [
@@ -23608,9 +23623,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-11-29T12:16",
+   "ok": "2026-11-29T17:46",
    "laatst_ok": true,
-   "detail": "Psalm 94:19 geplaatst"
+   "detail": "Kolossenzen 3:14 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-11-29T14:22",
@@ -23642,9 +23657,9 @@
    "fout": "2026-11-29T17:01"
   },
   "facebook": {
-   "ok": "2026-11-29T12:17",
+   "ok": "2026-11-29T17:46",
    "laatst_ok": true,
-   "detail": "Psalm 127:2 geplaatst"
+   "detail": "Johannes 14:18 geplaatst"
   },
   "statistieken": {
    "ok": "2026-11-29T14:23",
@@ -23835,7 +23850,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 32,
+   "posts": 33,
    "reach": 435,
    "views": 486,
    "likes": 11,
@@ -24471,7 +24486,7 @@
   "tot": "2026-11-30",
   "dag": 14,
   "dagen": 14,
-  "online": 67,
+  "online": 68,
   "gemeten": 27
  },
  "voorraad": {
@@ -28277,8 +28292,8 @@
      },
      {
       "optie": "liefde",
-      "online": 0,
-      "gepland": 1,
+      "online": 1,
+      "gepland": 0,
       "n": 3,
       "gem": 1.17,
       "oordeel": "weinig data"
@@ -28358,37 +28373,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-11-29-3",
-    "ref": "Kolossenzen 3:14",
-    "datum": "2026-11-29",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "liefde",
-      "bron": "experiment"
-     }
-    ]
-   },
-   {
-    "id": "2026-11-29-2",
-    "ref": "Johannes 14:18",
-    "datum": "2026-11-29",
-    "tijdslot": "20:30",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "troost",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-11-30-1",
     "ref": "Psalm 130:6",
