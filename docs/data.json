@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-29T17:01",
+ "gegenereerd": "2026-11-29T17:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -23162,11 +23162,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-27T13:30:57",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-11-27T14:34:41",
    "soort": "info",
    "tekst": "Materiaal-repo niet gekoppeld in deze run (add_repo ontbrak); posts stonden al klaar, GitHub Actions vult muziek aan"
@@ -23462,6 +23457,13 @@
    "t": "2026-11-29T14:35:07",
    "soort": "info",
    "tekst": "Dagelijkse run (zelfstandig): 5 posts voor 30 nov en 5 voor 1 dec gecontroleerd; reserveverzen voor 1 dec ingevuld, dubbel reservevers bij 30 nov (Psalm 119:50) vervangen door Jesaja 54:10"
+  },
+  {
+   "t": "2026-11-29T17:01:42",
+   "soort": "fout",
+   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 29/11: Verkiezingen in Spanje • Klassieker Ajax-Feyenoord\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n112907010"
   }
  ],
  "recente_fouten": [
@@ -23471,6 +23473,13 @@
    "tekst": "Nieuws (politiek, NOS): \"Wekdienst 28/11: Partijcongres VVD • World Tour shorttrack in Shanghai\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n112807010"
+  },
+  {
+   "t": "2026-11-29T17:01:42",
+   "soort": "fout",
+   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 29/11: Verkiezingen in Spanje • Klassieker Ajax-Feyenoord\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n112907010"
   }
  ],
  "versen_totaal": 300,
@@ -23655,13 +23664,13 @@
   "whatsapp": {
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
-   "detail": "2 bericht(en) verstuurd",
-   "ok": "2026-11-28T22:03"
+   "detail": "1 bericht(en) verstuurd",
+   "ok": "2026-11-29T17:01"
   },
   "nieuws": {
-   "ok": "2026-11-29T12:01",
+   "ok": "2026-11-29T17:01",
    "laatst_ok": true,
-   "detail": "3 nieuwe aanleidingen, 0 voorstellen"
+   "detail": "6 nieuwe aanleidingen, 1 voorstellen"
   },
   "maken": {
    "ok": "2026-11-29T09:03",
@@ -27883,6 +27892,78 @@
   },
   "recent": [
    {
+    "id": "n112917015",
+    "t": "2026-11-29T14:51+01:00",
+    "bron": "NU.nl",
+    "kop": "Video | Vliegtuig breekt landing af vanwege zware aardbeving in Los Angeles",
+    "link": "https://www.nu.nl/332746/video/vliegtuig-breekt-landing-af-vanwege-zware-aardbeving-in-los-angeles.html",
+    "categorie": "zwaar",
+    "zwaar": true,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n112917014",
+    "t": "2026-11-29T16:01+01:00",
+    "bron": "NU.nl",
+    "kop": "Lichaam Franse minister na bijna vijftig jaar opgegraven, mogelijk geen zelfdoding",
+    "link": "https://www.nu.nl/buitenland/6418186/lichaam-franse-minister-na-bijna-vijftig-jaar-opgegraven-mogelijk-geen-zelfdoding.html",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n112917013",
+    "t": "2026-11-29T16:18+01:00",
+    "bron": "NU.nl",
+    "kop": "Zwitsers stemmen voor soepelere wapenhandel Europa, Oekraïne profiteert niet",
+    "link": "https://www.nu.nl/buitenland/6418188/zwitsers-stemmen-voor-soepelere-wapenhandel-europa-oekraine-profiteert-niet.html",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n112917012",
+    "t": "2026-11-29T09:11+01:00",
+    "bron": "NOS",
+    "kop": "Drie doden in Oekraïne bij luchtaanvallen, kind uit puin gered",
+    "link": "https://nos.nl/l/2641489",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n112917011",
+    "t": "2026-11-29T13:33+01:00",
+    "bron": "NOS",
+    "kop": "Washington Post: Iran gebruikte Starlink voor aanvallen in Midden-Oosten",
+    "link": "https://nos.nl/l/2641511",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n112917010",
+    "t": "2026-11-29T16:02+01:00",
+    "bron": "NOS",
+    "kop": "Gesprekken Eisenkot en Netanyahu over eenheidsregering lijken weinig op te leveren",
+    "link": "https://nos.nl/l/2641537",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
     "id": "n112912012",
     "t": "2026-11-29T06:37+01:00",
     "bron": "NOS",
@@ -27950,9 +28031,26 @@
     "link": "https://nos.nl/l/2641476",
     "categorie": "politiek",
     "zwaar": false,
-    "status": "schrijven",
+    "status": "voorstel",
     "post": null,
-    "opties": null
+    "opties": [
+     {
+      "vers_id": "Proverbs-1-7-7",
+      "ref": "Spreuken 1:7",
+      "tekst": "De vrees des HEEREN is het beginsel der wetenschap; de dwazen verachten wijsheid en tucht.",
+      "zin": "Terwijl de wereld zich richt op keuzes en spel, denk ik aan hoe ik zelf kies wat ik lees en volg.",
+      "kernwoord": "beginsel",
+      "betekenis": "Spreuken begint met deze sleutelzin. Echte wijsheid begint niet bij slim zijn, maar bij ontzag voor God. Wie God serieus neemt, leert de wereld beter begrijpen.",
+      "toepassing": "Begin je studie of werk vandaag met een kort gebed om wijsheid.",
+      "caption": "Terwijl de wereld zich richt op keuzes en spel, denk ik aan hoe ik zelf kies wat ik lees en volg.\n\n\"De vrees des HEEREN is het beginsel der wetenschap; de dwazen verachten wijsheid en tucht.\"\nSpreuken 1:7\n\nWijsheid begint bij ontzag voor God.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112907010-1-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112907010-1-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112907010-1-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112907010-1-4.jpg"
+      ]
+     }
+    ]
    },
    {
     "id": "n112817013",
@@ -28106,173 +28204,6 @@
     "link": "https://nos.nl/l/2641328",
     "categorie": "zwaar",
     "zwaar": true,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n112807012",
-    "t": "2026-11-28T02:11+01:00",
-    "bron": "NOS",
-    "kop": "Bewakers Artsen zonder Grenzen gedood in Gaza, Israël spreekt van Hamas-leden",
-    "link": "https://nos.nl/l/2641333",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n112807011",
-    "t": "2026-11-28T06:10+01:00",
-    "bron": "NOS",
-    "kop": "VVD kijkt vandaag naar Yesilgöz: welke petten kan een partijleider op?",
-    "link": "https://nos.nl/l/2641336",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n112807010",
-    "t": "2026-11-28T06:41+01:00",
-    "bron": "NOS",
-    "kop": "Wekdienst 28/11: Partijcongres VVD • World Tour shorttrack in Shanghai",
-    "link": "https://nos.nl/l/2641337",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "voorstel",
-    "post": null,
-    "opties": [
-     {
-      "vers_id": "Psalms-143-8-8",
-      "ref": "Psalm 143:8",
-      "tekst": "Doe mij Uw goedertierenheid in den morgenstond horen, want ik betrouw op U; maak mij bekend den weg, dien ik te gaan heb, want ik hef mijn ziel tot U op.",
-      "zin": "Gisteren was er weer een congres van een politieke partij, terwijl ik me concentreer op het ontvangen van goedertierenheid in deze nieuwe morgen.",
-      "kernwoord": "morgenstond",
-      "betekenis": "David begint zijn dag met een gebed: laat me 's ochtends al horen dat U van mij houdt, en laat me zien welke kant ik op moet.",
-      "toepassing": "Bid morgen bij het opstaan dit vers als eerste gebed van de dag.",
-      "caption": "Gisteren was er weer een congres van een politieke partij, terwijl ik me concentreer op het ontvangen van goedertierenheid in deze nieuwe morgen.\n\n\"Doe mij Uw goedertierenheid in den morgenstond horen, want ik betrouw op U; maak mij bekend den weg, dien ik te gaan heb, want ik hef mijn ziel tot U op.\"\nPsalm 143:8\n\nIk begin de dag liever met een vers dan met mijn telefoon. Het lukt niet altijd.",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-1-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-1-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-1-3.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-1-4.jpg"
-      ]
-     },
-     {
-      "vers_id": "Psalms-90-12-12",
-      "ref": "Psalm 90:12",
-      "tekst": "Leer ons alzo onze dagen tellen, dat wij een wijs hart bekomen.",
-      "zin": "De updates over het partijcongres en de sportevenementen doen me nadenken over hoe ik mijn eigen tijd en energie besteed.",
-      "kernwoord": "dagen",
-      "betekenis": "Mozes bidt dat we leren onze dagen te tellen. Niet uit angst, maar omdat het leven kostbaar is. Wie dat beseft, maakt wijzere keuzes.",
-      "toepassing": "Vraag jezelf vandaag af: waar wil ik deze dag echt aan besteden?",
-      "caption": "De updates over het partijcongres en de sportevenementen doen me nadenken over hoe ik mijn eigen tijd en energie besteed.\n\n\"Leer ons alzo onze dagen tellen, dat wij een wijs hart bekomen.\"\nPsalm 90:12\n\nMijn dagen zijn niet oneindig. Dat zet mijn to-do-lijst even in perspectief.",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-2-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-2-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-2-3.jpg"
-      ]
-     },
-     {
-      "vers_id": "Hebrews-4-9-9",
-      "ref": "Hebreeën 4:9",
-      "tekst": "Er blijft dan een rust over voor het volk Gods.",
-      "zin": "De partijcongressen zijn hard werk, maar ik hou me aan mijn belofte om te blijven piekeren en los te laten over wat ik kan beïnvloeden.",
-      "kernwoord": "rust",
-      "betekenis": "De schrijver van Hebreeën zegt dat Gods rust niet voorbij is. Er wacht een diepe rust voor wie bij God hoort, en daar mag je nu al iets van proeven.",
-      "toepassing": "Plan vandaag een rustmoment, en zie het als een voorproefje van Gods rust.",
-      "caption": "De partijcongressen zijn hard werk, maar ik hou me aan mijn belofte om te blijven piekeren en los te laten over wat ik kan beïnvloeden.\n\n\"Er blijft dan een rust over voor het volk Gods.\"\nHebreeën 4:9\n\nEr is rust voor jou.",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-3-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-3-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112807010-3-3.jpg"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "n112707014",
-    "t": "2026-11-27T05:03+01:00",
-    "bron": "NU.nl",
-    "kop": "Black Friday na 10 jaar: wat is er nog over van de echte gouden dealtjes?",
-    "link": "https://www.nu.nl/economie/6417896/black-friday-na-10-jaar-wat-is-er-nog-over-van-de-echte-gouden-dealtjes.html",
-    "categorie": "koopjes",
-    "zwaar": false,
-    "status": "verlopen",
-    "post": null,
-    "opties": [
-     {
-      "vers_id": "Philippians-4-19-19",
-      "ref": "Filippenzen 4:19",
-      "tekst": "Doch mijn God zal naar Zijn rijkdom vervullen al uw nooddruft, in heerlijkheid, door Christus Jezus.",
-      "zin": "Vandaag opnieuw op pad om te zoeken naar mooie kleine deals, dank Jezus voor de mogelijkheden om te delen.",
-      "kernwoord": "nooddruft",
-      "betekenis": "Paulus schrijft dit aan mensen die zelf ruimhartig gaven. Hij belooft niet dat je alles krijgt wat je wilt, maar dat God zorgt voor wat je nodig hebt, uit Zijn rijkdom.",
-      "toepassing": "Bedenk vandaag waar God al voor je gezorgd heeft, en zeg dank.",
-      "caption": "Vandaag opnieuw op pad om te zoeken naar mooie kleine deals, dank Jezus voor de mogelijkheden om te delen.\n\n\"Doch mijn God zal naar Zijn rijkdom vervullen al uw nooddruft, in heerlijkheid, door Christus Jezus.\"\nFilippenzen 4:19\n\nGod zorgt voor wat je nodig hebt.\n\nWat heb jij op dit moment echt nodig?",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-1-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-1-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-1-3.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-1-4.jpg"
-      ]
-     },
-     {
-      "vers_id": "Philippians-4-4-4",
-      "ref": "Filippenzen 4:4",
-      "tekst": "Verblijdt u in den Heere te allen tijd; wederom zeg ik: Verblijdt u.",
-      "zin": "Vandaag zie ik weer al die aanbiedingen en deals, maar ik probeer me te verblijden in wat ik al heb.",
-      "kernwoord": "Verblijdt",
-      "betekenis": "Paulus schreef dit vanuit de gevangenis. Zijn blijdschap hing dus niet af van zijn omstandigheden, maar van God. Hij herhaalt het zelfs, zo belangrijk vond hij het.",
-      "toepassing": "Zoek vandaag drie dingen waar je blij om kunt zijn, hoe klein ook.",
-      "caption": "Vandaag zie ik weer al die aanbiedingen en deals, maar ik probeer me te verblijden in wat ik al heb.\n\n\"Verblijdt u in den Heere te allen tijd; wederom zeg ik: Verblijdt u.\"\nFilippenzen 4:4\n\nWees altijd blij in de Heer.\n\nWaar ben jij vandaag blij om?",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-2-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-2-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-2-3.jpg"
-      ]
-     },
-     {
-      "vers_id": "Proverbs-20-14-14",
-      "ref": "Spreuken 20:14",
-      "tekst": "Het is kwaad, het is kwaad! zal de koper zeggen; maar als hij weggegaan is, dan zal hij zich beroemen.",
-      "zin": "Terwijl de advertenties roepen over de beste prijzen, voel ik die innerlijke strijd tussen koopjesjager en degene die weet dat 'kwaad, kwaad' mag zijn.",
-      "kernwoord": "koper",
-      "betekenis": "Spreuken beschrijft iets wat al duizenden jaren gebeurt: afdingen. Eerst zeggen dat het niets waard is, en daarna opscheppen over je goede deal. Eerlijkheid is ook bij handel belangrijk.",
-      "toepassing": "Wees vandaag eerlijk bij een aankoop of verkoop, ook als je er minder aan verdient.",
-      "caption": "Terwijl de advertenties roepen over de beste prijzen, voel ik die innerlijke strijd tussen koopjesjager en degene die weet dat 'kwaad, kwaad' mag zijn.\n\n\"Het is kwaad, het is kwaad! zal de koper zeggen; maar als hij weggegaan is, dan zal hij zich beroemen.\"\nSpreuken 20:14\n\nEerlijk zijn geldt ook als je iets koopt.\n\nWat was jouw beste koopje ooit?",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-3-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-3-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-3-3.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707014-3-4.jpg"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "n112707013",
-    "t": "2026-11-27T06:34+01:00",
-    "bron": "NU.nl",
-    "kop": "Explainer | Hij staat plots in de spotlight: wie is deze man achter Melania Trump?",
-    "link": "https://www.nu.nl/332668/video/hij-staat-plots-in-de-spotlight-wie-is-deze-man-achter-melania-trump.html",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n112707012",
-    "t": "2026-11-26T18:24+01:00",
-    "bron": "NOS",
-    "kop": "Meer kritische geluiden over VVD-leider Yesilgöz, maar niet uit fractie en kabinet",
-    "link": "https://nos.nl/l/2641140",
-    "categorie": "politiek",
-    "zwaar": false,
     "status": "overgeslagen",
     "post": null,
     "opties": null

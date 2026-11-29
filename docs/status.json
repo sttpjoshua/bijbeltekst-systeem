@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:01:37",
+ "updated": "2026-11-29T17:15:40",
  "agents": {
   "verskiezer": {
    "t": "2026-11-29T09:02:32",
@@ -22,8 +22,8 @@
    "state": "done"
   },
   "controller": {
-   "t": "2026-11-28T12:02:33",
-   "task": "Nieuws (politiek, NOS): \"Wekdienst 28/11: Partijcongres VVD • World To",
+   "t": "2026-11-29T17:01:42",
+   "task": "Nieuws (politiek, NOS): \"Wekdienst 29/11: Verkiezingen in Spanje • Kla",
    "state": "error"
   },
   "analist": {
@@ -56,6 +56,10 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "17:01",
+   "msg": "Nieuws (politiek, NOS): \"Wekdienst 29/11: Verkiezingen in Spanje • Klassieker Ajax-Feyenoord\". Voorstel in de "
+  },
   {
    "t": "14:35",
    "msg": "Dagelijkse run (zelfstandig): 5 posts voor 30 nov en 5 voor 1 dec gecontroleerd; reserveverzen voor 1 dec inge"
@@ -99,10 +103,6 @@
   {
    "t": "09:02",
    "msg": "Nieuw tijdslot om te testen: 19:00 (tussen 17:45 en 20:30, die allebei boven gemiddeld scoren)"
-  },
-  {
-   "t": "09:02",
-   "msg": "Experiment deze week: thema"
   }
  ],
  "lampen": [
