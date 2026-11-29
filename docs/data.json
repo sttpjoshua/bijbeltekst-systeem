@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-29T10:03",
+ "gegenereerd": "2026-11-29T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1756,7 +1756,7 @@
    "ref": "Psalm 94:19",
    "tekst": "Als mijn gedachten binnen in mij vermenigvuldigd werden, hebben Uw vertroostingen mijn ziel verkwikt.",
    "hook": "Even tussendoor. Dit vers wilde ik met je delen.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "zand",
     "thema": "troost",
@@ -1804,8 +1804,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-29-5.mp4"
    ],
    "thumb": "thumbs/2026-11-29-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgUs02oz4QE/",
+    "facebook": "https://www.facebook.com/1949184956491262"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1836,11 +1842,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-11-29T12:16+01:00",
+    "facebook": "2026-11-29T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-11-29T12:16+01:00"
   },
   {
    "id": "2026-11-29-4",
@@ -1898,8 +1907,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-29-4-4.jpg"
    ],
    "thumb": "thumbs/2026-11-29-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1015160368352770_122136047840879910"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1930,11 +1943,13 @@
     "video_uitleg": "n.v.t."
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-11-29T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-11-29T12:17+01:00"
   },
   {
    "id": "2026-11-29-3",
@@ -22704,30 +22719,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-27T05:01:10",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-11-27T09:03:23",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-11-29 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-11-27T12:01:23",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Definitieve uitslag verkiezingen Nieuw-Zeeland: geen meerderheid voor links of rechts\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n112707010"
-  },
-  {
-   "t": "2026-11-27T12:01:24",
-   "soort": "fout",
-   "tekst": "Nieuws (koopjes, NU.nl): \"Black Friday na 10 jaar: wat is er nog over van de echte gouden dealtjes?\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n112707014"
-  },
-  {
    "t": "2026-11-27T12:15:49",
    "soort": "info",
    "tekst": "2026-11-27-2 online op facebook: Jesaja 43:1"
@@ -23008,23 +22999,29 @@
    "t": "2026-11-29T09:03:28",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-01 (teksten uit de tekstbank)."
+  },
+  {
+   "t": "2026-11-29T12:16:53",
+   "soort": "info",
+   "tekst": "2026-11-29-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-11-29T12:16:53",
+   "soort": "info",
+   "tekst": "2026-11-29-5 online op instagram: Psalm 94:19"
+  },
+  {
+   "t": "2026-11-29T12:17:02",
+   "soort": "info",
+   "tekst": "2026-11-29-5 online op facebook: Psalm 94:19"
+  },
+  {
+   "t": "2026-11-29T12:17:11",
+   "soort": "info",
+   "tekst": "2026-11-29-4 online op facebook: Psalm 127:2"
   }
  ],
  "recente_fouten": [
-  {
-   "t": "2026-11-27T12:01:23",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Definitieve uitslag verkiezingen Nieuw-Zeeland: geen meerderheid voor links of rechts\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n112707010"
-  },
-  {
-   "t": "2026-11-27T12:01:24",
-   "soort": "fout",
-   "tekst": "Nieuws (koopjes, NU.nl): \"Black Friday na 10 jaar: wat is er nog over van de echte gouden dealtjes?\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n112707014"
-  },
   {
    "t": "2026-11-28T12:02:33",
    "soort": "fout",
@@ -23159,9 +23156,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-11-29T04:02",
+   "ok": "2026-11-29T12:16",
    "laatst_ok": true,
-   "detail": "Jesaja 40:3 geplaatst"
+   "detail": "Psalm 94:19 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-11-28T13:58",
@@ -23190,12 +23187,12 @@
    "ok": "2026-11-20T08:01",
    "laatst_ok": false,
    "detail": "400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18646160734043579' does not exist, cannot be loaded due to missing permissions, or does not s",
-   "fout": "2026-11-29T10:01"
+   "fout": "2026-11-29T12:01"
   },
   "facebook": {
-   "ok": "2026-11-29T04:02",
+   "ok": "2026-11-29T12:17",
    "laatst_ok": true,
-   "detail": "Jesaja 40:3 geplaatst"
+   "detail": "Psalm 127:2 geplaatst"
   },
   "statistieken": {
    "ok": "2026-11-28T13:58",
@@ -23219,7 +23216,7 @@
    "ok": "2026-11-28T22:03"
   },
   "nieuws": {
-   "ok": "2026-11-29T07:01",
+   "ok": "2026-11-29T12:01",
    "laatst_ok": true,
    "detail": "3 nieuwe aanleidingen, 0 voorstellen"
   },
@@ -23380,7 +23377,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 31,
+   "posts": 32,
    "reach": 409,
    "views": 459,
    "likes": 11,
@@ -24010,7 +24007,7 @@
   "tot": "2026-11-30",
   "dag": 14,
   "dagen": 14,
-  "online": 66,
+  "online": 67,
   "gemeten": 24
  },
  "voorraad": {
@@ -27431,6 +27428,42 @@
   },
   "recent": [
    {
+    "id": "n112912012",
+    "t": "2026-11-29T06:37+01:00",
+    "bron": "NOS",
+    "kop": "Wekdienst 29/11: Verkiezingen in Spanje • Klassieker Feyenoord-Ajax",
+    "link": "https://nos.nl/l/2641476",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n112912011",
+    "t": "2026-11-29T09:03+01:00",
+    "bron": "NOS",
+    "kop": "Spanje naar de stembus: valt na acht jaar het doek voor premier Sánchez?",
+    "link": "https://nos.nl/l/2641487",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n112912010",
+    "t": "2026-11-29T09:11+01:00",
+    "bron": "NOS",
+    "kop": "Twee doden in Oekraïne bij luchtaanvallen, kind uit puin gered",
+    "link": "https://nos.nl/l/2641489",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
     "id": "n112907012",
     "t": "2026-11-28T17:52+01:00",
     "bron": "NOS",
@@ -27788,90 +27821,6 @@
     "status": "overgeslagen",
     "post": null,
     "opties": null
-   },
-   {
-    "id": "n112707011",
-    "t": "2026-11-26T20:23+01:00",
-    "bron": "NOS",
-    "kop": "Israëlische minister Katz voert druk op en dreigt met nieuw offensief in Gaza",
-    "link": "https://nos.nl/l/2641153",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n112707010",
-    "t": "2026-11-27T04:31+01:00",
-    "bron": "NOS",
-    "kop": "Definitieve uitslag verkiezingen Nieuw-Zeeland: geen meerderheid voor links of rechts",
-    "link": "https://nos.nl/l/2641181",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "verlopen",
-    "post": null,
-    "opties": [
-     {
-      "vers_id": "Proverbs-16-32-32",
-      "ref": "Spreuken 16:32",
-      "tekst": "De lankmoedige is beter dan de sterke; en die heerst over zijn geest, dan die een stad inneemt.",
-      "zin": "De uitslag laat zien dat vaak geduld en lankmoedige overleg beter is dan een snelle overwinning.",
-      "kernwoord": "lankmoedige",
-      "betekenis": "Kracht zit niet in spierballen of overwinningen. Spreuken zegt: wie geduld heeft en zijn eigen boosheid kan beheersen, is echt sterk.",
-      "toepassing": "Kies vandaag bij een ergernis bewust voor rust in plaats van een snelle reactie.",
-      "caption": "De uitslag laat zien dat vaak geduld en lankmoedige overleg beter is dan een snelle overwinning.\n\n\"De lankmoedige is beter dan de sterke; en die heerst over zijn geest, dan die een stad inneemt.\"\nSpreuken 16:32\n\nGeduld is sterker dan kracht.\n\nWaar kost zelfbeheersing jou de meeste moeite?",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-1-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-1-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-1-3.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-1-4.jpg"
-      ]
-     },
-     {
-      "vers_id": "Hebrews-4-9-9",
-      "ref": "Hebreeën 4:9",
-      "tekst": "Er blijft dan een rust over voor het volk Gods.",
-      "zin": "De verkiezingen zijn nog steeds niet duidelijk, net als soms de weg die ik moet gaan in mijn leven.",
-      "kernwoord": "rust",
-      "betekenis": "De schrijver van Hebreeën zegt dat Gods rust niet voorbij is. Er wacht een diepe rust voor wie bij God hoort, en daar mag je nu al iets van proeven.",
-      "toepassing": "Plan vandaag een rustmoment, en zie het als een voorproefje van Gods rust.",
-      "caption": "De verkiezingen zijn nog steeds niet duidelijk, net als soms de weg die ik moet gaan in mijn leven.\n\n\"Er blijft dan een rust over voor het volk Gods.\"\nHebreeën 4:9\n\nEr is rust voor jou.\n\nWat geeft jou echte rust?",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-2-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-2-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-2-3.jpg"
-      ]
-     },
-     {
-      "vers_id": "Psalms-127-2-2",
-      "ref": "Psalm 127:2",
-      "tekst": "Het is tevergeefs, dat gijlieden vroeg opstaat, laat opblijft, eet brood der smarten; het is alzo, dat Hij het Zijn beminden als in den slaap geeft.",
-      "zin": "De uitslag is er, maar geen partij heeft een duidelijke winst. Alsof we allemaal een nachtje hebben liggen draaien.",
-      "kernwoord": "slaap",
-      "betekenis": "De dichter zegt dat je met eindeloos zwoegen niet verder komt. God zorgt voor je, ook terwijl je slaapt. Rust is geen tijdverspilling, het is vertrouwen.",
-      "toepassing": "Ga vanavond op tijd naar bed en vertrouw de rest aan God toe.",
-      "caption": "De uitslag is er, maar geen partij heeft een duidelijke winst. Alsof we allemaal een nachtje hebben liggen draaien.\n\n\"Het is tevergeefs, dat gijlieden vroeg opstaat, laat opblijft, eet brood der smarten; het is alzo, dat Hij het Zijn beminden als in den slaap geeft.\"\nPsalm 127:2\n\nHij geeft het de zijnen slapende. Ik moet dat nog leren geloven.\n\nWat mag jij vandaag laten liggen?",
-      "media": [
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-3-1.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-3-2.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-3-3.jpg",
-       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n112707010-3-4.jpg"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "n112617012",
-    "t": "2026-11-26T14:15+01:00",
-    "bron": "NOS",
-    "kop": "Twee Irakezen opgepakt in Duitsland voor voorbereiden terroristische aanslagen",
-    "link": "https://nos.nl/l/2641105",
-    "categorie": "zwaar",
-    "zwaar": true,
-    "status": "verlopen",
-    "post": null,
-    "opties": null
    }
   ]
  },
@@ -27926,8 +27875,8 @@
     "opties": [
      {
       "optie": "troost",
-      "online": 0,
-      "gepland": 6,
+      "online": 1,
+      "gepland": 5,
       "n": 4,
       "gem": 2.17,
       "oordeel": "weinig data"
@@ -28024,19 +27973,6 @@
   ],
   "komend": [
    {
-    "id": "2026-11-29-5",
-    "ref": "Psalm 94:19",
-    "datum": "2026-11-29",
-    "tijdslot": "12:15",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "troost",
-      "bron": "experiment"
-     }
-    ]
-   },
-   {
     "id": "2026-11-29-3",
     "ref": "Kolossenzen 3:14",
     "datum": "2026-11-29",
@@ -28064,19 +28000,6 @@
       "dimensie": "reel_stijl",
       "optie": "markeren",
       "bron": "test markeren"
-     }
-    ]
-   },
-   {
-    "id": "2026-11-29-4",
-    "ref": "Psalm 127:2",
-    "datum": "2026-11-29",
-    "tijdslot": "22:00",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "vrede_rust",
-      "bron": "experiment"
      }
     ]
    },
@@ -28181,6 +28104,37 @@
     "ref": "Jesaja 41:10",
     "datum": "2026-12-01",
     "tijdslot": "17:45",
+    "tests": [
+     {
+      "dimensie": "thema",
+      "optie": "troost",
+      "bron": "experiment"
+     },
+     {
+      "dimensie": "reel_stijl",
+      "optie": "markeren",
+      "bron": "test markeren"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-01-3",
+    "ref": "Psalm 37:7",
+    "datum": "2026-12-01",
+    "tijdslot": "20:30",
+    "tests": [
+     {
+      "dimensie": "thema",
+      "optie": "vrede_rust",
+      "bron": "experiment"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-01-4",
+    "ref": "Psalm 86:5",
+    "datum": "2026-12-01",
+    "tijdslot": "22:00",
     "tests": [
      {
       "dimensie": "thema",
