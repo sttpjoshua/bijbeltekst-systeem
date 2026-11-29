@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:15:49",
+ "updated": "2026-11-29T20:31:56",
  "agents": {
   "verskiezer": {
    "t": "2026-11-29T09:02:32",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-11-29T17:46:18",
-   "task": "Postte Johannes 14:18 op facebook",
+   "t": "2026-11-29T20:31:56",
+   "task": "Postte Johannes 14:18 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 3,
-  "posts_total": 109,
+  "posts_today": 4,
+  "posts_total": 110,
   "reach_7d": 457,
   "best_time": "17:45",
-  "next_post": "2026-11-29T20:30:00"
+  "next_post": "2026-11-29T22:00:00"
  },
  "learned": "Na de eerste week met cijfers vertelt de Analist hier wat werkt.",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:31",
+   "msg": "2026-11-29-2 online op instagram: Johannes 14:18"
+  },
+  {
+   "t": "20:31",
+   "msg": "2026-11-29-2 ook als story geplaatst"
+  },
   {
    "t": "19:05",
    "msg": "Eerste-uurcijfers van 3 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "14:20",
    "msg": "Statistieken opgehaald voor 22 posts"
-  },
-  {
-   "t": "13:30",
-   "msg": "Eerste-uurcijfers van 3 posts vastgelegd"
-  },
-  {
-   "t": "12:17",
-   "msg": "2026-11-29-4 online op facebook: Psalm 127:2"
   }
  ],
  "lampen": [

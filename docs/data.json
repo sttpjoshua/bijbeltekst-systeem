@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-29T20:15",
+ "gegenereerd": "2026-11-29T20:31",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2198,7 +2198,7 @@
    "ref": "Johannes 14:18",
    "tekst": "Ik zal u geen wezen laten; Ik kom weder tot u.",
    "hook": "Voor iedereen die zich vandaag een beetje alleen voelt.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "perzik",
     "thema": "troost",
@@ -2246,10 +2246,12 @@
    ],
    "thumb": "thumbs/2026-11-29-2.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1201907419191521"
+    "facebook": "https://www.facebook.com/1201907419191521",
+    "instagram": "https://www.instagram.com/reel/DgVlfAOvgM8/"
    },
    "totaal": {
     "views": 0,
@@ -2312,7 +2314,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-11-29T17:46+01:00"
+    "facebook": "2026-11-29T17:46+01:00",
+    "instagram": "2026-11-29T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -23258,16 +23261,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-27T17:46:51",
-   "soort": "info",
-   "tekst": "2026-11-27-3 online op instagram: Psalm 145:18"
-  },
-  {
-   "t": "2026-11-27T17:47:04",
-   "soort": "info",
-   "tekst": "2026-11-27-1 online op facebook: Hebreeën 4:15"
-  },
-  {
    "t": "2026-11-27T19:04:12",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -23560,6 +23553,16 @@
    "t": "2026-11-29T19:05:26",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-11-29T20:31:56",
+   "soort": "info",
+   "tekst": "2026-11-29-2 ook als story geplaatst"
+  },
+  {
+   "t": "2026-11-29T20:31:56",
+   "soort": "info",
+   "tekst": "2026-11-29-2 online op instagram: Johannes 14:18"
   }
  ],
  "recente_fouten": [
@@ -23704,9 +23707,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-11-29T17:46",
+   "ok": "2026-11-29T20:31",
    "laatst_ok": true,
-   "detail": "Kolossenzen 3:14 geplaatst"
+   "detail": "Johannes 14:18 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-11-29T14:22",
@@ -23931,7 +23934,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
+   "posts": 34,
    "reach": 442,
    "views": 494,
    "likes": 11,
@@ -24567,7 +24570,7 @@
   "tot": "2026-11-30",
   "dag": 14,
   "dagen": 14,
-  "online": 68,
+  "online": 69,
   "gemeten": 27
  },
  "voorraad": {
@@ -28357,8 +28360,8 @@
     "opties": [
      {
       "optie": "troost",
-      "online": 1,
-      "gepland": 5,
+      "online": 2,
+      "gepland": 4,
       "n": 6,
       "gem": 2.05,
       "oordeel": "waarschijnlijk beter"
