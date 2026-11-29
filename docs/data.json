@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-29T21:30",
+ "gegenereerd": "2026-11-29T21:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2254,8 +2254,8 @@
     "instagram": "https://www.instagram.com/reel/DgVlfAOvgM8/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 13,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2271,6 +2271,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-11-29T19:02+01:00"
+    },
+    "instagram": {
+     "views": 13,
+     "reach": 9,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2309,6 +2319,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 13,
+      "reach": 9,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -23261,11 +23282,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-27T19:04:12",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-11-27T20:33:03",
    "soort": "info",
    "tekst": "2026-11-27-1 ook als story geplaatst"
@@ -23563,6 +23579,11 @@
    "t": "2026-11-29T20:31:56",
    "soort": "info",
    "tekst": "2026-11-29-2 online op instagram: Johannes 14:18"
+  },
+  {
+   "t": "2026-11-29T21:46:01",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -23764,7 +23785,7 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-11-29T17:01"
+   "ok": "2026-11-29T21:30"
   },
   "nieuws": {
    "ok": "2026-11-29T17:01",
@@ -23935,8 +23956,8 @@
  "weken": {
   "deze": {
    "posts": 34,
-   "reach": 442,
-   "views": 494,
+   "reach": 451,
+   "views": 507,
    "likes": 11,
    "comments": 0,
    "saves": 1,
