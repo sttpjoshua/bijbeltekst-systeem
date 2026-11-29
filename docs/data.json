@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-29T14:30",
+ "gegenereerd": "2026-11-29T14:35",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -876,7 +876,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Johannes 3:16",
    "caption": "Wat troost jou?\n\n\"Dit is mijn troost in mijn ellende, want Uw toezegging heeft mij levend gemaakt.\"\nPsalm 119:50\n\nGods beloften geven moed in moeilijke tijden.",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-01-5-1.jpg",
@@ -970,7 +970,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Johannes 13:34",
    "caption": "Voor iedereen die blijft rondlopen met schuldgevoel.\n\n\"Want Gij, HEERE! zijt goed, en gaarne vergevende, en van grote goedertierenheid allen, die U aanroepen.\"\nPsalm 86:5\n\nGod vergeeft graag.",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-01-4.mp4",
@@ -1062,7 +1062,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 150:6",
    "caption": "Vergelijk jij jezelf vaak met anderen?\n\n\"Zwijg den HEERE, en verbeid Hem; ontsteek u niet over dengene, wiens weg voorspoedig is; over een man, die listige aanslagen uitvoert.\"\nPsalm 37:7\n\nStil worden bij God geeft meer rust dan vergelijken.\n\nMet wie vergelijk jij jezelf weleens?",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-01-3-1.jpg",
@@ -1155,7 +1155,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 71:5",
    "caption": "Advent. De stad is druk en ik zoek de stilte.\n\n\"Vrees niet, want Ik ben met u; zijt niet verbaasd, want Ik ben uw God; Ik sterk u, ook help Ik u, ook ondersteun Ik u met de rechterhand Mijner gerechtigheid.\"\nJesaja 41:10\n\nEr staat niet dat het niet eng is. Er staat: Ik ben met je.",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-01-2.mp4",
@@ -1619,7 +1619,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": "Psalm 119:50",
+   "reserve_ref": "Jesaja 54:10",
    "caption": "Onderweg naar huis dacht ik aan dit vers.\n\n\"Vertrouw op den HEERE met uw ganse hart, en steun op uw verstand niet. Ken Hem in al uw wegen, en Hij zal uw paden recht maken.\"\nSpreuken 3:5-6\n\nIk wil altijd eerst het hele plan zien. Dit vers vraagt me eerst te vertrouwen.\n\nWat wil jij nog zelf regelen terwijl je het eigenlijk wilt loslaten?",
    "uitleg": "",
    "media": "docs/media/2026-11/2026-11-30-2.mp4",
@@ -23162,16 +23162,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-27T12:17:02",
-   "soort": "info",
-   "tekst": "2026-11-27-3 online op facebook: Psalm 145:18"
-  },
-  {
-   "t": "2026-11-27T13:15:45",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-11-27T13:30:57",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -23462,6 +23452,16 @@
    "t": "2026-11-29T14:23:21",
    "soort": "info",
    "tekst": "Snel leren: strategie bijgewerkt met de cijfers van gisteren"
+  },
+  {
+   "t": "2026-11-29T14:33:34",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); Actions vult muziek aan"
+  },
+  {
+   "t": "2026-11-29T14:35:07",
+   "soort": "info",
+   "tekst": "Dagelijkse run (zelfstandig): 5 posts voor 30 nov en 5 voor 1 dec gecontroleerd; reserveverzen voor 1 dec ingevuld, dubbel reservevers bij 30 nov (Psalm 119:50) vervangen door Jesaja 54:10"
   }
  ],
  "recente_fouten": [
@@ -23648,7 +23648,7 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-11-28T14:34",
+   "ok": "2026-11-29T14:35",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
