@@ -32,10 +32,10 @@
  "stories": true,
  "experiment": {
   "dims": [
-   "huisstijl"
+   "thema"
   ],
-  "van": "2026-11-22",
-  "tot": "2026-11-28"
+  "van": "2026-11-29",
+  "tot": "2026-12-05"
  },
  "verzen_uitsluiten": [
   "II_Corinthians-5-6-6",
@@ -52,8 +52,10 @@
  "verzen_later": {
   "I_John-3-1-1": "2026-12-12"
  },
- "extra_tijdsloten": [],
- "tijd_voorstel_laatst": "2026-11-15",
+ "extra_tijdsloten": [
+  "19:00"
+ ],
+ "tijd_voorstel_laatst": "2026-11-29",
  "situatie_openingszin": false,
  "leermodus_vorige": {
   "posts_per_dag": 5,
