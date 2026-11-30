@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:15:47",
+ "updated": "2026-11-30T15:21:54",
  "agents": {
   "verskiezer": {
    "t": "2026-11-30T09:03:46",
@@ -57,6 +57,22 @@
  ],
  "log": [
   {
+   "t": "15:20",
+   "msg": "Statistieken lezen werkt"
+  },
+  {
+   "t": "15:20",
+   "msg": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
+  },
+  {
+   "t": "15:20",
+   "msg": "Token heeft alle rechten, ook voor statistieken"
+  },
+  {
+   "t": "15:20",
+   "msg": "Verbinding met Instagram werkt (@bibleverse_nl)"
+  },
+  {
    "t": "14:36",
    "msg": "Dagelijkse run: 10 posts voor 1 en 2 december gecontroleerd, reserveverzen voor 2 december ingevuld"
   },
@@ -87,22 +103,6 @@
   {
    "t": "12:01",
    "msg": "Nieuws (politiek, NOS): \"Strafzaak tegen oud-president Duterte van start: hier gaat het om\". Voorstel in de pe"
-  },
-  {
-   "t": "11:07",
-   "msg": "Weekanalyse 30 nov: 35 posts (23 t/m 29 nov), Instagram-bereik 508 (week ervoor 908, maar de laatste posts zij"
-  },
-  {
-   "t": "11:07",
-   "msg": "Zelf opgelost: het leersysteem sloeg posts met minder dan 20 bereik over, waardoor bijna alle carrousels (bere"
-  },
-  {
-   "t": "09:04",
-   "msg": "Zelfstandig 5 posts klaargezet voor 2026-12-02 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "05:06",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 8,
+  "ig": 9,
   "fb": 0,
-  "totaal": 8,
-  "week": 1,
+  "totaal": 9,
+  "week": 2,
   "reeks": [
-   4,
    5,
    5,
    5,
@@ -161,7 +160,8 @@
    7,
    7,
    7,
-   8
+   8,
+   9
   ]
  },
  "top_post": {
