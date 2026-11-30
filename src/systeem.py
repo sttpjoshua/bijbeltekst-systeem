@@ -812,8 +812,14 @@ def _score_detail(posts):
             s = mom[m]
             bereik = s.get("reach") or s.get("views") or 0
             if bereik < 20:
-                continue
-            ratio = interactie(s) / bereik
+                # Weinig bereik (30 nov): eerder werd zo'n post helemaal overgeslagen, waardoor bijna alle carrousels
+                # (bereik 0 tot 3) nooit meetelden en het systeem alleen de 'overlevers' zag. Nu telt een post van
+                # 24 uur of 7 dagen mee voor bereik; de interactie is bij zo weinig mensen te toevallig en telt neutraal.
+                if m == "1u":
+                    continue
+                ratio = None
+            else:
+                ratio = interactie(s) / bereik
             # kijkduur: gemiddeld bekeken deel van de video (alleen video, als Instagram het meldt)
             kijk = None
             if p["variabelen"].get("formaat") == "video" and s.get("avg_watch_ms"):
@@ -821,12 +827,12 @@ def _score_detail(posts):
             per.setdefault((plat, m == "1u"), []).append((p, ratio, bereik, kijk, m))
     uit = []
     for (plat, vroeg), rijen in per.items():
-        med_r = statistics.median([r for _, r, _, _, _ in rijen]) or 1e-6
+        med_r = statistics.median([r for _, r, _, _, _ in rijen if r is not None] or [1e-6]) or 1e-6
         med_b = statistics.median([b for _, _, b, _, _ in rijen]) or 1
         kijks = [k for _, _, _, k, _ in rijen if k]
         med_k = statistics.median(kijks) if kijks else None
         for p, r, b, k, m in rijen:
-            rr, bb = r / med_r, b / med_b
+            rr, bb = (r / med_r if r is not None else 1.0), b / med_b
             # Mix: 70% interactie-kwaliteit, 30% bereik; bij video met kijkduur: 50% interactie, 20% bereik, 30% kijkduur
             if k and med_k:
                 score = 0.5 * rr + 0.2 * bb + 0.3 * (k / med_k)
