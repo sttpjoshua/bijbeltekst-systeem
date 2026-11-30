@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-29T22:05",
+ "gegenereerd": "2026-11-30T04:02",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1443,8 +1443,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-30-4-3.jpg"
    ],
    "thumb": "thumbs/2026-11-30-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1015160368352770_122136111044879910"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1475,11 +1479,13 @@
     "video_uitleg": "n.v.t."
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-11-30T04:02+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-11-30T04:02+01:00"
   },
   {
    "id": "2026-11-30-3",
@@ -1719,8 +1725,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-30-1.mp4"
    ],
    "thumb": "thumbs/2026-11-30-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgWZBK7BKj_/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1751,11 +1761,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-11-30T04:02+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-11-30T04:02+01:00"
   },
   {
    "id": "2026-11-29-5",
@@ -1991,6 +2003,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-11-29T22:02+01:00"
+    },
+    "instagram": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "t": null
     }
    },
    "score": {},
@@ -2030,6 +2052,17 @@
       "shares": 0,
       "saves": null,
       "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0
      }
     }
    },
@@ -23285,26 +23318,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-27T21:41:39",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-11-27T22:03:01",
-   "soort": "info",
-   "tekst": "2026-11-27-5 online op facebook: Psalm 138:3"
-  },
-  {
-   "t": "2026-11-27T22:04:09",
-   "soort": "info",
-   "tekst": "2026-11-27-4 ook als story geplaatst"
-  },
-  {
-   "t": "2026-11-27T22:04:09",
-   "soort": "info",
-   "tekst": "2026-11-27-4 online op instagram: Mattheüs 7:3"
-  },
-  {
    "t": "2026-11-27T22:04:15",
    "soort": "info",
    "tekst": "2026-11-27-4 online op facebook: Mattheüs 7:3"
@@ -23587,6 +23600,26 @@
    "t": "2026-11-29T22:05:19",
    "soort": "info",
    "tekst": "2026-11-29-4 online op instagram: Psalm 127:2"
+  },
+  {
+   "t": "2026-11-29T23:15:44",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-11-30T04:02:35",
+   "soort": "info",
+   "tekst": "2026-11-30-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-11-30T04:02:35",
+   "soort": "info",
+   "tekst": "2026-11-30-1 online op instagram: Psalm 130:6"
+  },
+  {
+   "t": "2026-11-30T04:02:43",
+   "soort": "info",
+   "tekst": "2026-11-30-4 online op facebook: Mattheüs 6:33"
   }
  ],
  "recente_fouten": [
@@ -23731,9 +23764,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-11-29T22:05",
+   "ok": "2026-11-30T04:02",
    "laatst_ok": true,
-   "detail": "Psalm 127:2 geplaatst"
+   "detail": "Psalm 130:6 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-11-29T14:22",
@@ -23762,12 +23795,12 @@
    "ok": "2026-11-20T08:01",
    "laatst_ok": false,
    "detail": "400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18646160734043579' does not exist, cannot be loaded due to missing permissions, or does not s",
-   "fout": "2026-11-29T22:02"
+   "fout": "2026-11-29T23:01"
   },
   "facebook": {
-   "ok": "2026-11-29T17:46",
+   "ok": "2026-11-30T04:02",
    "laatst_ok": true,
-   "detail": "Johannes 14:18 geplaatst"
+   "detail": "Mattheüs 6:33 geplaatst"
   },
   "statistieken": {
    "ok": "2026-11-29T14:23",
@@ -23958,18 +23991,18 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 461,
-   "views": 516,
-   "likes": 11,
+   "posts": 30,
+   "reach": 367,
+   "views": 404,
+   "likes": 9,
    "comments": 0,
    "saves": 1,
    "shares": 0
   },
   "vorige": {
    "posts": 35,
-   "reach": 909,
-   "views": 977,
+   "reach": 963,
+   "views": 1042,
    "likes": 25,
    "comments": 0,
    "saves": 2,
@@ -24592,7 +24625,7 @@
  "snel_leren": {
   "start": "2026-11-16",
   "tot": "2026-11-30",
-  "dag": 14,
+  "dag": 15,
   "dagen": 14,
   "online": 70,
   "gemeten": 27
@@ -27998,7 +28031,7 @@
   ],
   "zonder_tekst": 301,
   "mac": {
-   "t": "2026-11-29T17:07+00:00",
+   "t": "2026-11-29T20:21+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -28482,19 +28515,6 @@
   ],
   "komend": [
    {
-    "id": "2026-11-30-1",
-    "ref": "Psalm 130:6",
-    "datum": "2026-11-30",
-    "tijdslot": "04:00",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "hoop",
-      "bron": "experiment"
-     }
-    ]
-   },
-   {
     "id": "2026-11-30-5",
     "ref": "Psalm 147:3",
     "datum": "2026-11-30",
@@ -28529,19 +28549,6 @@
      {
       "dimensie": "thema",
       "optie": "hoop",
-      "bron": "experiment"
-     }
-    ]
-   },
-   {
-    "id": "2026-11-30-4",
-    "ref": "Mattheüs 6:33",
-    "datum": "2026-11-30",
-    "tijdslot": "22:00",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "vertrouwen",
       "bron": "experiment"
      }
     ]
