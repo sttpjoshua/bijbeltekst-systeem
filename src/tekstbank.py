@@ -46,12 +46,25 @@ OCHTEND_OPENERS = (
     "Een goede start begint hier.",
     "Goedemorgen. Mag deze dag goed beginnen.",
     "Vandaag is een nieuwe kans. Lees dit eerst.",
+    "Goedemorgen. Even dit, voor de dag begint.",
+    "Goedemorgen. Neem dit mee in je dag.",
+    "De dag is nog jong. Begin hier.",
+    "Goedemorgen. Een rustig begin, met dit vers.",
+    "Nieuwe ochtend, nieuwe kracht. Lees maar.",
+    "Goedemorgen. Dit vers voor onderweg.",
+    "Voor je naar je telefoon grijpt, eerst dit.",
 )
 
 
-def ochtend_opener(p):
-    """Wisselende ochtendopening, vast per post (zelfde datum geeft dezelfde regel)."""
-    return OCHTEND_OPENERS[sum(map(ord, p["datum"])) % len(OCHTEND_OPENERS)]
+def ochtend_opener(p, vermijd=()):
+    """Wisselende ochtendopening, vast per post (zelfde datum geeft dezelfde regel).
+    Slaat openers over die de afgelopen 14 dagen al gebruikt zijn (ook met een reekslabel ervoor)."""
+    i = sum(map(ord, p["datum"])) % len(OCHTEND_OPENERS)
+    for k in range(len(OCHTEND_OPENERS)):
+        r = OCHTEND_OPENERS[(i + k) % len(OCHTEND_OPENERS)]
+        if not any(h.endswith(r) for h in vermijd):
+            return r
+    return OCHTEND_OPENERS[i]
 
 
 def is_ochtend(p):
@@ -148,9 +161,9 @@ def vul_post(p, e, cfg, vermijd=()):
         dag = p["reeks_label"].split("·")[1].strip().lower() if "·" in p["reeks_label"] else ""
         hook = f"{label}{', ' + dag if dag else ''}: {hook}" if hook else f"{label}{', ' + dag if dag else ''}."
     if v.get("toon") == "noor":
-        hook = noor.opener(p)   # persoonlijke regel die klopt met tijdslot, dag en seizoen; nooit een naam
+        hook = noor.opener(p, vermijd)   # persoonlijke regel die klopt met tijdslot, dag en seizoen; nooit een naam
     elif is_ochtend(p):
-        hook = ochtend_opener(p)
+        hook = ochtend_opener(p, vermijd)
         if p.get("reeks_label"):
             hook = f"{label}{', ' + dag if dag else ''}. {hook}"
     vers = f"\"{p['tekst']}\"\n{p['ref']}"

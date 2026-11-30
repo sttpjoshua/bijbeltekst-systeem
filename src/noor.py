@@ -32,7 +32,11 @@ DAG = {4: ["Het is vrijdag en ik heb een vrije dag. Dit vers had ik nodig.", "Vr
        5: ["Een rommelige zaterdag, en dit vers midden in de chaos."],
        6: ["Zondag. Mijn moeder belt straks, en dit vers ligt al klaar."]}
 SEIZOEN = {"winter": ["Het is donker en nat buiten. Dit vers voelt warm.", "Soep op het fornuis en dit vers erbij."],
-           "advent": ["Advent. De stad is druk en ik zoek de stilte."],
+           "advent": ["Advent. De stad is druk en ik zoek de stilte.",
+                      "Het is december en vroeg donker. Dit vers is mijn lampje.",
+                      "Advent. Wachten is niet mijn sterkste kant, en toch lees ik dit.",
+                      "Lichtjes in de straat, en dit vers ernaast.",
+                      "Een kaarsje op de vensterbank en dit vers erbij."],
            "lente": ["Het wordt weer licht. Mijn planten leven langzaam op."],
            "zomer": ["Ik fiets langs het water. Dit vers fietste mee."],
            "herfst": ["Regen tegen het raam. Een goed moment voor dit vers."]}
@@ -74,31 +78,46 @@ def samenvoegen(e, vers_id):
     return m
 
 
-def _kies(lijst, sleutel):
-    return lijst[sum(map(ord, sleutel)) % len(lijst)]
+def _kies(lijst, sleutel, vermijd=()):
+    """Vaste keuze per post, maar sla regels over die kort geleden al als hook gebruikt zijn (geen herhaling binnen 14 dagen)."""
+    i = sum(map(ord, sleutel)) % len(lijst)
+    for k in range(len(lijst)):
+        r = lijst[(i + k) % len(lijst)]
+        if r not in vermijd:
+            return r
+    return None
 
 
-def opener(p):
-    """Persoonlijke openingsregel die klopt met tijdslot, weekdag en seizoen (de canon). Vast per post."""
+def opener(p, vermijd=()):
+    """Persoonlijke openingsregel die klopt met tijdslot, weekdag en seizoen (de canon). Vast per post.
+    vermijd: hooks van de afgelopen 14 dagen; die worden overgeslagen zolang er een andere passende regel is."""
     d = dt.date.fromisoformat(p["datum"])
     slot = (p.get("variabelen") or {}).get("tijdslot") or "12:15"
     werkdag = d.weekday() <= 3
     sleutel = p["id"] + p["datum"]
+    vermijd = set(vermijd or ())
+    kandidaten = []
     # bijzondere dag of seizoen in ongeveer 2 van de 5 posts
     if sum(map(ord, sleutel)) % 5 < 2:
         if d.weekday() in DAG:
-            return _kies(DAG[d.weekday()], sleutel)
-        if slot >= "17:45" or slot < "10:00":
-            return _kies(SEIZOEN[seizoen(d)], sleutel)
+            kandidaten.append(DAG[d.weekday()])
+        elif slot >= "17:45" or slot < "10:00":
+            kandidaten.append(SEIZOEN[seizoen(d)])
     if slot < "10:00":
-        return _kies(OCHTEND, sleutel)
-    if slot < "17:00":
-        return _kies(MIDDAG_WERK if werkdag else MIDDAG_VRIJ, sleutel)
-    if slot < "19:00":
-        return _kies(AVOND_FIETS_WERK if werkdag else AVOND_FIETS_VRIJ, sleutel)
-    if slot < "21:30":
-        return _kies(AVOND, sleutel)
-    return _kies(NACHT, sleutel)
+        kandidaten.append(OCHTEND)
+    elif slot < "17:00":
+        kandidaten.append(MIDDAG_WERK if werkdag else MIDDAG_VRIJ)
+    elif slot < "19:00":
+        kandidaten.append(AVOND_FIETS_WERK if werkdag else AVOND_FIETS_VRIJ)
+    elif slot < "21:30":
+        kandidaten.append(AVOND)
+    else:
+        kandidaten.append(NACHT)
+    for lijst in kandidaten:
+        r = _kies(lijst, sleutel, vermijd)
+        if r:
+            return r
+    return _kies(kandidaten[-1], sleutel)
 
 
 # ---------- controle ----------
