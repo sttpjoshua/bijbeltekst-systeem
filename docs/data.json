@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-01T13:16",
+ "gegenereerd": "2026-12-01T13:31",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2005,7 +2005,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "facebook": {}
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "facebook": "2026-12-01T12:17+01:00"
@@ -25429,11 +25439,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-29T14:33:34",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); Actions vult muziek aan"
-  },
-  {
    "t": "2026-11-29T14:35:07",
    "soort": "info",
    "tekst": "Dagelijkse run (zelfstandig): 5 posts voor 30 nov en 5 voor 1 dec gecontroleerd; reserveverzen voor 1 dec ingevuld, dubbel reservevers bij 30 nov (Psalm 119:50) vervangen door Jesaja 54:10"
@@ -25733,6 +25738,11 @@
    "t": "2026-12-01T13:16:09",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-01T13:31:04",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
