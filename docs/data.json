@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-01T05:01",
+ "gegenereerd": "2026-12-01T05:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2197,8 +2197,26 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DgY9z6nOtQ4/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2226,7 +2244,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-01T04:02+01:00"
    },
@@ -25265,11 +25295,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-29T09:03:28",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-01 (teksten uit de tekstbank)."
-  },
-  {
    "t": "2026-11-29T12:16:53",
    "soort": "info",
    "tekst": "2026-11-29-5 ook als story geplaatst"
@@ -25567,6 +25592,11 @@
    "t": "2026-12-01T04:02:17",
    "soort": "info",
    "tekst": "2026-12-01-1 online op instagram: Jesaja 60:1"
+  },
+  {
+   "t": "2026-12-01T05:15:45",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
