@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-01T13:45",
+ "gegenereerd": "2026-12-01T14:02",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -25439,11 +25439,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-29T14:35:07",
-   "soort": "info",
-   "tekst": "Dagelijkse run (zelfstandig): 5 posts voor 30 nov en 5 voor 1 dec gecontroleerd; reserveverzen voor 1 dec ingevuld, dubbel reservevers bij 30 nov (Psalm 119:50) vervangen door Jesaja 54:10"
-  },
-  {
    "t": "2026-11-29T17:01:42",
    "soort": "fout",
    "tekst": "Nieuws (politiek, NOS): \"Wekdienst 29/11: Verkiezingen in Spanje • Klassieker Ajax-Feyenoord\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
@@ -25743,6 +25738,11 @@
    "t": "2026-12-01T13:31:04",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-01T14:02:17",
+   "soort": "info",
+   "tekst": "Zelfherstel: 2026-12-01-4: beeld staat nog niet online → wacht een kwartier en probeert het dan opnieuw"
   }
  ],
  "recente_fouten": [
@@ -25972,7 +25972,7 @@
    "ok": "2026-11-20T08:01",
    "laatst_ok": false,
    "detail": "400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18646160734043579' does not exist, cannot be loaded due to missing permissions, or does not s",
-   "fout": "2026-12-01T13:01"
+   "fout": "2026-12-01T14:02"
   },
   "facebook": {
    "ok": "2026-12-01T12:17",
@@ -27145,6 +27145,12 @@
   "materiaal_bijgewerkt": "2026-11-07"
  },
  "herstel": [
+  {
+   "t": "2026-12-01T14:02",
+   "probleem": "2026-12-01-4: beeld staat nog niet online",
+   "actie": "wacht een kwartier en probeert het dan opnieuw",
+   "ok": true
+  },
   {
    "t": "2026-11-30T15:31",
    "probleem": "2026-11-30-4: beeld staat nog niet online",
