@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:31:14",
+ "updated": "2026-12-01T17:47:35",
  "agents": {
   "verskiezer": {
    "t": "2026-12-01T03:38:25",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-01T12:17:01",
-   "task": "Postte Psalm 86:5 op facebook",
+   "t": "2026-12-01T17:47:34",
+   "task": "Postte Jesaja 41:10 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,8 +38,8 @@
   }
  },
  "stats": {
-  "posts_today": 0,
-  "posts_total": 116,
+  "posts_today": 1,
+  "posts_total": 117,
   "reach_7d": 369,
   "best_time": "17:45",
   "next_post": "2026-12-01T04:00:00"
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "17:47",
+   "msg": "2026-12-01-2 online op instagram: Jesaja 41:10"
+  },
+  {
+   "t": "17:47",
+   "msg": "2026-12-01-2 ook als story geplaatst"
+  },
   {
    "t": "14:02",
    "msg": "Zelfherstel: 2026-12-01-4: beeld staat nog niet online → wacht een kwartier en probeert het dan opnieuw"
@@ -95,14 +103,6 @@
   {
    "t": "05:15",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "04:02",
-   "msg": "2026-12-01-1 online op instagram: Jesaja 60:1"
-  },
-  {
-   "t": "04:02",
-   "msg": "2026-12-01-1 ook als story geplaatst"
   }
  ],
  "lampen": [
@@ -118,8 +118,8 @@
   },
   {
    "naam": "Dagelijkse taak",
-   "kleur": "groen",
-   "tekst": "ok"
+   "kleur": "oranje",
+   "tekst": "te lang stil"
   },
   {
    "naam": "Avondcontrole",
