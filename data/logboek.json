@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-11-16T12:59:04",
-  "soort": "info",
-  "tekst": "Token heeft alle rechten, ook voor statistieken"
- },
- {
   "t": "2026-11-16T12:59:05",
   "soort": "info",
   "tekst": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
@@ -2544,5 +2539,12 @@
   "t": "2026-12-02T14:35:03",
   "soort": "info",
   "tekst": "Dagelijkse run: 10 posts voor 3 en 4 december gecontroleerd (alles gerenderd, beelden goed), reserveverzen ingevuld, dubbele hook van 4 dec 20:30 vervangen"
+ },
+ {
+  "t": "2026-12-02T17:01:45",
+  "soort": "fout",
+  "tekst": "Nieuws (politiek, NOS): \"Wekdienst 02/12: Maurice de Hond hoort vonnis • NAVO-bijeenkomst in Brussel\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+  "code": "nieuws_voorstel",
+  "post": "n120212010"
  }
 ]
