@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:04:24",
+ "updated": "2026-12-02T14:35:03",
  "agents": {
   "verskiezer": {
    "t": "2026-12-02T09:03:35",
@@ -57,6 +57,14 @@
  ],
  "log": [
   {
+   "t": "14:35",
+   "msg": "Dagelijkse run: 10 posts voor 3 en 4 december gecontroleerd (alles gerenderd, beelden goed), reserveverzen ing"
+  },
+  {
+   "t": "14:35",
+   "msg": "Materiaal-repo niet gekoppeld in deze run (add_repo ontbreekt); muziek staat er al in via GitHub Actions"
+  },
+  {
    "t": "09:05",
    "msg": "Zelfstandig 5 posts klaargezet voor 2026-12-04 (teksten uit de tekstbank)."
   },
@@ -95,14 +103,6 @@
   {
    "t": "22:04",
    "msg": "2026-12-01-4 ook als story geplaatst"
-  },
-  {
-   "t": "22:02",
-   "msg": "2026-12-01-1 online op facebook: Jesaja 60:1"
-  },
-  {
-   "t": "21:31",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -118,8 +118,8 @@
   },
   {
    "naam": "Dagelijkse taak",
-   "kleur": "oranje",
-   "tekst": "te lang stil"
+   "kleur": "groen",
+   "tekst": "ok"
   },
   {
    "naam": "Avondcontrole",
