@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:15:51",
+ "updated": "2026-12-02T21:31:05",
  "agents": {
   "verskiezer": {
    "t": "2026-12-02T09:03:35",
@@ -57,6 +57,10 @@
  ],
  "log": [
   {
+   "t": "21:31",
+   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
    "t": "20:32",
    "msg": "2026-12-02-4 online op facebook: Psalm 90:12"
   },
@@ -99,10 +103,6 @@
   {
    "t": "14:35",
    "msg": "Dagelijkse run: 10 posts voor 3 en 4 december gecontroleerd (alles gerenderd, beelden goed), reserveverzen ing"
-  },
-  {
-   "t": "14:35",
-   "msg": "Materiaal-repo niet gekoppeld in deze run (add_repo ontbreekt); muziek staat er al in via GitHub Actions"
   }
  ],
  "lampen": [
