@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:15:59",
+ "updated": "2026-12-02T20:32:06",
  "agents": {
   "verskiezer": {
    "t": "2026-12-02T09:03:35",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-02T19:03:53",
-   "task": "Postte Psalm 119:105 op instagram",
+   "t": "2026-12-02T20:32:06",
+   "task": "Postte Psalm 90:12 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,8 +38,8 @@
   }
  },
  "stats": {
-  "posts_today": 1,
-  "posts_total": 122,
+  "posts_today": 2,
+  "posts_total": 123,
   "reach_7d": 596,
   "best_time": "17:45",
   "next_post": "2026-12-02T17:45:00"
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:32",
+   "msg": "2026-12-02-4 online op facebook: Psalm 90:12"
+  },
+  {
+   "t": "20:31",
+   "msg": "2026-12-02-4 online op instagram: Psalm 90:12"
+  },
+  {
+   "t": "20:31",
+   "msg": "2026-12-02-4 ook als story geplaatst"
+  },
   {
    "t": "20:15",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -91,18 +103,6 @@
   {
    "t": "14:35",
    "msg": "Materiaal-repo niet gekoppeld in deze run (add_repo ontbreekt); muziek staat er al in via GitHub Actions"
-  },
-  {
-   "t": "09:05",
-   "msg": "Zelfstandig 5 posts klaargezet voor 2026-12-04 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "05:15",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "04:02",
-   "msg": "2026-12-02-1 online op facebook: Jesaja 11:1"
   }
  ],
  "lampen": [
