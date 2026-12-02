@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-02T20:01",
+ "gegenereerd": "2026-12-02T20:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2138,8 +2138,26 @@
    "links": {
     "instagram": "https://www.instagram.com/p/DgdJ2y4jjQk/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 1,
+     "reach": 1,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2167,7 +2185,19 @@
     "tijdslot": "experiment",
     "video_uitleg": "n.v.t."
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 1,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-02T19:03+01:00"
    },
@@ -26399,11 +26429,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-30T14:36:25",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 1 en 2 december gecontroleerd, reserveverzen voor 2 december ingevuld"
-  },
-  {
    "t": "2026-11-30T15:20:44",
    "soort": "info",
    "tekst": "Verbinding met Instagram werkt (@bibleverse_nl)"
@@ -26701,6 +26726,11 @@
    "t": "2026-12-02T19:03:53",
    "soort": "info",
    "tekst": "2026-12-02-2 online op instagram: Psalm 119:105"
+  },
+  {
+   "t": "2026-12-02T20:15:58",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
