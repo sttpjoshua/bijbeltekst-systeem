@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-02T21:31",
+ "gegenereerd": "2026-12-02T21:45",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1973,6 +1973,16 @@
      "saves": 0,
      "follows": 0,
      "t": null
+    },
+    "facebook": {
+     "views": null,
+     "reach": null,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2012,6 +2022,17 @@
       "shares": 0,
       "saves": 0,
       "follows": 0
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": null,
+      "reach": null,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": null,
+      "follows": null
      }
     }
    },
@@ -26468,11 +26489,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-30T15:31:20",
-   "soort": "info",
-   "tekst": "Zelfherstel: 2026-11-30-4: beeld staat nog niet online → wacht een kwartier en probeert het dan opnieuw"
-  },
-  {
    "t": "2026-11-30T16:20:59",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 19 posts"
@@ -26770,6 +26786,11 @@
    "t": "2026-12-02T21:31:04",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-02T21:45:50",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -27018,7 +27039,7 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-02T19:03"
+   "ok": "2026-12-02T21:31"
   },
   "nieuws": {
    "ok": "2026-12-02T17:01",
