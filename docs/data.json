@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-03T16:45",
+ "gegenereerd": "2026-12-03T17:01",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -27882,7 +27882,7 @@
    "ok": "2026-11-20T08:01",
    "laatst_ok": false,
    "detail": "400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18646160734043579' does not exist, cannot be loaded due to missing permissions, or does not s",
-   "fout": "2026-12-03T16:01"
+   "fout": "2026-12-03T17:01"
   },
   "facebook": {
    "ok": "2026-12-02T22:05",
@@ -32744,13 +32744,12 @@
   ],
   "zonder_tekst": 274,
   "mac": {
-   "t": "2026-12-03T12:04+00:00",
+   "t": "2026-12-03T15:44+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
     "concepten": 0,
-    "mislukt": 10,
-    "nieuws": 1
+    "mislukt": 10
    }
   }
  },
