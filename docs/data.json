@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-03T20:16",
+ "gegenereerd": "2026-12-03T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2207,7 +2207,7 @@
    "ref": "Spreuken 12:16",
    "tekst": "De toorn des dwazen wordt ten zelven dage bekend; maar die kloekzinnig is, bedekt de schande.",
    "hook": "Reageer vandaag op niets meteen.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_blauw",
     "thema": "humor_herkenbaar",
@@ -2257,10 +2257,12 @@
    ],
    "thumb": "thumbs/2026-12-03-2.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/2237294096848334"
+    "facebook": "https://www.facebook.com/2237294096848334",
+    "instagram": "https://www.instagram.com/reel/Dgf4sd1hvkA/"
    },
    "totaal": {
     "views": 0,
@@ -2323,7 +2325,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-03T19:04+01:00"
+    "facebook": "2026-12-03T19:04+01:00",
+    "instagram": "2026-12-03T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -27536,16 +27539,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-01T13:31:04",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-01T14:02:17",
-   "soort": "info",
-   "tekst": "Zelfherstel: 2026-12-01-4: beeld staat nog niet online → wacht een kwartier en probeert het dan opnieuw"
-  },
-  {
    "t": "2026-12-01T17:47:34",
    "soort": "info",
    "tekst": "2026-12-01-2 ook als story geplaatst"
@@ -27840,6 +27833,16 @@
    "t": "2026-12-03T20:16:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 6 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-03T20:32:52",
+   "soort": "info",
+   "tekst": "2026-12-03-2 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-03T20:32:52",
+   "soort": "info",
+   "tekst": "2026-12-03-2 online op instagram: Spreuken 12:16"
   }
  ],
  "recente_fouten": [
@@ -28038,9 +28041,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-03T19:04",
+   "ok": "2026-12-03T20:32",
    "laatst_ok": true,
-   "detail": "Spreuken 16:9 geplaatst"
+   "detail": "Spreuken 12:16 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-03T04:47",
@@ -28288,7 +28291,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
+   "posts": 34,
    "reach": 1025,
    "views": 1127,
    "likes": 36,
@@ -32931,7 +32934,7 @@
   ],
   "zonder_tekst": 274,
   "mac": {
-   "t": "2026-12-03T15:44+00:00",
+   "t": "2026-12-03T19:05+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -33494,8 +33497,8 @@
      },
      {
       "optie": "humor_herkenbaar",
-      "online": 1,
-      "gepland": 1,
+      "online": 2,
+      "gepland": 0,
       "n": 14,
       "gem": 0.94,
       "oordeel": "geen duidelijk verschil"

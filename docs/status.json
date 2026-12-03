@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:16:07",
+ "updated": "2026-12-03T20:32:53",
  "agents": {
   "verskiezer": {
    "t": "2026-12-03T09:03:23",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-03T19:05:04",
-   "task": "Postte Jakobus 1:19 op facebook",
+   "t": "2026-12-03T20:32:52",
+   "task": "Postte Spreuken 12:16 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 3,
-  "posts_total": 129,
+  "posts_today": 4,
+  "posts_total": 130,
   "reach_7d": 889,
   "best_time": "17:45",
-  "next_post": "2026-12-03T20:30:00"
+  "next_post": "2026-12-03T22:00:00"
  },
  "learned": "Experiment vorige week (stijl): geen duidelijke winnaar. Per stijl zijn er nog maar 1 tot 10 reels gemeten en de verschillen vallen binnen het toeval. Thema's troost en moed scoren iets beter, maar ook dat is nog onzeker.",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:32",
+   "msg": "2026-12-03-2 online op instagram: Spreuken 12:16"
+  },
+  {
+   "t": "20:32",
+   "msg": "2026-12-03-2 ook als story geplaatst"
+  },
   {
    "t": "20:16",
    "msg": "Eerste-uurcijfers van 6 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "14:36",
    "msg": "Dagelijkse run: 10 posts voor 4 en 5 december gecontroleerd (alles gerenderd, beelden goed), 3 captions verbet"
-  },
-  {
-   "t": "14:36",
-   "msg": "Materiaal-repo niet gekoppeld in deze run (add_repo ontbreekt); muziek staat er al in via GitHub Actions"
-  },
-  {
-   "t": "13:31",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "lampen": [
