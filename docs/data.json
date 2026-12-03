@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-03T21:31",
+ "gegenereerd": "2026-12-03T21:45",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2265,8 +2265,8 @@
     "instagram": "https://www.instagram.com/reel/Dgf4sd1hvkA/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 7,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2280,6 +2280,16 @@
      "comments": null,
      "shares": null,
      "saves": null,
+     "follows": null,
+     "t": null
+    },
+    "instagram": {
+     "views": 7,
+     "reach": 1,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
      "follows": null,
      "t": null
     }
@@ -2320,6 +2330,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 7,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -27541,11 +27562,6 @@
   {
    "t": "2026-12-01T17:47:34",
    "soort": "info",
-   "tekst": "2026-12-01-2 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-01T17:47:34",
-   "soort": "info",
    "tekst": "2026-12-01-2 online op instagram: Jesaja 41:10"
   },
   {
@@ -27843,6 +27859,11 @@
    "t": "2026-12-03T20:32:52",
    "soort": "info",
    "tekst": "2026-12-03-2 online op instagram: Spreuken 12:16"
+  },
+  {
+   "t": "2026-12-03T21:45:53",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -28098,7 +28119,7 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-03T17:01"
+   "ok": "2026-12-03T21:31"
   },
   "nieuws": {
    "ok": "2026-12-03T17:01",
@@ -28292,8 +28313,8 @@
  "weken": {
   "deze": {
    "posts": 34,
-   "reach": 1025,
-   "views": 1127,
+   "reach": 1026,
+   "views": 1134,
    "likes": 36,
    "comments": 0,
    "saves": 2,
