@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-02T22:05",
+ "gegenereerd": "2026-12-03T04:02",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1727,8 +1727,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-03-1.mp4"
    ],
    "thumb": "thumbs/2026-12-03-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgeHcMPi42c/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1759,11 +1763,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-03T04:02+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-03T04:02+01:00"
   },
   {
    "id": "2026-12-02-5",
@@ -1844,6 +1850,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-02T22:02+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -1882,6 +1898,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -2110,8 +2137,36 @@
     "instagram": "https://www.instagram.com/reel/DgdelqhRjZh/",
     "facebook": "https://www.facebook.com/29395744230093471"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 7,
+    "reach": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 7,
+     "reach": 6,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2139,7 +2194,30 @@
     "tijdslot": "experiment",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 7,
+      "reach": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-02T22:05+01:00",
     "facebook": "2026-12-02T22:05+01:00"
@@ -2230,6 +2308,16 @@
      "saves": 0,
      "follows": 0,
      "t": "2026-12-02T22:02+01:00"
+    },
+    "facebook": {
+     "views": null,
+     "reach": null,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2269,6 +2357,17 @@
       "shares": 0,
       "saves": 0,
       "follows": 0
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": null,
+      "reach": null,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": null,
+      "follows": null
      }
     }
    },
@@ -26504,21 +26603,6 @@
  },
  "logboek": [
   {
-   "t": "2026-11-30T17:47:40",
-   "soort": "info",
-   "tekst": "2026-11-30-2 online op instagram: Spreuken 3:5-6"
-  },
-  {
-   "t": "2026-11-30T18:45:44",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-11-30T19:03:21",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-11-30T20:31:57",
    "soort": "info",
    "tekst": "2026-11-30-3 ook als story geplaatst"
@@ -26806,6 +26890,21 @@
    "t": "2026-12-02T22:05:38",
    "soort": "info",
    "tekst": "2026-12-02-3 online op facebook: Johannes 3:16"
+  },
+  {
+   "t": "2026-12-02T23:16:02",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-03T04:02:47",
+   "soort": "info",
+   "tekst": "2026-12-03-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-03T04:02:47",
+   "soort": "info",
+   "tekst": "2026-12-03-1 online op instagram: Psalm 33:20"
   }
  ],
  "recente_fouten": [
@@ -26997,9 +27096,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-02T22:05",
+   "ok": "2026-12-03T04:02",
    "laatst_ok": true,
-   "detail": "Johannes 3:16 geplaatst"
+   "detail": "Psalm 33:20 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-01T23:37",
@@ -27028,7 +27127,7 @@
    "ok": "2026-11-20T08:01",
    "laatst_ok": false,
    "detail": "400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18646160734043579' does not exist, cannot be loaded due to missing permissions, or does not s",
-   "fout": "2026-12-02T22:02"
+   "fout": "2026-12-02T23:02"
   },
   "facebook": {
    "ok": "2026-12-02T22:05",
@@ -27241,19 +27340,19 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 906,
-   "views": 1009,
-   "likes": 33,
+   "posts": 30,
+   "reach": 876,
+   "views": 975,
+   "likes": 32,
    "comments": 0,
    "saves": 2,
    "shares": 0
   },
   "vorige": {
    "posts": 35,
-   "reach": 691,
-   "views": 751,
-   "likes": 17,
+   "reach": 621,
+   "views": 678,
+   "likes": 18,
    "comments": 0,
    "saves": 0,
    "shares": 0
@@ -31884,7 +31983,7 @@
   ],
   "zonder_tekst": 274,
   "mac": {
-   "t": "2026-12-02T18:39+00:00",
+   "t": "2026-12-03T01:22+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -32442,19 +32541,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-03-1",
-    "ref": "Psalm 33:20",
-    "datum": "2026-12-03",
-    "tijdslot": "04:00",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "vertrouwen",
-      "bron": "experiment"
-     }
-    ]
-   },
    {
     "id": "2026-12-03-3",
     "ref": "Markus 6:31",
