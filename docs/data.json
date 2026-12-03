@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-03T14:31",
+ "gegenereerd": "2026-12-03T14:36",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -890,8 +890,8 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
-   "caption": "Wie is jouw naaste vandaag?\n\n\"En het tweede aan dit gelijk, is: Gij zult uw naaste liefhebben als uzelven.\"\nMattheüs 22:39\n\nHeb je naaste lief als jezelf.\n\nWie is vandaag jouw naaste?",
+   "reserve_ref": "Kolossenzen 3:17",
+   "caption": "Wie is jouw naaste vandaag?\n\n\"En het tweede aan dit gelijk, is: Gij zult uw naaste liefhebben als uzelven.\"\nMattheüs 22:39\n\nLiefde voor een ander begint vaak gewoon met opletten.\n\nAan wie denk jij als je dit leest?",
    "uitleg": "Houd van de mensen om je heen zoals je van jezelf houdt.",
    "media": "docs/media/2026-12/2026-12-05-5.mp4",
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-05-5.mp4",
@@ -942,7 +942,7 @@
    "datum": "2026-12-05",
    "ref": "Jozua 1:9",
    "tekst": "Heb Ik het u niet bevolen? wees sterk en heb goeden moed, en verschrik niet, en ontzet u niet; want de HEERE, uw God, is met u alom, waar gij heengaat.",
-   "hook": "De dag is bijna om en dit vers is nog niet klaar met mij.",
+   "hook": "Het is zaterdagavond en dit vers blijft bij me hangen.",
    "status": "gerenderd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
@@ -983,8 +983,8 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
-   "caption": "De dag is bijna om en dit vers is nog niet klaar met mij.\n\n\"Heb Ik het u niet bevolen? wees sterk en heb goeden moed, en verschrik niet, en ontzet u niet; want de HEERE, uw God, is met u alom, waar gij heengaat.\"\nJozua 1:9\n\nMoed is voor mij geen groot gebaar. Het is vaak gewoon beginnen.\n\nWat is jouw eerste stap vandaag?",
+   "reserve_ref": "Spreuken 12:25",
+   "caption": "Het is zaterdagavond en dit vers blijft bij me hangen.\n\n\"Heb Ik het u niet bevolen? wees sterk en heb goeden moed, en verschrik niet, en ontzet u niet; want de HEERE, uw God, is met u alom, waar gij heengaat.\"\nJozua 1:9\n\nMoed is voor mij geen groot gebaar. Het is vaak gewoon beginnen.\n\nWat is jouw eerste stap morgen?",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-05-4.mp4",
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-05-4.mp4",
@@ -1075,7 +1075,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Korinthe 3:16",
    "caption": "Een rommelige zaterdag, en dit vers midden in de chaos.\n\n\"Komt herwaarts tot Mij, allen die vermoeid en belast zijt, en Ik zal u rust geven.\"\nMattheüs 11:28\n\nHij vraagt niet eerst of je het hebt afgemaakt. Hij zegt: kom maar.\n\nWat zou jij vandaag willen neerleggen?",
    "uitleg": "Kom bij Mij, als je moe en belast bent. Ik geef je rust.",
    "media": "docs/media/2026-12/2026-12-05-3.mp4",
@@ -1168,7 +1168,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Johannes 15:15",
    "caption": "De avond begint. Dit vers hoort erbij.\n\n\"Dit is de dag, dien de HEERE gemaakt heeft; laat ons op denzelven ons verheugen, en verblijd zijn.\"\nPsalm 118:24\n\nIk zeg dit vers soms hardop als de dag nog niet goed begint.\n\nWaar kun jij vandaag blij mee zijn, hoe klein ook?",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-05-2.mp4",
@@ -1538,7 +1538,7 @@
    "reeks": null,
    "reeks_label": null,
    "reserve_ref": "Johannes 15:9",
-   "caption": "Waar wacht jij op?\n\n\"Ik verwacht den HEERE; mijn ziel verwacht, en ik hoop op Zijn Woord.\"\nPsalm 130:5\n\nWachten op God is wachten met hoop.\n\nWaar wacht jij op dit moment op?",
+   "caption": "Waar wacht jij op?\n\n\"Ik verwacht den HEERE; mijn ziel verwacht, en ik hoop op Zijn Woord.\"\nPsalm 130:5\n\nWachten op God is wachten met hoop.\n\nWat helpt jou om te blijven hopen?",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-04-3.mp4",
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-04-3.mp4",
@@ -27356,16 +27356,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-01T03:39:48",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-03 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-01T04:02:17",
-   "soort": "info",
-   "tekst": "2026-12-01-1 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-01T04:02:17",
    "soort": "info",
    "tekst": "2026-12-01-1 online op instagram: Jesaja 60:1"
@@ -27660,6 +27650,16 @@
    "t": "2026-12-03T13:31:19",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-03T14:36:13",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekoppeld in deze run (add_repo ontbreekt); muziek staat er al in via GitHub Actions"
+  },
+  {
+   "t": "2026-12-03T14:36:13",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 4 en 5 december gecontroleerd (alles gerenderd, beelden goed), 3 captions verbeterd (dubbele hook van 5 dec 19:00 vervangen, slotvragen die de hook herhaalden aangepast), reserveverzen voor 5 december ingevuld (Mattheüs 5:13 als reserve afgewezen: los te negatief)"
   }
  ],
  "recente_fouten": [
@@ -27900,9 +27900,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-02T14:35",
+   "ok": "2026-12-03T14:36",
    "laatst_ok": true,
-   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
+   "detail": "10 posts voor 4 en 5 december klaargezet"
   },
   "whatsapp": {
    "fout": "2026-11-24T19:03",
