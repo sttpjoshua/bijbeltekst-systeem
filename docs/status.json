@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:01:41",
+ "updated": "2026-12-03T17:15:54",
  "agents": {
   "verskiezer": {
    "t": "2026-12-03T09:03:23",
@@ -22,8 +22,8 @@
    "state": "done"
   },
   "controller": {
-   "t": "2026-12-03T12:01:51",
-   "task": "Nieuws (winter, NU.nl): \"Explainer | Het was behoorlijk koud, maar waa",
+   "t": "2026-12-03T17:01:48",
+   "task": "Nieuws (politiek, NOS): \"Inlichtingendienst en techreuzen in VS: 'Vers",
    "state": "error"
   },
   "analist": {
@@ -56,6 +56,10 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "17:01",
+   "msg": "Nieuws (politiek, NOS): \"Inlichtingendienst en techreuzen in VS: 'Versleutelde informatie in gevaar door AI'\"."
+  },
   {
    "t": "14:36",
    "msg": "Dagelijkse run: 10 posts voor 4 en 5 december gecontroleerd (alles gerenderd, beelden goed), 3 captions verbet"
@@ -99,10 +103,6 @@
   {
    "t": "04:02",
    "msg": "2026-12-03-1 ook als story geplaatst"
-  },
-  {
-   "t": "23:16",
-   "msg": "Eerste-uurcijfers van 4 posts vastgelegd"
   }
  ],
  "lampen": [
