@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T05:01",
+ "gegenereerd": "2026-12-04T05:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1734,8 +1734,26 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DggsNNTB6pe/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -1763,7 +1781,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-04T04:02+01:00"
    },
@@ -27590,11 +27620,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-01T21:31:05",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-12-01T22:02:57",
    "soort": "info",
    "tekst": "2026-12-01-1 online op facebook: Jesaja 60:1"
@@ -27894,6 +27919,11 @@
    "t": "2026-12-04T04:02:56",
    "soort": "info",
    "tekst": "2026-12-04-1 online op instagram: Jesaja 40:5"
+  },
+  {
+   "t": "2026-12-04T05:16:07",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
