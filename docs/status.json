@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:01:35",
+ "updated": "2026-12-04T17:15:57",
  "agents": {
   "verskiezer": {
    "t": "2026-12-04T09:03:11",
@@ -22,8 +22,8 @@
    "state": "done"
   },
   "controller": {
-   "t": "2026-12-04T12:02:04",
-   "task": "Nieuws (politiek, NOS): \"Wekdienst 04/12: Overleg over aanpak Russisch",
+   "t": "2026-12-04T17:01:42",
+   "task": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder N",
    "state": "error"
   },
   "analist": {
@@ -56,6 +56,10 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "17:01",
+   "msg": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas\". Voorste"
+  },
   {
    "t": "14:35",
    "msg": "Dagelijkse run: 10 posts voor 5 en 6 december gecontroleerd (al gemaakt door het systeem), 4 reserveverzen voo"
@@ -99,10 +103,6 @@
   {
    "t": "22:04",
    "msg": "2026-12-03-5 ook als story geplaatst"
-  },
-  {
-   "t": "21:45",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "lampen": [

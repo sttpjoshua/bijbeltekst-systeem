@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T17:01",
+ "gegenereerd": "2026-12-04T17:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -28267,11 +28267,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-01T23:38:12",
-   "soort": "info",
-   "tekst": "Snel leren afgelopen: terug naar de normale instellingen"
-  },
-  {
    "t": "2026-12-02T04:02:46",
    "soort": "info",
    "tekst": "2026-12-02-1 ook als story geplaatst"
@@ -28573,16 +28568,16 @@
    "t": "2026-12-04T14:35:02",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 5 en 6 december gecontroleerd (al gemaakt door het systeem), 4 reserveverzen voor 6 december ingevuld"
+  },
+  {
+   "t": "2026-12-04T17:01:42",
+   "soort": "fout",
+   "tekst": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120412023"
   }
  ],
  "recente_fouten": [
-  {
-   "t": "2026-12-02T17:01:45",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 02/12: Maurice de Hond hoort vonnis • NAVO-bijeenkomst in Brussel\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120212010"
-  },
   {
    "t": "2026-12-03T12:01:51",
    "soort": "fout",
@@ -28603,6 +28598,13 @@
    "tekst": "Nieuws (politiek, NOS): \"Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort str\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n120407020"
+  },
+  {
+   "t": "2026-12-04T17:01:42",
+   "soort": "fout",
+   "tekst": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120412023"
   }
  ],
  "versen_totaal": 300,
@@ -28840,12 +28842,12 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-04T12:02"
+   "ok": "2026-12-04T17:01"
   },
   "nieuws": {
-   "ok": "2026-12-04T12:02",
+   "ok": "2026-12-04T17:01",
    "laatst_ok": true,
-   "detail": "4 nieuwe aanleidingen, 1 voorstellen"
+   "detail": "0 nieuwe aanleidingen, 1 voorstellen"
   },
   "maken": {
    "ok": "2026-12-04T09:04",
@@ -33712,9 +33714,57 @@
     "link": "https://nos.nl/l/2642206",
     "categorie": "sinterklaas",
     "zwaar": false,
-    "status": "schrijven",
+    "status": "voorstel",
     "post": null,
-    "opties": null
+    "opties": [
+     {
+      "vers_id": "Psalms-9-3-3",
+      "ref": "Psalm 9:3",
+      "tekst": "In U zal ik mij verblijden, en van vreugde opspringen; ik zal Uw Naam psalmzingen, o Allerhoogste!",
+      "zin": "Terwijl er een verandering in de feestgewoontes plaatsvindt, voel ik mij verblijd in de Naam van de Allerhoogste.",
+      "kernwoord": "vreugde",
+      "betekenis": "David is zo blij met God dat hij wil springen en zingen. Blijdschap in God is niet afhankelijk van een goede dag, maar van wie God is.",
+      "toepassing": "Zoek vandaag iets om blij om te zijn, en zeg God er dank voor.",
+      "caption": "Terwijl er een verandering in de feestgewoontes plaatsvindt, voel ik mij verblijd in de Naam van de Allerhoogste.\n\n\"In U zal ik mij verblijden, en van vreugde opspringen; ik zal Uw Naam psalmzingen, o Allerhoogste!\"\nPsalm 9:3\n\nBlijdschap in God.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-1-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-1-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-1-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-1-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "I_John-3-1-1",
+      "ref": "1 Johannes 3:1",
+      "tekst": "Ziet, hoe grote liefde ons de Vader gegeven heeft, namelijk dat wij kinderen Gods genaamd zouden worden. Daarom kent ons de wereld niet, omdat zij Hem niet kent.",
+      "zin": "Hoewel de feesten veranderen, blijft er een spraakmakend verhaal achter, net als de liefde die ons verbindt. Geniet van dit moment, want wij zijn kinderen Gods.",
+      "kernwoord": "Ziet",
+      "betekenis": "Johannes roept het uit: kijk toch! Hoe groot is Gods liefde. We worden niet alleen geliefd, we worden Zijn kinderen genoemd. En dat zijn we ook.",
+      "toepassing": "Lees dit vers hardop en laat het woord 'kinderen' even binnenkomen.",
+      "caption": "Hoewel de feesten veranderen, blijft er een spraakmakend verhaal achter, net als de liefde die ons verbindt. Geniet van dit moment, want wij zijn kinderen Gods.\n\n\"Ziet, hoe grote liefde ons de Vader gegeven heeft, namelijk dat wij kinderen Gods genaamd zouden worden. Daarom kent ons de wereld niet, omdat zij Hem niet kent.\"\n1 Johannes 3:1\n\nJe mag je kind van God noemen.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-2-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-2-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-2-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-2-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "II_Corinthians-9-15-15",
+      "ref": "2 Korinthe 9:15",
+      "tekst": "Doch Gode zij dank voor Zijn onuitsprekelijke gave.",
+      "zin": "Kerstman of Sint, het is allemaal zo overweldigend, toch ben ik dankbaar voor de wonderlijke gave die we elk jaar weer mogen vieren.",
+      "kernwoord": "gave",
+      "betekenis": "Paulus sluit een stuk over geven af met een uitroep van dank. Het grootste geschenk is Gods eigen gave, Jezus. Zo groot dat er eigenlijk geen woorden voor zijn.",
+      "toepassing": "Neem vandaag een moment om God te danken voor wat niet in woorden te vangen is.",
+      "caption": "Kerstman of Sint, het is allemaal zo overweldigend, toch ben ik dankbaar voor de wonderlijke gave die we elk jaar weer mogen vieren.\n\n\"Doch Gode zij dank voor Zijn onuitsprekelijke gave.\"\n2 Korinthe 9:15\n\nDank God voor Zijn grote gave.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-3-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-3-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120412023-3-3.jpg"
+      ]
+     }
+    ]
    },
    {
     "id": "n120412022",
@@ -33978,7 +34028,7 @@
     "link": "https://www.nu.nl/332846/video/het-was-behoorlijk-koud-maar-waar-is-de-sneeuw.html",
     "categorie": "winter",
     "zwaar": false,
-    "status": "voorstel",
+    "status": "verlopen",
     "post": null,
     "opties": [
      {
