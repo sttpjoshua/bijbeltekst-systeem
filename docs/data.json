@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-03T22:04",
+ "gegenereerd": "2026-12-04T04:02",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1728,8 +1728,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-04-1.mp4"
    ],
    "thumb": "thumbs/2026-12-04-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DggsNNTB6pe/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1760,11 +1764,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-04T04:02+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-04T04:02+01:00"
   },
   {
    "id": "2026-12-03-5",
@@ -1830,8 +1836,8 @@
     "instagram": "https://www.instagram.com/reel/DggDNp8Bsjv/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 6,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -1847,6 +1853,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-03T22:01+01:00"
+    },
+    "instagram": {
+     "views": 6,
+     "reach": 1,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -1885,6 +1901,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 6,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -27563,21 +27590,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-01T20:31:19",
-   "soort": "info",
-   "tekst": "2026-12-01-5 online op facebook: Psalm 119:50"
-  },
-  {
-   "t": "2026-12-01T20:31:47",
-   "soort": "info",
-   "tekst": "2026-12-01-3 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-01T20:31:47",
-   "soort": "info",
-   "tekst": "2026-12-01-3 online op instagram: Psalm 37:7"
-  },
-  {
    "t": "2026-12-01T21:31:05",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -27867,6 +27879,21 @@
    "t": "2026-12-03T22:04:15",
    "soort": "info",
    "tekst": "2026-12-03-5 online op instagram: Jakobus 1:19"
+  },
+  {
+   "t": "2026-12-03T23:16:13",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-04T04:02:56",
+   "soort": "info",
+   "tekst": "2026-12-04-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-04T04:02:56",
+   "soort": "info",
+   "tekst": "2026-12-04-1 online op instagram: Jesaja 40:5"
   }
  ],
  "recente_fouten": [
@@ -28065,9 +28092,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-03T22:04",
+   "ok": "2026-12-04T04:02",
    "laatst_ok": true,
-   "detail": "Jakobus 1:19 geplaatst"
+   "detail": "Jesaja 40:5 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-03T04:47",
@@ -28093,9 +28120,9 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-11-20T08:01",
-   "laatst_ok": false,
-   "detail": "400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18646160734043579' does not exist, cannot be loaded due to missing permissions, or does not s",
+   "ok": "2026-12-03T23:01",
+   "laatst_ok": true,
+   "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
@@ -28315,19 +28342,19 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 1066,
-   "views": 1182,
-   "likes": 40,
+   "posts": 30,
+   "reach": 959,
+   "views": 1075,
+   "likes": 38,
    "comments": 0,
    "saves": 2,
    "shares": 0
   },
   "vorige": {
    "posts": 35,
-   "reach": 621,
-   "views": 678,
-   "likes": 18,
+   "reach": 589,
+   "views": 639,
+   "likes": 16,
    "comments": 0,
    "saves": 0,
    "shares": 0
@@ -32958,7 +32985,7 @@
   ],
   "zonder_tekst": 274,
   "mac": {
-   "t": "2026-12-03T19:05+00:00",
+   "t": "2026-12-04T02:18+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -33613,24 +33640,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-04-1",
-    "ref": "Jesaja 40:5",
-    "datum": "2026-12-04",
-    "tijdslot": "04:00",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "hoop",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-04-5",
     "ref": "Psalm 103:2",
