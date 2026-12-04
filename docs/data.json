@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T12:01",
+ "gegenereerd": "2026-12-04T12:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -28267,11 +28267,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-01T22:04:03",
-   "soort": "info",
-   "tekst": "2026-12-01-4 online op instagram: Psalm 86:5"
-  },
-  {
    "t": "2026-12-01T23:15:49",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -28571,6 +28566,13 @@
    "t": "2026-12-04T09:04:25",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-06 (teksten uit de tekstbank)."
+  },
+  {
+   "t": "2026-12-04T12:02:04",
+   "soort": "fout",
+   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort str\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120407020"
   }
  ],
  "recente_fouten": [
@@ -28594,6 +28596,13 @@
    "tekst": "Nieuws (politiek, NOS): \"Inlichtingendienst en techreuzen in VS: 'Versleutelde informatie in gevaar door AI'\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n120312010"
+  },
+  {
+   "t": "2026-12-04T12:02:04",
+   "soort": "fout",
+   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort str\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120407020"
   }
  ],
  "versen_totaal": 300,
@@ -28830,13 +28839,13 @@
   "whatsapp": {
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
-   "detail": "2 bericht(en) verstuurd",
-   "ok": "2026-12-04T07:31"
+   "detail": "1 bericht(en) verstuurd",
+   "ok": "2026-12-04T12:02"
   },
   "nieuws": {
-   "ok": "2026-12-04T07:02",
+   "ok": "2026-12-04T12:02",
    "laatst_ok": true,
-   "detail": "9 nieuwe aanleidingen, 0 voorstellen"
+   "detail": "4 nieuwe aanleidingen, 1 voorstellen"
   },
   "maken": {
    "ok": "2026-12-04T09:04",
@@ -33696,6 +33705,54 @@
   },
   "recent": [
    {
+    "id": "n120412023",
+    "t": "2026-12-04T09:44+01:00",
+    "bron": "NOS",
+    "kop": "Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas",
+    "link": "https://nos.nl/l/2642206",
+    "categorie": "sinterklaas",
+    "zwaar": false,
+    "status": "schrijven",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120412022",
+    "t": "2026-12-04T10:24+01:00",
+    "bron": "NOS",
+    "kop": "Na mislukte sabotagepoging uit eigen kamp is Eisenkot stap dichter bij een Israëlische regering",
+    "link": "https://nos.nl/l/2642211",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120412021",
+    "t": "2026-12-04T11:39+01:00",
+    "bron": "NOS",
+    "kop": "Dwangsommen asielzoekers mogen van rechter niet afgeschaft: kabinet in hoger beroep",
+    "link": "https://nos.nl/l/2642216",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120412020",
+    "t": "2026-12-04T11:51+01:00",
+    "bron": "NOS",
+    "kop": "Kabinet aangesproken door ombudsman op aanpak aardbevingsschade in Drenthe",
+    "link": "https://nos.nl/l/2642219",
+    "categorie": "zwaar",
+    "zwaar": true,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
     "id": "n120407028",
     "t": "2026-12-04T01:12+01:00",
     "bron": "NU.nl",
@@ -33799,9 +33856,58 @@
     "link": "https://nos.nl/l/2642182",
     "categorie": "politiek",
     "zwaar": false,
-    "status": "schrijven",
+    "status": "voorstel",
     "post": null,
-    "opties": null
+    "opties": [
+     {
+      "vers_id": "Proverbs-27-17-17",
+      "ref": "Spreuken 27:17",
+      "tekst": "Ijzer scherpt men met ijzer; alzo scherpt een man het aangezicht zijns naasten.",
+      "zin": "Het nieuws over de overleggen en straffen vormt een gescherpt aanzicht van de complexiteit van politieke en internationale relaties.",
+      "kernwoord": "scherpt",
+      "betekenis": "Spreuken zegt dat we elkaar beter maken. Soms door eerlijke woorden, soms door een goed gesprek. Goede vrienden scherpen je, ook als het schuurt.",
+      "toepassing": "Vraag vandaag een vriend om eerlijk advies over iets waar je mee zit.",
+      "caption": "Het nieuws over de overleggen en straffen vormt een gescherpt aanzicht van de complexiteit van politieke en internationale relaties.\n\n\"Ijzer scherpt men met ijzer; alzo scherpt een man het aangezicht zijns naasten.\"\nSpreuken 27:17\n\nWe hebben elkaar nodig om beter te worden.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-1-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-1-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-1-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-1-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Proverbs-16-24-24",
+      "ref": "Spreuken 16:24",
+      "tekst": "Liefelijke redenen zijn een honigraat, zoet voor de ziel, en medicijn voor het gebeente.",
+      "zin": "Ondanks de moeilijke politieke berichtgeving, zucht ik opgelucht uit, want liefelijke redenen zijn zo nodig in deze tijden.",
+      "kernwoord": "honigraat",
+      "betekenis": "Woorden doen iets met mensen. Vriendelijke woorden zijn als honing: zoet, en ze doen je goed tot in je botten. Een goed woord kan iemands dag veranderen.",
+      "toepassing": "Zeg vandaag tegen iemand iets vriendelijks dat je meent.",
+      "caption": "Ondanks de moeilijke politieke berichtgeving, zucht ik opgelucht uit, want liefelijke redenen zijn zo nodig in deze tijden.\n\n\"Liefelijke redenen zijn een honigraat, zoet voor de ziel, en medicijn voor het gebeente.\"\nSpreuken 16:24\n\nVriendelijke woorden zijn als honing.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-2-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-2-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-2-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-2-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Matthew-7-12-12",
+      "ref": "Mattheüs 7:12",
+      "tekst": "Alle dingen dan, die gij wilt, dat u de mensen zouden doen, doet gij hun ook alzo; want dat is de wet en de profeten.",
+      "zin": "De politieke besprekingen en strafvervolgingen vandaag doen me denken aan Jezus' advies om anderen te behandelen zoals wij zelf behandeld willen worden.",
+      "kernwoord": "doet",
+      "betekenis": "Jezus vat de hele wet samen in één regel. Begin niet met wat anderen voor jou moeten doen, maar met wat jij voor hen kunt doen.",
+      "toepassing": "Bedenk vandaag wat jij fijn zou vinden, en doe dat voor een ander.",
+      "caption": "De politieke besprekingen en strafvervolgingen vandaag doen me denken aan Jezus' advies om anderen te behandelen zoals wij zelf behandeld willen worden.\n\n\"Alle dingen dan, die gij wilt, dat u de mensen zouden doen, doet gij hun ook alzo; want dat is de wet en de profeten.\"\nMattheüs 7:12\n\nDoe voor een ander wat je zelf fijn vindt.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-3-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-3-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-3-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120407020-3-4.jpg"
+      ]
+     }
+    ]
    },
    {
     "id": "n120312010",
@@ -34087,54 +34193,6 @@
     "bron": "NOS",
     "kop": "1/12 in Nieuwsuur: Buma's opdracht • Rusland deporteerde Oekraïense kinderen • Voldoende asielopvang • De Zwarte Zee",
     "link": "https://nos.nl/l/2641815",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120207015",
-    "t": "2026-12-01T17:08+01:00",
-    "bron": "NOS",
-    "kop": "Provincies over asielopvang: 'Achterblijvende gemeenten mogen dans niet ontspringen'",
-    "link": "https://nos.nl/l/2641826",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120207014",
-    "t": "2026-12-01T17:50+01:00",
-    "bron": "NOS",
-    "kop": "Uitspraken FVD'ers bedreigen voortbestaan van radicaal-rechtse Europese partij",
-    "link": "https://nos.nl/l/2641835",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120207013",
-    "t": "2026-12-01T18:40+01:00",
-    "bron": "NOS",
-    "kop": "Kabinet wil Schiphol aantrekkelijk houden, maar niet met echt nieuw beleid",
-    "link": "https://nos.nl/l/2641847",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120207012",
-    "t": "2026-12-01T18:53+01:00",
-    "bron": "NOS",
-    "kop": "Deel Tweede Kamer wil 5 miljoen euro voor simpele woningen voor daklozen",
-    "link": "https://nos.nl/l/2641853",
     "categorie": "politiek",
     "zwaar": false,
     "status": "overgeslagen",
