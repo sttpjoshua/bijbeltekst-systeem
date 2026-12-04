@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T20:16",
+ "gegenereerd": "2026-12-04T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2172,7 +2172,7 @@
    "ref": "Psalm 23:2-3",
    "tekst": "Hij doet mij nederliggen in grazige weiden; Hij voert mij zachtjes aan zeer stille wateren. Hij verkwikt mijn ziel; Hij leidt mij in het spoor der gerechtigheid, om Zijns Naams wil.",
    "hook": "Het is avond en ik lees dit vers voor de tweede keer vandaag.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "vrede_rust",
@@ -2220,10 +2220,12 @@
    ],
    "thumb": "thumbs/2026-12-04-2.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1873006693893395"
+    "facebook": "https://www.facebook.com/1873006693893395",
+    "instagram": "https://www.instagram.com/reel/DgidgA2gzoP/"
    },
    "totaal": {
     "views": 0,
@@ -2286,7 +2288,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-04T19:05+01:00"
+    "facebook": "2026-12-04T19:05+01:00",
+    "instagram": "2026-12-04T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2372,6 +2375,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-04T19:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2410,6 +2423,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -28426,21 +28450,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-02T19:02:55",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-02T19:03:53",
-   "soort": "info",
-   "tekst": "2026-12-02-2 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-02T19:03:53",
-   "soort": "info",
-   "tekst": "2026-12-02-2 online op instagram: Psalm 119:105"
-  },
-  {
    "t": "2026-12-02T20:15:58",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -28732,6 +28741,21 @@
    "t": "2026-12-04T20:16:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-04T20:31:11",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-04T20:32:29",
+   "soort": "info",
+   "tekst": "2026-12-04-2 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-04T20:32:29",
+   "soort": "info",
+   "tekst": "2026-12-04-2 online op instagram: Psalm 23:2-3"
   }
  ],
  "recente_fouten": [
@@ -28942,9 +28966,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-04T19:05",
+   "ok": "2026-12-04T20:32",
    "laatst_ok": true,
-   "detail": "Psalm 130:5 geplaatst"
+   "detail": "Psalm 23:2-3 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-04T06:12",
@@ -29198,7 +29222,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
+   "posts": 34,
    "reach": 1143,
    "views": 1266,
    "likes": 43,
@@ -34531,8 +34555,8 @@
      },
      {
       "optie": "vrede_rust",
-      "online": 3,
-      "gepland": 1,
+      "online": 4,
+      "gepland": 0,
       "n": 11,
       "gem": 0.82,
       "oordeel": "geen duidelijk verschil"
