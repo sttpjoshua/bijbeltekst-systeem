@@ -2,11 +2,6 @@
  {
   "t": "2026-11-16T20:52:03",
   "soort": "info",
-  "tekst": "Zelf opgelost: noodvoorraad aanvullen liep vast op noodposts zonder tijdslot (tekstbank.is_ochtend). Hersteld; noodvoorraad weer 6 klaar."
- },
- {
-  "t": "2026-11-16T20:52:03",
-  "soort": "info",
   "tekst": "Avondcontrole: 3 posts voor 17 nov teruggezet (nu 5), 18 nov had er al 5. Reserveverzen voor 8 posts ingevuld; 4 deel-hooks in de tekstbank vervangen (geen engagement-bait)."
  },
  {
@@ -2552,5 +2547,12 @@
   "t": "2026-12-04T14:35:02",
   "soort": "info",
   "tekst": "Dagelijkse run: 10 posts voor 5 en 6 december gecontroleerd (al gemaakt door het systeem), 4 reserveverzen voor 6 december ingevuld"
+ },
+ {
+  "t": "2026-12-04T17:01:42",
+  "soort": "fout",
+  "tekst": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+  "code": "nieuws_voorstel",
+  "post": "n120412023"
  }
 ]
