@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T14:31",
+ "gegenereerd": "2026-12-04T14:35",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -890,7 +890,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Micha 7:8",
    "caption": "Zeg vandaag: Uw liefde is goed.\n\n\"Verhoor mij, o HEERE, want Uw goedertierenheid is goed; zie mij aan naar de grootheid Uwer barmhartigheden.\"\nPsalm 69:17\n\nGods liefde is goed.\n\nWanneer voelde jij dat God naar je omkeek?",
    "uitleg": "Antwoord mij, God, want Uw liefde is goed. Kijk naar mij met Uw grote ontferming.",
    "media": "docs/media/2026-12/2026-12-06-5.mp4",
@@ -983,7 +983,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 22:5",
    "caption": "Woon jij in Gods liefde?\n\n\"Gelijkerwijs de Vader Mij liefgehad heeft, heb Ik ook u liefgehad; blijft in deze Mijn liefde.\"\nJohannes 15:9\n\nJe mag in Jezus' liefde blijven wonen.\n\nWat betekent het voor jou om in Zijn liefde te blijven?",
    "uitleg": "Zoals de Vader Mij liefheeft, zo heb Ik jullie lief. Blijf in Mijn liefde.",
    "media": "docs/media/2026-12/2026-12-06-4.mp4",
@@ -1075,7 +1075,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 10:12",
    "caption": "Wat heb jij laatst voor een vriend gedaan?\n\n\"Niemand heeft meerder liefde dan deze, dat iemand zijn leven zette voor zijn vrienden.\"\nJohannes 15:13\n\nEchte liefde geeft, ook als het iets kost.\n\nVoor wie zou jij alles geven?",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-06-3.mp4",
@@ -1168,7 +1168,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 91:2",
    "caption": "Wie kun jij vandaag liefhebben zoals Jezus?\n\n\"Een nieuw gebod geef Ik u, dat gij elkander liefhebt; gelijk Ik u liefgehad heb, dat ook gij elkander liefhebt.\"\nJohannes 13:34\n\nLiefhebben zoals Jezus betekent dienen.\n\nHoe kun jij vandaag iemand dienen?",
    "uitleg": "Heb elkaar lief, zoals Ik jullie heb liefgehad.",
    "media": "docs/media/2026-12/2026-12-06-2.mp4",
@@ -28267,16 +28267,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-01T23:15:49",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-01T23:35:06",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 29 posts"
-  },
-  {
    "t": "2026-12-01T23:38:12",
    "soort": "info",
    "tekst": "Snel leren afgelopen: terug naar de normale instellingen"
@@ -28573,6 +28563,16 @@
    "tekst": "Nieuws (politiek, NOS): \"Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort str\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n120407020"
+  },
+  {
+   "t": "2026-12-04T14:33:48",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); muziek wordt door GitHub Actions aangevuld"
+  },
+  {
+   "t": "2026-12-04T14:35:02",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 5 en 6 december gecontroleerd (al gemaakt door het systeem), 4 reserveverzen voor 6 december ingevuld"
   }
  ],
  "recente_fouten": [
@@ -28832,9 +28832,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-03T14:36",
+   "ok": "2026-12-04T14:35",
    "laatst_ok": true,
-   "detail": "10 posts voor 4 en 5 december klaargezet"
+   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
   "whatsapp": {
    "fout": "2026-11-24T19:03",
