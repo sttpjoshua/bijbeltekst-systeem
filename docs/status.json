@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:01:13",
+ "updated": "2026-12-04T06:12:24",
  "agents": {
   "verskiezer": {
    "t": "2026-12-03T09:03:23",
@@ -27,8 +27,8 @@
    "state": "error"
   },
   "analist": {
-   "t": "2026-12-03T04:46:08",
-   "task": "Las cijfers van 23 posts",
+   "t": "2026-12-04T06:10:50",
+   "task": "Las cijfers van 19 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 0,
   "posts_total": 131,
-  "reach_7d": 855,
+  "reach_7d": 1010,
   "best_time": "17:45",
   "next_post": "2026-12-04T04:00:00"
  },
  "learned": "Experiment vorige week (stijl): geen duidelijke winnaar. Per stijl zijn er nog maar 1 tot 10 reels gemeten en de verschillen vallen binnen het toeval. Thema's troost en moed scoren iets beter, maar ook dat is nog onzeker.",
  "platforms": {
-  "instagram": 2590,
+  "instagram": 2747,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,10 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:10",
+   "msg": "Statistieken opgehaald voor 19 posts"
+  },
   {
    "t": "05:16",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -99,10 +103,6 @@
   {
    "t": "19:05",
    "msg": "2026-12-03-5 online op facebook: Jakobus 1:19"
-  },
-  {
-   "t": "19:04",
-   "msg": "2026-12-03-2 online op facebook: Spreuken 12:16"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 10,
+  "ig": 11,
   "fb": 0,
-  "totaal": 10,
-  "week": 3,
+  "totaal": 11,
+  "week": 4,
   "reeks": [
-   5,
    5,
    6,
    7,
@@ -161,13 +160,14 @@
    8,
    9,
    10,
-   10
+   10,
+   11
   ]
  },
  "top_post": {
-  "ref": "Jesaja 41:10",
-  "thumb": "thumbs/2026-12-01-2.jpg",
-  "bereik": 111,
+  "ref": "Psalm 130:6",
+  "thumb": "thumbs/2026-11-30-1.jpg",
+  "bereik": 106,
   "score": 1.85,
   "formaat": "video"
  },
