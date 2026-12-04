@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T17:31",
+ "gegenereerd": "2026-12-04T17:47",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1824,8 +1824,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-04-5.mp4"
    ],
    "thumb": "thumbs/2026-12-04-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgiKnYDBs5k/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1856,11 +1860,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-04T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-04T17:47+01:00"
   },
   {
    "id": "2026-12-04-4",
@@ -28267,16 +28273,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-02T04:02:46",
-   "soort": "info",
-   "tekst": "2026-12-02-1 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-02T04:02:46",
-   "soort": "info",
-   "tekst": "2026-12-02-1 online op instagram: Jesaja 11:1"
-  },
-  {
    "t": "2026-12-02T04:02:55",
    "soort": "info",
    "tekst": "2026-12-02-1 online op facebook: Jesaja 11:1"
@@ -28575,6 +28571,16 @@
    "tekst": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n120412023"
+  },
+  {
+   "t": "2026-12-04T17:47:25",
+   "soort": "info",
+   "tekst": "2026-12-04-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-04T17:47:25",
+   "soort": "info",
+   "tekst": "2026-12-04-5 online op instagram: Psalm 103:2"
   }
  ],
  "recente_fouten": [
@@ -28785,9 +28791,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-04T04:02",
+   "ok": "2026-12-04T17:47",
    "laatst_ok": true,
-   "detail": "Jesaja 40:5 geplaatst"
+   "detail": "Psalm 103:2 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-04T06:12",
@@ -34442,24 +34448,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-04-5",
-    "ref": "Psalm 103:2",
-    "datum": "2026-12-04",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "dankbaarheid",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-04-3",
     "ref": "Psalm 130:5",
