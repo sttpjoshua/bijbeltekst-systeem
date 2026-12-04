@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T07:01",
+ "gegenereerd": "2026-12-04T07:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -28372,9 +28372,9 @@
    "ok": "2026-12-03T21:31"
   },
   "nieuws": {
-   "ok": "2026-12-03T17:01",
+   "ok": "2026-12-04T07:02",
    "laatst_ok": true,
-   "detail": "0 nieuwe aanleidingen, 1 voorstellen"
+   "detail": "9 nieuwe aanleidingen, 0 voorstellen"
   },
   "maken": {
    "ok": "2026-12-03T09:04",
@@ -33217,7 +33217,7 @@
   ],
   "zonder_tekst": 274,
   "mac": {
-   "t": "2026-12-04T02:18+00:00",
+   "t": "2026-12-04T05:48+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -33233,6 +33233,114 @@
    "licht_automatisch": true
   },
   "recent": [
+   {
+    "id": "n120407028",
+    "t": "2026-12-04T01:12+01:00",
+    "bron": "NU.nl",
+    "kop": "Live | Oekraïne | Polen waarschuwt voor mankementen in luchtverdediging NAVO",
+    "link": "https://www.nu.nl/spanningen-oekraine/6418692/oekraine-polen-waarschuwt-voor-mankementen-in-luchtverdediging-navo.html",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120407027",
+    "t": "2026-12-03T15:27+01:00",
+    "bron": "NOS",
+    "kop": "3/12 in Nieuwsuur: Reconstructie schietincident gevangenis • Verhoor Jensen Huang • Wetsvoorstel verbod politieke partijen",
+    "link": "https://nos.nl/l/2642103",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120407026",
+    "t": "2026-12-03T17:25+01:00",
+    "bron": "NOS",
+    "kop": "Rechter verbiedt afschaffen dwangsommen voor IND in asielzaken",
+    "link": "https://nos.nl/l/2642116",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120407025",
+    "t": "2026-12-03T19:58+01:00",
+    "bron": "NOS",
+    "kop": "Nederland weigert zeven keer zoveel Oekraïners sinds aanscherping opvangregels",
+    "link": "https://nos.nl/l/2642153",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120407024",
+    "t": "2026-12-03T18:33+01:00",
+    "bron": "NOS",
+    "kop": "Minister wil inkomensval door belastingmaatregel voorkomen, maar weet nog niet hoe",
+    "link": "https://nos.nl/l/2642138",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120407023",
+    "t": "2026-12-03T22:26+01:00",
+    "bron": "NOS",
+    "kop": "Provincie Overijssel haalt gevoelige informatie over bruggen en sluizen offline",
+    "link": "https://nos.nl/l/2642169",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120407022",
+    "t": "2026-12-04T06:44+01:00",
+    "bron": "NOS",
+    "kop": "Europa bespreekt schaduwvloot Rusland: 'We hebben je in de smiezen, is de boodschap'",
+    "link": "https://nos.nl/l/2642179",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120407021",
+    "t": "2026-12-04T06:57+01:00",
+    "bron": "NOS",
+    "kop": "Duizenden op de vlucht en 62 doden na onafhankelijkheidsprotesten in Papoea",
+    "link": "https://nos.nl/l/2642180",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120407020",
+    "t": "2026-12-04T07:01+01:00",
+    "bron": "NOS",
+    "kop": "Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort straf",
+    "link": "https://nos.nl/l/2642182",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "schrijven",
+    "post": null,
+    "opties": null
+   },
    {
     "id": "n120312010",
     "t": "2026-12-03T11:29+01:00",
@@ -33565,114 +33673,6 @@
     "bron": "NOS",
     "kop": "Deel Tweede Kamer wil 5 miljoen euro voor simpele woningen voor daklozen",
     "link": "https://nos.nl/l/2641853",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120207011",
-    "t": "2026-12-01T18:58+01:00",
-    "bron": "NOS",
-    "kop": "Brug over Dnjepr ingestort bij zware Russische aanvallen op Oekraïne",
-    "link": "https://nos.nl/l/2641856",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120207010",
-    "t": "2026-12-01T20:58+01:00",
-    "bron": "NOS",
-    "kop": "Israëlische kolonisten stichten brand in kerken bij Ramallah",
-    "link": "https://nos.nl/l/2641881",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "verlopen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120117014",
-    "t": "2026-12-01T16:12+01:00",
-    "bron": "NU.nl",
-    "kop": "Student op kerstmarkt in het Duitse Trier dreigde met zelfmoordaanslag",
-    "link": "https://www.nu.nl/buitenland/6418428/student-op-kerstmarkt-in-het-duitse-trier-dreigde-met-zelfmoordaanslag.html",
-    "categorie": "zwaar",
-    "zwaar": true,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120117013",
-    "t": "2026-12-01T16:51+01:00",
-    "bron": "NU.nl",
-    "kop": "Israëlische extremisten steken kerken in brand op Westelijke Jordaanoever",
-    "link": "https://www.nu.nl/midden-oostenconflict/6418440/israelische-extremisten-steken-kerken-in-brand-op-westelijke-jordaanoever.html",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120117012",
-    "t": "2026-12-01T16:02+01:00",
-    "bron": "NOS",
-    "kop": "1/12 in Nieuwsuur: De opdracht van Buma • Rusland deporteerde Oekraïense kinderen • Voldoende asielopvang • Strijd om de Zwarte Zee",
-    "link": "https://nos.nl/l/2641815",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120117011",
-    "t": "2026-12-01T14:35+01:00",
-    "bron": "NOS",
-    "kop": "VN-rapport toont aan: Israël pleegde oorlogsmisdaden in Libanon",
-    "link": "https://nos.nl/l/2641800",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120117010",
-    "t": "2026-12-01T15:51+01:00",
-    "bron": "NOS",
-    "kop": "Duitse OM: student dreigde met zelfmoordaanslag in Trier",
-    "link": "https://nos.nl/l/2641811",
-    "categorie": "zwaar",
-    "zwaar": true,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120112014",
-    "t": "2026-12-01T10:42+01:00",
-    "bron": "NU.nl",
-    "kop": "Video | Zelensky ontmoet topgeneraal NAVO en Amerikaanse delegatie in Kyiv",
-    "link": "https://www.nu.nl/332798/video/president-zelensky-ontmoet-europese-delegatie-en-amerikaanse-legerleiding.html",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120112013",
-    "t": "2026-12-01T11:30+01:00",
-    "bron": "NU.nl",
-    "kop": "VN ziet voldoende bewijs dat Israël oorlogsmisdaden pleegde in Libanon",
-    "link": "https://www.nu.nl/midden-oostenconflict/6418383/vn-ziet-voldoende-bewijs-dat-israel-oorlogsmisdaden-pleegde-in-libanon.html",
     "categorie": "politiek",
     "zwaar": false,
     "status": "overgeslagen",
