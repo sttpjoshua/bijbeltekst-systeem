@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T20:02",
+ "gegenereerd": "2026-12-04T20:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1850,6 +1850,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-04T19:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -1888,6 +1898,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -2055,8 +2076,36 @@
     "instagram": "https://www.instagram.com/reel/DgiTgTMoYzQ/",
     "facebook": "https://www.facebook.com/1505773224799382"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 3,
+    "reach": 3,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 3,
+     "reach": 3,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2084,7 +2133,30 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 3,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-04T19:05+01:00",
     "facebook": "2026-12-04T19:05+01:00"
@@ -2153,8 +2225,26 @@
    "links": {
     "facebook": "https://www.facebook.com/1873006693893395"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2182,7 +2272,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "facebook": "2026-12-04T19:05+01:00"
    },
@@ -28324,11 +28426,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-02T17:47:22",
-   "soort": "info",
-   "tekst": "2026-12-02-5 online op instagram: Mattheüs 6:27"
-  },
-  {
    "t": "2026-12-02T19:02:55",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -28630,6 +28727,11 @@
    "t": "2026-12-04T19:05:17",
    "soort": "info",
    "tekst": "2026-12-04-2 online op facebook: Psalm 23:2-3"
+  },
+  {
+   "t": "2026-12-04T20:16:06",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -29097,8 +29199,8 @@
  "weken": {
   "deze": {
    "posts": 33,
-   "reach": 1140,
-   "views": 1263,
+   "reach": 1143,
+   "views": 1266,
    "likes": 43,
    "comments": 0,
    "saves": 2,
