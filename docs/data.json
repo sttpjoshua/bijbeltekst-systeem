@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-05T14:31",
+ "gegenereerd": "2026-12-05T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -890,7 +890,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 51:3",
    "caption": "Eén gebod.\n\n\"Dit is Mijn gebod, dat gij elkander liefhebt, gelijkerwijs Ik u liefgehad heb.\"\nJohannes 15:12\n\nLiefhebben zoals Jezus begint bij geliefd zijn.",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-07-5-1.jpg",
@@ -985,7 +985,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Johannes 4:10",
    "caption": "Waar zag jij Gods liefde in een ander?\n\n\"Niemand heeft ooit God aanschouwd; indien wij elkander liefhebben, zo blijft God in ons, en Zijn liefde is in ons volmaakt.\"\n1 Johannes 4:12\n\nIn liefde wordt God zichtbaar.\n\nWaar zag jij God in de liefde van iemand anders?",
    "uitleg": "Niemand heeft God ooit gezien. Maar als we van elkaar houden, woont God in ons.",
    "media": "docs/media/2026-12/2026-12-07-4.mp4",
@@ -1077,7 +1077,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Efeze 5:2",
    "caption": "Lees dit vers en onderstreep het woord 'maar'.\n\n\"Want de Heere zal niet verstoten in eeuwigheid. Maar als Hij bedroefd heeft, zo zal Hij Zich ontfermen, naar de grootheid Zijner goedertierenheden.\"\nKlaagliederen 3:31-32\n\nNa verdriet komt Gods ontferming.",
    "uitleg": "God laat je niet voor altijd los. Na verdriet komt Zijn ontferming.",
    "media": "docs/media/2026-12/2026-12-07-3.mp4",
@@ -1168,7 +1168,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Lukas 6:31",
    "caption": "Wat is jouw maar God-moment?\n\n\"Maar God, Die rijk is in barmhartigheid door Zijn grote liefde, waarmede Hij ons liefgehad heeft.\"\nEfeze 2:4\n\nGod is rijk aan liefde.\n\nWaar heeft God jouw verhaal omgedraaid?",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-07-2.mp4",
@@ -29307,16 +29307,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-03T04:46:08",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 23 posts"
-  },
-  {
-   "t": "2026-12-03T05:15:51",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-03T09:04:56",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-05 (teksten uit de tekstbank)."
@@ -29615,6 +29605,16 @@
    "t": "2026-12-05T14:18:37",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 25 posts"
+  },
+  {
+   "t": "2026-12-05T14:34:36",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbrak in deze sessie); geen probleem, de posts waren al gemaakt"
+  },
+  {
+   "t": "2026-12-05T14:34:37",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 6 en 7 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 7 december"
   }
  ],
  "recente_fouten": [
@@ -29879,7 +29879,7 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-04T14:35",
+   "ok": "2026-12-05T14:34",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
