@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-05T21:15",
+ "gegenereerd": "2026-12-05T21:31",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1849,6 +1849,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-05T19:02+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -1887,6 +1897,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -29469,11 +29490,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-03T19:04:57",
-   "soort": "info",
-   "tekst": "2026-12-03-2 online op facebook: Spreuken 12:16"
-  },
-  {
    "t": "2026-12-03T19:05:04",
    "soort": "info",
    "tekst": "2026-12-03-5 online op facebook: Jakobus 1:19"
@@ -29775,6 +29791,11 @@
    "t": "2026-12-05T20:33:07",
    "soort": "info",
    "tekst": "2026-12-05-3 online op instagram: Mattheüs 11:28"
+  },
+  {
+   "t": "2026-12-05T21:31:12",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
