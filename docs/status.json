@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:01:38",
+ "updated": "2026-12-05T12:17:13",
  "agents": {
   "verskiezer": {
    "t": "2026-12-05T09:02:58",
@@ -17,13 +17,13 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-05T04:03:44",
-   "task": "Postte Romeinen 13:12 op instagram",
+   "t": "2026-12-05T12:17:13",
+   "task": "Postte Mattheüs 22:39 op instagram",
    "state": "done"
   },
   "controller": {
-   "t": "2026-12-04T17:01:42",
-   "task": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder N",
+   "t": "2026-12-05T12:01:45",
+   "task": "Nieuws (politiek, NOS): \"Trump benoemt Mike Waltz, die journalist aan ",
    "state": "error"
   },
   "analist": {
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "12:17",
+   "msg": "2026-12-05-5 online op instagram: Mattheüs 22:39"
+  },
+  {
+   "t": "12:17",
+   "msg": "2026-12-05-5 ook als story geplaatst"
+  },
+  {
+   "t": "12:01",
+   "msg": "Nieuws (politiek, NOS): \"Trump benoemt Mike Waltz, die journalist aan geheime chat toevoegde, tot perschef\". V"
+  },
   {
    "t": "09:04",
    "msg": "Zelfstandig 5 posts klaargezet voor 2026-12-07 (teksten uit de tekstbank)."
@@ -91,18 +103,6 @@
   {
    "t": "21:45",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "20:32",
-   "msg": "2026-12-04-2 online op instagram: Psalm 23:2-3"
-  },
-  {
-   "t": "20:32",
-   "msg": "2026-12-04-2 ook als story geplaatst"
-  },
-  {
-   "t": "20:31",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -128,8 +128,8 @@
   },
   {
    "naam": "Statistieken",
-   "kleur": "groen",
-   "tekst": "ok"
+   "kleur": "oranje",
+   "tekst": "te lang stil"
   },
   {
    "naam": "Sleutel IG",
