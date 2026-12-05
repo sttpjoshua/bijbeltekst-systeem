@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-05T17:01",
+ "gegenereerd": "2026-12-05T17:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -29307,11 +29307,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-03T09:04:56",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-05 (teksten uit de tekstbank)."
-  },
-  {
    "t": "2026-12-03T12:01:51",
    "soort": "fout",
    "tekst": "Nieuws (winter, NU.nl): \"Explainer | Het was behoorlijk koud, maar waar is de sneeuw?\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
@@ -29615,16 +29610,16 @@
    "t": "2026-12-05T14:34:37",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 6 en 7 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 7 december"
+  },
+  {
+   "t": "2026-12-05T17:01:57",
+   "soort": "fout",
+   "tekst": "Nieuws (winter, NOS): \"Aanval op koper- en goudmijn in Pakistan, 'tientallen mensen gegijzeld'\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120512011"
   }
  ],
  "recente_fouten": [
-  {
-   "t": "2026-12-03T17:01:48",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Inlichtingendienst en techreuzen in VS: 'Versleutelde informatie in gevaar door AI'\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120312010"
-  },
   {
    "t": "2026-12-04T12:02:04",
    "soort": "fout",
@@ -29645,6 +29640,13 @@
    "tekst": "Nieuws (politiek, NOS): \"Trump benoemt Mike Waltz, die journalist aan geheime chat toevoegde, tot perschef\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n120507010"
+  },
+  {
+   "t": "2026-12-05T17:01:57",
+   "soort": "fout",
+   "tekst": "Nieuws (winter, NOS): \"Aanval op koper- en goudmijn in Pakistan, 'tientallen mensen gegijzeld'\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120512011"
   }
  ],
  "versen_totaal": 300,
@@ -29887,12 +29889,12 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-05T13:02"
+   "ok": "2026-12-05T17:02"
   },
   "nieuws": {
-   "ok": "2026-12-05T12:01",
+   "ok": "2026-12-05T17:01",
    "laatst_ok": true,
-   "detail": "2 nieuwe aanleidingen, 1 voorstellen"
+   "detail": "0 nieuwe aanleidingen, 1 voorstellen"
   },
   "maken": {
    "ok": "2026-12-05T09:04",
@@ -34765,9 +34767,57 @@
     "link": "https://nos.nl/l/2642351",
     "categorie": "winter",
     "zwaar": false,
-    "status": "schrijven",
+    "status": "voorstel",
     "post": null,
-    "opties": null
+    "opties": [
+     {
+      "vers_id": "Proverbs-24-14-14",
+      "ref": "Spreuken 24:14",
+      "tekst": "Zodanig is de kennis der wijsheid voor uw ziel; als gij ze vindt, zo zal er beloning wezen, en uw verwachting zal niet afgesneden worden.",
+      "zin": "Een geïsoleerd gevoel na dit bericht, maar ik weet dat de wijsheid mij beloning brengt als ik rustig blijf.",
+      "kernwoord": "verwachting",
+      "betekenis": "Spreuken vergelijkt wijsheid met honing: zoet en goed voor je. Wie wijsheid zoekt, bouwt aan een toekomst. Je hoop wordt niet afgesneden.",
+      "toepassing": "Lees vandaag een paar minuten in Spreuken en neem één zin mee de dag in.",
+      "caption": "Een geïsoleerd gevoel na dit bericht, maar ik weet dat de wijsheid mij beloning brengt als ik rustig blijf.\n\n\"Zodanig is de kennis der wijsheid voor uw ziel; als gij ze vindt, zo zal er beloning wezen, en uw verwachting zal niet afgesneden worden.\"\nSpreuken 24:14\n\nJe hoop wordt niet afgesneden.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-1-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-1-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-1-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-1-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Proverbs-24-3-3",
+      "ref": "Spreuken 24:3",
+      "tekst": "Door wijsheid wordt een huis gebouwd, en door verstandigheid bevestigd.",
+      "zin": "De stilte na het nieuws over het gegijzelde leek vandaag anders, alsof de rust van mijn leven even was geschud.",
+      "kernwoord": "huis",
+      "betekenis": "Een goed huis, en ook een goed gezin of leven, bouw je niet alleen met stenen. Wijsheid en verstand zijn het fundament dat blijft staan.",
+      "toepassing": "Vraag God vandaag om wijsheid voor de mensen met wie je samenwoont.",
+      "caption": "De stilte na het nieuws over het gegijzelde leek vandaag anders, alsof de rust van mijn leven even was geschud.\n\n\"Door wijsheid wordt een huis gebouwd, en door verstandigheid bevestigd.\"\nSpreuken 24:3\n\nWijsheid bouwt een thuis.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-2-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-2-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-2-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-2-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Proverbs-19-20-20",
+      "ref": "Spreuken 19:20",
+      "tekst": "Hoor raad, en ontvang tucht, opdat gij in uw laatste wijs zijt.",
+      "zin": "Een nieuwsitem over gegijzelden maakt me weer nadenken over de waarde van rust en wijsheid in onzekere tijden.",
+      "kernwoord": "raad",
+      "betekenis": "Wijsheid groeit niet vanzelf. Spreuken zegt: wie leert luisteren naar raad, ook als die schuurt, wordt met de jaren wijs.",
+      "toepassing": "Bedank vandaag iemand die je ooit eerlijk advies gaf.",
+      "caption": "Een nieuwsitem over gegijzelden maakt me weer nadenken over de waarde van rust en wijsheid in onzekere tijden.\n\n\"Hoor raad, en ontvang tucht, opdat gij in uw laatste wijs zijt.\"\nSpreuken 19:20\n\nLuisteren maakt wijs.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-3-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-3-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120512011-3-3.jpg"
+      ]
+     }
+    ]
    },
    {
     "id": "n120512010",
@@ -34886,7 +34936,7 @@
     "link": "https://nos.nl/l/2642206",
     "categorie": "sinterklaas",
     "zwaar": false,
-    "status": "voorstel",
+    "status": "verlopen",
     "post": null,
     "opties": [
      {
@@ -35078,7 +35128,7 @@
     "link": "https://nos.nl/l/2642182",
     "categorie": "politiek",
     "zwaar": false,
-    "status": "voorstel",
+    "status": "verlopen",
     "post": null,
     "opties": [
      {
