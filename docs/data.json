@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-05T20:15",
+ "gegenereerd": "2026-12-05T20:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1774,7 +1774,7 @@
    "ref": "Mattheüs 22:39",
    "tekst": "En het tweede aan dit gelijk, is: Gij zult uw naaste liefhebben als uzelven.",
    "hook": "Wie is jouw naaste vandaag?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "liefde",
@@ -1824,10 +1824,12 @@
    ],
    "thumb": "thumbs/2026-12-05-5.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DgkJobMRO9G/"
+    "instagram": "https://www.instagram.com/reel/DgkJobMRO9G/",
+    "facebook": "https://www.facebook.com/1740360774472485"
    },
    "totaal": {
     "views": 128,
@@ -1890,7 +1892,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-05T12:17+01:00"
+    "instagram": "2026-12-05T12:17+01:00",
+    "facebook": "2026-12-05T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2032,7 +2035,7 @@
    "ref": "Mattheüs 11:28",
    "tekst": "Komt herwaarts tot Mij, allen die vermoeid en belast zijt, en Ik zal u rust geven.",
    "hook": "Een rommelige zaterdag, en dit vers midden in de chaos.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "salie",
     "thema": "troost",
@@ -2081,10 +2084,12 @@
    ],
    "thumb": "thumbs/2026-12-05-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1871278990561870"
+    "facebook": "https://www.facebook.com/1871278990561870",
+    "instagram": "https://www.instagram.com/reel/DglCUWzoZyr/"
    },
    "totaal": {
     "views": 0,
@@ -2147,7 +2152,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-05T19:05+01:00"
+    "facebook": "2026-12-05T19:05+01:00",
+    "instagram": "2026-12-05T20:33+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -29463,21 +29469,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-03T19:04:41",
-   "soort": "info",
-   "tekst": "2026-12-03-4 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-03T19:04:41",
-   "soort": "info",
-   "tekst": "2026-12-03-4 online op instagram: Spreuken 16:9"
-  },
-  {
-   "t": "2026-12-03T19:04:48",
-   "soort": "info",
-   "tekst": "2026-12-03-4 online op facebook: Spreuken 16:9"
-  },
-  {
    "t": "2026-12-03T19:04:57",
    "soort": "info",
    "tekst": "2026-12-03-2 online op facebook: Spreuken 12:16"
@@ -29769,6 +29760,21 @@
    "t": "2026-12-05T20:15:51",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-05T20:31:23",
+   "soort": "info",
+   "tekst": "2026-12-05-5 online op facebook: Mattheüs 22:39"
+  },
+  {
+   "t": "2026-12-05T20:33:07",
+   "soort": "info",
+   "tekst": "2026-12-05-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-05T20:33:07",
+   "soort": "info",
+   "tekst": "2026-12-05-3 online op instagram: Mattheüs 11:28"
   }
  ],
  "recente_fouten": [
@@ -29984,9 +29990,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-05T19:05",
+   "ok": "2026-12-05T20:33",
    "laatst_ok": true,
-   "detail": "Jozua 1:9 geplaatst"
+   "detail": "Mattheüs 11:28 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-05T14:19",
@@ -30018,9 +30024,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-05T19:05",
+   "ok": "2026-12-05T20:31",
    "laatst_ok": true,
-   "detail": "Mattheüs 11:28 geplaatst"
+   "detail": "Mattheüs 22:39 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-05T14:19",
@@ -30246,10 +30252,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 32,
-   "reach": 1450,
-   "views": 1609,
-   "likes": 57,
+   "posts": 34,
+   "reach": 1558,
+   "views": 1737,
+   "likes": 63,
    "comments": 0,
    "saves": 2,
    "shares": 0
@@ -35555,8 +35561,8 @@
     "opties": [
      {
       "optie": "troost",
-      "online": 6,
-      "gepland": 2,
+      "online": 7,
+      "gepland": 1,
       "n": 21,
       "gem": 1.03,
       "oordeel": "geen duidelijk verschil"
@@ -35571,8 +35577,8 @@
      },
      {
       "optie": "liefde",
-      "online": 2,
-      "gepland": 8,
+      "online": 3,
+      "gepland": 7,
       "n": 7,
       "gem": 1.14,
       "oordeel": "geen duidelijk verschil"
