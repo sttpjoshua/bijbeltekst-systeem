@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:15:51",
+ "updated": "2026-12-05T14:19:57",
  "agents": {
   "verskiezer": {
    "t": "2026-12-05T09:02:58",
@@ -27,8 +27,8 @@
    "state": "error"
   },
   "analist": {
-   "t": "2026-12-04T06:10:50",
-   "task": "Las cijfers van 19 posts",
+   "t": "2026-12-05T14:18:37",
+   "task": "Las cijfers van 25 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 0,
   "posts_total": 136,
-  "reach_7d": 903,
+  "reach_7d": 1209,
   "best_time": "17:45",
   "next_post": "2026-12-05T04:00:00"
  },
  "learned": "Experiment vorige week (stijl): geen duidelijke winnaar. Per stijl zijn er nog maar 1 tot 10 reels gemeten en de verschillen vallen binnen het toeval. Thema's troost en moed scoren iets beter, maar ook dat is nog onzeker.",
  "platforms": {
-  "instagram": 2747,
+  "instagram": 3056,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,10 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "14:18",
+   "msg": "Statistieken opgehaald voor 25 posts"
+  },
   {
    "t": "13:31",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -99,10 +103,6 @@
   {
    "t": "22:08",
    "msg": "2026-12-04-4 online op instagram: Psalm 143:8"
-  },
-  {
-   "t": "22:08",
-   "msg": "2026-12-04-4 story mislukt (post zelf staat wel online): Instagram verwerking duurde te lang"
   }
  ],
  "lampen": [
@@ -128,8 +128,8 @@
   },
   {
    "naam": "Statistieken",
-   "kleur": "oranje",
-   "tekst": "te lang stil"
+   "kleur": "groen",
+   "tekst": "ok"
   },
   {
    "naam": "Sleutel IG",
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 11,
+  "ig": 15,
   "fb": 0,
-  "totaal": 11,
-  "week": 4,
+  "totaal": 15,
+  "week": 8,
   "reeks": [
-   5,
    6,
    7,
    7,
@@ -161,14 +160,15 @@
    9,
    10,
    10,
-   11
+   11,
+   15
   ]
  },
  "top_post": {
-  "ref": "Psalm 130:6",
-  "thumb": "thumbs/2026-11-30-1.jpg",
-  "bereik": 106,
-  "score": 1.85,
+  "ref": "Psalm 103:2",
+  "thumb": "thumbs/2026-12-04-5.jpg",
+  "bereik": 62,
+  "score": 2.44,
   "formaat": "video"
  },
  "snel_leren": null
