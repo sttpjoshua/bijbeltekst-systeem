@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-04T22:08",
+ "gegenereerd": "2026-12-05T04:03",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1732,8 +1732,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-05-1.mp4"
    ],
    "thumb": "thumbs/2026-12-05-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgjRERET1o4/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1764,11 +1768,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-05T04:03+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-05T04:03+01:00"
   },
   {
    "id": "2026-12-04-5",
@@ -1983,8 +1989,36 @@
     "instagram": "https://www.instagram.com/reel/DgioG0VI6o_/",
     "facebook": "https://www.facebook.com/2385641128938922"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2012,7 +2046,30 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-04T22:08+01:00",
     "facebook": "2026-12-04T22:08+01:00"
@@ -28480,21 +28537,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-02T21:31:04",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-02T21:45:50",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-02T22:04:23",
-   "soort": "info",
-   "tekst": "2026-12-02-5 online op facebook: Mattheüs 6:27"
-  },
-  {
    "t": "2026-12-02T22:04:30",
    "soort": "info",
    "tekst": "2026-12-02-2 online op facebook: Psalm 119:105"
@@ -28786,6 +28828,21 @@
    "t": "2026-12-04T22:08:52",
    "soort": "info",
    "tekst": "2026-12-04-4 online op facebook: Psalm 143:8"
+  },
+  {
+   "t": "2026-12-04T23:15:54",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-05T04:03:44",
+   "soort": "info",
+   "tekst": "2026-12-05-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-05T04:03:44",
+   "soort": "info",
+   "tekst": "2026-12-05-1 online op instagram: Romeinen 13:12"
   }
  ],
  "recente_fouten": [
@@ -28996,9 +29053,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-04T22:08",
+   "ok": "2026-12-05T04:03",
    "laatst_ok": true,
-   "detail": "Psalm 143:8 geplaatst"
+   "detail": "Romeinen 13:12 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-04T06:12",
@@ -29024,7 +29081,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-04T22:01",
+   "ok": "2026-12-04T23:02",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
@@ -29252,21 +29309,21 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 1189,
-   "views": 1334,
-   "likes": 45,
+   "posts": 30,
+   "reach": 1071,
+   "views": 1199,
+   "likes": 41,
    "comments": 0,
-   "saves": 2,
+   "saves": 1,
    "shares": 0
   },
   "vorige": {
    "posts": 35,
-   "reach": 590,
-   "views": 640,
-   "likes": 16,
+   "reach": 512,
+   "views": 570,
+   "likes": 13,
    "comments": 0,
-   "saves": 0,
+   "saves": 1,
    "shares": 0
   }
  },
@@ -33901,7 +33958,7 @@
   ],
   "zonder_tekst": 274,
   "mac": {
-   "t": "2026-12-04T12:58+00:00",
+   "t": "2026-12-05T01:07+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -34653,24 +34710,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-05-1",
-    "ref": "Romeinen 13:12",
-    "datum": "2026-12-05",
-    "tijdslot": "04:00",
-    "tests": [
-     {
-      "dimensie": "thema",
-      "optie": "hoop",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-05-5",
     "ref": "Mattheüs 22:39",
