@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-05T21:31",
+ "gegenereerd": "2026-12-05T21:45",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2113,12 +2113,12 @@
     "instagram": "https://www.instagram.com/reel/DglCUWzoZyr/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 29,
+    "reach": 15,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
-    "saves": 0
+    "saves": 1
    },
    "per_platform": {
     "facebook": {
@@ -2128,6 +2128,16 @@
      "comments": null,
      "shares": null,
      "saves": null,
+     "follows": null,
+     "t": null
+    },
+    "instagram": {
+     "views": 29,
+     "reach": 15,
+     "likes": 3,
+     "comments": 0,
+     "shares": 0,
+     "saves": 1,
      "follows": null,
      "t": null
     }
@@ -2168,6 +2178,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 29,
+      "reach": 15,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
       "follows": null
      }
     }
@@ -29490,11 +29511,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-03T19:05:04",
-   "soort": "info",
-   "tekst": "2026-12-03-5 online op facebook: Jakobus 1:19"
-  },
-  {
    "t": "2026-12-03T20:16:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 6 posts vastgelegd"
@@ -29796,6 +29812,11 @@
    "t": "2026-12-05T21:31:12",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-05T21:45:52",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -30068,7 +30089,7 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-05T20:33"
+   "ok": "2026-12-05T21:31"
   },
   "nieuws": {
    "ok": "2026-12-05T17:01",
@@ -30274,11 +30295,11 @@
  "weken": {
   "deze": {
    "posts": 34,
-   "reach": 1558,
-   "views": 1737,
-   "likes": 63,
+   "reach": 1573,
+   "views": 1766,
+   "likes": 66,
    "comments": 0,
-   "saves": 2,
+   "saves": 3,
    "shares": 0
   },
   "vorige": {
@@ -34922,7 +34943,7 @@
   ],
   "zonder_tekst": 274,
   "mac": {
-   "t": "2026-12-05T12:46+00:00",
+   "t": "2026-12-05T18:39+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
