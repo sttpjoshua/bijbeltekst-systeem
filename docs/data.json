@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-06T12:01",
+ "gegenereerd": "2026-12-06T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1824,8 +1824,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-06-5.mp4"
    ],
    "thumb": "thumbs/2026-12-06-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgmubIvxPnF/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1856,11 +1860,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-06T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-06T12:17+01:00"
   },
   {
    "id": "2026-12-06-4",
@@ -30034,21 +30040,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-04T04:02:56",
-   "soort": "info",
-   "tekst": "2026-12-04-1 online op instagram: Jesaja 40:5"
-  },
-  {
-   "t": "2026-12-04T05:16:07",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-04T06:10:50",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 19 posts"
-  },
-  {
    "t": "2026-12-04T09:04:25",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-06 (teksten uit de tekstbank)."
@@ -30340,16 +30331,26 @@
    "t": "2026-12-06T09:04:08",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-08 (teksten uit de tekstbank)."
+  },
+  {
+   "t": "2026-12-06T12:01:40",
+   "soort": "fout",
+   "tekst": "Nieuws (politiek, NOS): \"Russische bombardementen intensiveren maar aan de frontlinie winnen de Oekraïners\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120607010"
+  },
+  {
+   "t": "2026-12-06T12:17:07",
+   "soort": "info",
+   "tekst": "2026-12-06-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-06T12:17:08",
+   "soort": "info",
+   "tekst": "2026-12-06-5 online op instagram: Psalm 69:17"
   }
  ],
  "recente_fouten": [
-  {
-   "t": "2026-12-04T12:02:04",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort str\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120407020"
-  },
   {
    "t": "2026-12-04T17:01:42",
    "soort": "fout",
@@ -30370,6 +30371,13 @@
    "tekst": "Nieuws (winter, NOS): \"Aanval op koper- en goudmijn in Pakistan, 'tientallen mensen gegijzeld'\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n120512011"
+  },
+  {
+   "t": "2026-12-06T12:01:40",
+   "soort": "fout",
+   "tekst": "Nieuws (politiek, NOS): \"Russische bombardementen intensiveren maar aan de frontlinie winnen de Oekraïners\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120607010"
   }
  ],
  "versen_totaal": 300,
@@ -30555,9 +30563,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-06T04:02",
+   "ok": "2026-12-06T12:17",
    "laatst_ok": true,
-   "detail": "Psalm 25:5 geplaatst"
+   "detail": "Psalm 69:17 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-05T14:19",
@@ -30611,13 +30619,13 @@
   "whatsapp": {
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
-   "detail": "3 bericht(en) verstuurd",
-   "ok": "2026-12-06T10:03"
+   "detail": "1 bericht(en) verstuurd",
+   "ok": "2026-12-06T12:01"
   },
   "nieuws": {
-   "ok": "2026-12-06T07:01",
+   "ok": "2026-12-06T12:01",
    "laatst_ok": true,
-   "detail": "7 nieuwe aanleidingen, 0 voorstellen"
+   "detail": "3 nieuwe aanleidingen, 1 voorstellen"
   },
   "maken": {
    "ok": "2026-12-06T09:04",
@@ -35483,6 +35491,42 @@
   },
   "recent": [
    {
+    "id": "n120612012",
+    "t": "2026-12-04T20:23+01:00",
+    "bron": "NOS",
+    "kop": "Nieuwe COA-baas wil dat gemeenten niet langer groepen asielzoekers weigeren",
+    "link": "https://nos.nl/l/2642305",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120612011",
+    "t": "2026-12-06T08:19+01:00",
+    "bron": "NOS",
+    "kop": "Wekdienst 6/12: COC bestaat 80 jaar • Demonstratie voor Internationaal Strafhof",
+    "link": "https://nos.nl/l/2642514",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120612010",
+    "t": "2026-12-06T11:00+01:00",
+    "bron": "NOS",
+    "kop": "Israël doodt leider gewapende tak Hamas bij luchtaanval Gaza",
+    "link": "https://nos.nl/l/2642534",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
     "id": "n120607016",
     "t": "2026-12-05T07:37+01:00",
     "bron": "NOS",
@@ -35490,7 +35534,7 @@
     "link": "https://nos.nl/l/2642350",
     "categorie": "sinterklaas",
     "zwaar": false,
-    "status": "schrijven",
+    "status": "verlopen",
     "post": null,
     "opties": null
    },
@@ -35562,9 +35606,58 @@
     "link": "https://nos.nl/l/2642504",
     "categorie": "politiek",
     "zwaar": false,
-    "status": "schrijven",
+    "status": "voorstel",
     "post": null,
-    "opties": null
+    "opties": [
+     {
+      "vers_id": "Psalms-125-1-1",
+      "ref": "Psalm 125:1",
+      "tekst": "Die op den HEERE vertrouwen, zijn als de berg Sion, die niet wankelt, maar blijft in eeuwigheid.",
+      "zin": "De oorlog in Oekraïne gaat voort, maar ik blijf sterk in de wetenschap dat rust en vrede komen, zoals de bergen onveranderlijk blijven.",
+      "kernwoord": "wankelt",
+      "betekenis": "De dichter kijkt naar de berg Sion. Die staat er al eeuwen en beweegt niet. Zo stevig sta je als je op God vertrouwt. Niet omdat je zelf zo sterk bent.",
+      "toepassing": "Wat brengt je aan het wankelen? Zeg vandaag: ik sta vast door God.",
+      "caption": "De oorlog in Oekraïne gaat voort, maar ik blijf sterk in de wetenschap dat rust en vrede komen, zoals de bergen onveranderlijk blijven.\n\n\"Die op den HEERE vertrouwen, zijn als de berg Sion, die niet wankelt, maar blijft in eeuwigheid.\"\nPsalm 125:1\n\nVertrouwen op God geeft je vaste grond.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-1-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-1-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-1-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-1-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Psalms-28-7-7",
+      "ref": "Psalm 28:7",
+      "tekst": "De HEERE is mijn Sterkte en mijn Schild; op Hem heeft mijn hart vertrouwd, en ik ben geholpen; dies springt mijn hart van vreugde, en ik zal Hem met mijn gezang loven.",
+      "zin": "Hoewel de situatie in Oekraïne gespannen is, springt mijn hart van vreugde omdat ik weet dat Hij me helpt.",
+      "kernwoord": "Schild",
+      "betekenis": "David vertelt wat hij heeft meegemaakt: hij vertrouwde op God en werd geholpen. Zijn hart springt van vreugde. Vertrouwen wordt vaak achteraf bevestigd.",
+      "toepassing": "Denk terug aan een keer dat je God vertrouwde. Zing of zeg vandaag een dank.",
+      "caption": "Hoewel de situatie in Oekraïne gespannen is, springt mijn hart van vreugde omdat ik weet dat Hij me helpt.\n\n\"De HEERE is mijn Sterkte en mijn Schild; op Hem heeft mijn hart vertrouwd, en ik ben geholpen; dies springt mijn hart van vreugde, en ik zal Hem met mijn gezang loven.\"\nPsalm 28:7\n\nWie God vertrouwt, ervaart Zijn hulp.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-2-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-2-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-2-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-2-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Proverbs-30-5-5",
+      "ref": "Spreuken 30:5",
+      "tekst": "Alle rede Gods is doorlouterd; Hij is een Schild dengenen, die op Hem betrouwen.",
+      "zin": "De oorlogssituatie raakt me diep, maar ik weet dat Gods woord mij steunt in moeilijke tijden.",
+      "kernwoord": "Schild",
+      "betekenis": "Spreuken zegt dat Gods woorden betrouwbaar zijn, gezuiverd zoals goud in vuur. En God zelf beschermt wie op Hem vertrouwt.",
+      "toepassing": "Kies vandaag een woord van God om op te vertrouwen en houd het de hele dag vast.",
+      "caption": "De oorlogssituatie raakt me diep, maar ik weet dat Gods woord mij steunt in moeilijke tijden.\n\n\"Alle rede Gods is doorlouterd; Hij is een Schild dengenen, die op Hem betrouwen.\"\nSpreuken 30:5\n\nGods woorden zijn betrouwbaar.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-3-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-3-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-3-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120607010-3-4.jpg"
+      ]
+     }
+    ]
    },
    {
     "id": "n120512011",
@@ -35682,7 +35775,7 @@
     "link": "https://nos.nl/l/2642343",
     "categorie": "politiek",
     "zwaar": false,
-    "status": "voorstel",
+    "status": "verlopen",
     "post": null,
     "opties": [
      {
@@ -35885,42 +35978,6 @@
     "bron": "NOS",
     "kop": "Minister wil inkomensval door belastingmaatregel voorkomen, maar weet nog niet hoe",
     "link": "https://nos.nl/l/2642138",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120407023",
-    "t": "2026-12-03T22:26+01:00",
-    "bron": "NOS",
-    "kop": "Provincie Overijssel haalt gevoelige informatie over bruggen en sluizen offline",
-    "link": "https://nos.nl/l/2642169",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120407022",
-    "t": "2026-12-04T06:44+01:00",
-    "bron": "NOS",
-    "kop": "Europa bespreekt schaduwvloot Rusland: 'We hebben je in de smiezen, is de boodschap'",
-    "link": "https://nos.nl/l/2642179",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120407021",
-    "t": "2026-12-04T06:57+01:00",
-    "bron": "NOS",
-    "kop": "Duizenden op de vlucht en 62 doden na onafhankelijkheidsprotesten in Papoea",
-    "link": "https://nos.nl/l/2642180",
     "categorie": "politiek",
     "zwaar": false,
     "status": "overgeslagen",
@@ -36176,19 +36233,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-06-5",
-    "ref": "Psalm 69:17",
-    "datum": "2026-12-06",
-    "tijdslot": "12:15",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-06-2",
     "ref": "Johannes 13:34",
