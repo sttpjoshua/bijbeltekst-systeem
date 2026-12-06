@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-06T14:31",
+ "gegenereerd": "2026-12-06T14:35",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -890,7 +890,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Hooglied 2:4",
    "caption": "Wat helpt jou om dicht bij Gods liefde te blijven?\n\n\"Bewaart uzelven in de liefde Gods, verwachtende de barmhartigheid van onzen Heere Jezus Christus ten eeuwigen leven.\"\nJudas 1:21\n\nBlijf in Gods liefde.",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-08-5-1.jpg",
@@ -985,7 +985,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Korinthe 13:7",
    "caption": "Hoe wil jij behandeld worden?\n\n\"En gelijk gij wilt, dat u de mensen doen zullen, doet gij hun ook desgelijks.\"\nLukas 6:31\n\nDoe anderen wat je zelf graag ontvangt.\n\nWat zou jij graag van anderen ontvangen?",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-08-4.mp4",
@@ -1076,7 +1076,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Johannes 3:18",
    "caption": "Waar kijk jij naar uit?\n\n\"Verwachtende de zalige hoop en verschijning der heerlijkheid van den groten God en onzen Zaligmaker Jezus Christus.\"\nTitus 2:13\n\nWe kijken vol hoop vooruit.\n\nWaar kijk jij met verlangen naar uit?",
    "uitleg": "",
    "media": "docs/media/2026-12/2026-12-08-3.mp4",
@@ -1168,7 +1168,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Jakobus 1:17",
    "caption": "Durf jij te zeggen: het spijt me?\n\n\"Wees mij genadig, o God! naar Uw goedertierenheid; delg mijn overtreding uit, naar de grootheid Uwer barmhartigheden.\"\nPsalm 51:3\n\nGenade is groter dan je fout.\n\nWat helpt jou om opnieuw te beginnen?",
    "uitleg": "God, wees mij genadig. Wis mijn fouten uit, omdat U zo barmhartig bent.",
    "media": "docs/media/2026-12/2026-12-08-2.mp4",
@@ -30286,16 +30286,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-04T14:33:48",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); muziek wordt door GitHub Actions aangevuld"
-  },
-  {
-   "t": "2026-12-04T14:35:02",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 5 en 6 december gecontroleerd (al gemaakt door het systeem), 4 reserveverzen voor 6 december ingevuld"
-  },
-  {
    "t": "2026-12-04T17:01:42",
    "soort": "fout",
    "tekst": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
@@ -30592,6 +30582,16 @@
    "t": "2026-12-06T14:24:41",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 22 posts"
+  },
+  {
+   "t": "2026-12-06T14:34:17",
+   "soort": "info",
+   "tekst": "Zelf opgelost: nieuwskop over een gijzeling in Pakistan werd als winterweer gezien ('ijzel' in 'gegijzeld'). Lichte nieuwswoorden tellen nu alleen aan het begin van een woord, en gijzel/gegijzeld staat bij zwaar nieuws."
+  },
+  {
+   "t": "2026-12-06T14:35:04",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 7 en 8 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 8 december. Materiaal-repo niet gekoppeld (add_repo ontbrak); geen probleem, de posts waren al gemaakt"
   }
  ],
  "recente_fouten": [
@@ -30851,12 +30851,12 @@
    "detail": "22 nieuwe metingen"
   },
   "zelftest": {
-   "ok": "2026-11-30T15:21",
+   "ok": "2026-12-06T14:34",
    "laatst_ok": true,
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-05T14:34",
+   "ok": "2026-12-06T14:35",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },

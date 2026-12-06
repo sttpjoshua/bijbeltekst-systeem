@@ -29,7 +29,7 @@ POLITIEK = ["regering", "kabinet", "minister", "verkiezing", "partij", "tweede k
             "vredesgesprek", "vredesoverleg", "vredesakkoord", "staakt-het-vuren", "bestand ", "oekraïne", "rusland",
             "gaza", "israël", "iran", "sancties", "top in", "benelux-top", "eu-top"]
 ZWAAR = ["orkaan", "tsunami", "dodelijk", "doden", "dode ", "omgekomen", "aanslag", "ramp", "oorlog", "slachtoffer", "vermoord",
-         "schietpartij", "overleden", "explosie", "aardbeving", "overstroming", "neergestort", "gijzeling",
+         "schietpartij", "overleden", "explosie", "aardbeving", "overstroming", "neergestort", "gijzeling", "gijzel", "gegijzeld",
          "vermist", "steekpartij", "brand ", "zwaargewond", "kinderen dood"]
 # Zwaar nieuws dat groot genoeg is om een voorstel waard te zijn (de rest wordt genegeerd)
 # (geen 'oorlog': lopende oorlogen staan dagelijks in het nieuws, ook in achtergrondverhalen)
@@ -111,7 +111,8 @@ def indelen(kop):
     if _politiek(k):
         return ("politiek", "politiek")
     for cat, r in LICHT.items():
-        if any(w in k for w in r["woorden"]):
+        # woord moet aan het begin van een woord staan ('ijzel' niet in 'gegijzeld', 'storm' niet in 'bestorming')
+        if any(re.search(r"(?<![a-zà-ÿ0-9])" + re.escape(w), k) for w in r["woorden"]):
             return ("licht", cat)
     return None
 
