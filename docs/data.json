@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-06T20:16",
+ "gegenereerd": "2026-12-06T20:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2081,7 +2081,7 @@
    "ref": "Johannes 15:13",
    "tekst": "Niemand heeft meerder liefde dan deze, dat iemand zijn leven zette voor zijn vrienden.",
    "hook": "Wat heb jij laatst voor een vriend gedaan?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "liefde",
@@ -2130,10 +2130,12 @@
    ],
    "thumb": "thumbs/2026-12-06-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1145745835034484"
+    "facebook": "https://www.facebook.com/1145745835034484",
+    "instagram": "https://www.instagram.com/reel/DgnnJGpCByH/"
    },
    "totaal": {
     "views": 0,
@@ -2196,7 +2198,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-06T19:06+01:00"
+    "facebook": "2026-12-06T19:06+01:00",
+    "instagram": "2026-12-06T20:33+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -30466,16 +30469,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-04T20:16:06",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-04T20:31:11",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-04T20:32:29",
    "soort": "info",
    "tekst": "2026-12-04-2 ook als story geplaatst"
@@ -30770,6 +30763,16 @@
    "t": "2026-12-06T20:16:01",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 5 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-06T20:33:39",
+   "soort": "info",
+   "tekst": "2026-12-06-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-06T20:33:39",
+   "soort": "info",
+   "tekst": "2026-12-06-3 online op instagram: Johannes 15:13"
   }
  ],
  "recente_fouten": [
@@ -30978,9 +30981,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-06T19:06",
+   "ok": "2026-12-06T20:33",
    "laatst_ok": true,
-   "detail": "Johannes 13:34 geplaatst"
+   "detail": "Johannes 15:13 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-06T14:25",
@@ -31246,7 +31249,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
+   "posts": 34,
    "reach": 1996,
    "views": 2237,
    "likes": 85,
@@ -36515,8 +36518,8 @@
      },
      {
       "optie": "bosgroen",
-      "online": 0,
-      "gepland": 2,
+      "online": 1,
+      "gepland": 1,
       "n": 5,
       "gem": 0.92,
       "oordeel": "weinig data"
