@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-06T18:46",
+ "gegenereerd": "2026-12-06T19:06",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1775,7 +1775,7 @@
    "ref": "Psalm 69:17",
    "tekst": "Verhoor mij, o HEERE, want Uw goedertierenheid is goed; zie mij aan naar de grootheid Uwer barmhartigheden.",
    "hook": "Zeg vandaag: Uw liefde is goed.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "liefde",
@@ -1825,29 +1825,31 @@
    ],
    "thumb": "thumbs/2026-12-06-5.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DgmubIvxPnF/"
+    "instagram": "https://www.instagram.com/reel/DgmubIvxPnF/",
+    "facebook": "https://www.facebook.com/1918162289545018"
    },
    "totaal": {
-    "views": 22,
-    "reach": 10,
-    "likes": 0,
+    "views": 89,
+    "reach": 63,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
-    "saves": 0
+    "saves": 1
    },
    "per_platform": {
     "instagram": {
-     "views": 22,
-     "reach": 10,
-     "likes": 0,
+     "views": 89,
+     "reach": 63,
+     "likes": 3,
      "comments": 0,
      "shares": 0,
-     "saves": 0,
+     "saves": 1,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {},
@@ -1891,7 +1893,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-06T12:17+01:00"
+    "instagram": "2026-12-06T12:17+01:00",
+    "facebook": "2026-12-06T19:04+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -1904,7 +1907,7 @@
    "ref": "Johannes 15:9",
    "tekst": "Gelijkerwijs de Vader Mij liefgehad heeft, heb Ik ook u liefgehad; blijft in deze Mijn liefde.",
    "hook": "Woon jij in Gods liefde?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "liefde",
@@ -1954,13 +1957,33 @@
    ],
    "thumb": "thumbs/2026-12-06-4.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DgnULSuBF3V/"
+    "instagram": "https://www.instagram.com/reel/DgnULSuBF3V/",
+    "facebook": "https://www.facebook.com/1160641946677880"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 3,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 3,
+     "reach": 2,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": "2026-12-06T19:02+01:00"
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -1988,9 +2011,22 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 3,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
-    "instagram": "2026-12-06T17:47+01:00"
+    "instagram": "2026-12-06T17:47+01:00",
+    "facebook": "2026-12-06T19:04+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2051,8 +2087,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-06-3.mp4"
    ],
    "thumb": "thumbs/2026-12-06-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1145745835034484"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2083,11 +2123,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-06T19:06+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-06T19:06+01:00"
   },
   {
    "id": "2026-12-06-2",
@@ -2144,8 +2186,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-06-2.mp4"
    ],
    "thumb": "thumbs/2026-12-06-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgndN8LAh_n/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2176,11 +2222,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-06T19:06+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-06T19:06+01:00"
   },
   {
    "id": "2026-12-06-1",
@@ -2188,7 +2236,7 @@
    "ref": "Psalm 25:5",
    "tekst": "Leid mij in Uw waarheid, en leer mij, want Gij zijt de God mijns heils; U verwacht ik den ganse dag.",
    "hook": "Advent, dag 8. Goedemorgen. Een rustig begin, met dit vers.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "mint",
     "thema": "vertrouwen",
@@ -2236,29 +2284,31 @@
    ],
    "thumb": "thumbs/2026-12-06-1.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/Dgl1zK-v8eD/"
+    "instagram": "https://www.instagram.com/reel/Dgl1zK-v8eD/",
+    "facebook": "https://www.facebook.com/1924518165354816"
    },
    "totaal": {
-    "views": 65,
-    "reach": 61,
-    "likes": 2,
+    "views": 82,
+    "reach": 71,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0
    },
    "per_platform": {
     "instagram": {
-     "views": 65,
-     "reach": 61,
-     "likes": 2,
+     "views": 82,
+     "reach": 71,
+     "likes": 3,
      "comments": 0,
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {},
@@ -2302,7 +2352,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-06T04:02+01:00"
+    "instagram": "2026-12-06T04:02+01:00",
+    "facebook": "2026-12-06T19:04+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2389,7 +2440,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -2399,7 +2450,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -2553,7 +2604,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -2563,7 +2614,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {},
@@ -2705,7 +2756,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 128,
@@ -2715,7 +2766,7 @@
      "shares": 0,
      "saves": 3,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {},
@@ -2843,7 +2894,7 @@
    },
    "totaal": {
     "views": 132,
-    "reach": 118,
+    "reach": 119,
     "likes": 5,
     "comments": 0,
     "shares": 0,
@@ -2852,13 +2903,13 @@
    "per_platform": {
     "instagram": {
      "views": 132,
-     "reach": 118,
+     "reach": 119,
      "likes": 5,
      "comments": 0,
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -2868,7 +2919,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -3032,7 +3083,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3042,7 +3093,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -3195,7 +3246,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3205,7 +3256,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -3367,7 +3418,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3377,7 +3428,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -3541,7 +3592,7 @@
      "shares": 0,
      "saves": 1,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3551,7 +3602,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -3713,7 +3764,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 128,
@@ -3723,7 +3774,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -3885,7 +3936,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3895,7 +3946,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -4059,7 +4110,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 27,
@@ -4069,7 +4120,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -4233,7 +4284,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -4243,7 +4294,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -4407,7 +4458,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -4417,7 +4468,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -4581,7 +4632,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 22,
@@ -4591,7 +4642,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -4753,7 +4804,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -4763,7 +4814,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -4925,7 +4976,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -4935,7 +4986,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -5099,7 +5150,7 @@
      "shares": 0,
      "saves": 0,
      "follows": 0,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": null,
@@ -5109,7 +5160,7 @@
      "shares": 0,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -5272,7 +5323,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -5282,7 +5333,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -5446,7 +5497,7 @@
      "shares": 0,
      "saves": 0,
      "follows": 0,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": null,
@@ -5456,7 +5507,7 @@
      "shares": 0,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -5618,7 +5669,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -5628,7 +5679,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -5794,7 +5845,7 @@
      "shares": 0,
      "saves": 0,
      "follows": 0,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": null,
@@ -5804,7 +5855,7 @@
      "shares": 0,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -5966,7 +6017,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 37,
@@ -5976,7 +6027,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -6141,7 +6192,7 @@
      "shares": 0,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 0,
@@ -6151,7 +6202,7 @@
      "shares": 0,
      "saves": 0,
      "follows": 0,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -6313,7 +6364,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 125,
@@ -6323,7 +6374,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -6485,7 +6536,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -6495,7 +6546,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -6644,23 +6695,23 @@
     "facebook": "https://www.facebook.com/1015160368352770_122136166640879910"
    },
    "totaal": {
-    "views": 9,
-    "reach": 2,
-    "likes": 0,
+    "views": 15,
+    "reach": 3,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
    },
    "per_platform": {
     "instagram": {
-     "views": 9,
-     "reach": 2,
-     "likes": 0,
+     "views": 15,
+     "reach": 3,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saves": 0,
      "follows": 0,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": null,
@@ -6670,7 +6721,7 @@
      "shares": 0,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -6835,7 +6886,7 @@
      "shares": 0,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 3,
@@ -6845,7 +6896,7 @@
      "shares": 0,
      "saves": 0,
      "follows": 0,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -7009,7 +7060,7 @@
      "shares": 0,
      "saves": 0,
      "follows": 0,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": null,
@@ -7019,7 +7070,7 @@
      "shares": 0,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -7182,7 +7233,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "instagram": {
      "views": 115,
@@ -7192,7 +7243,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -7354,7 +7405,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     },
     "facebook": {
      "views": 0,
@@ -7364,7 +7415,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -7704,8 +7755,8 @@
     "instagram": "https://www.instagram.com/p/DgVwPVUjRBX/"
    },
    "totaal": {
-    "views": 2,
-    "reach": 1,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -7723,14 +7774,14 @@
      "t": null
     },
     "instagram": {
-     "views": 2,
-     "reach": 1,
+     "views": 3,
+     "reach": 2,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saves": 0,
      "follows": 0,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -8085,7 +8136,7 @@
      "shares": 0,
      "saves": 1,
      "follows": null,
-     "t": "2026-12-06T16:01+01:00"
+     "t": "2026-12-06T19:02+01:00"
     }
    },
    "score": {
@@ -30292,41 +30343,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-04T17:47:25",
-   "soort": "info",
-   "tekst": "2026-12-04-5 online op instagram: Psalm 103:2"
-  },
-  {
-   "t": "2026-12-04T19:03:32",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-04T19:03:42",
-   "soort": "info",
-   "tekst": "2026-12-04-1 online op facebook: Jesaja 40:5"
-  },
-  {
-   "t": "2026-12-04T19:03:50",
-   "soort": "info",
-   "tekst": "2026-12-04-5 online op facebook: Psalm 103:2"
-  },
-  {
-   "t": "2026-12-04T19:05:00",
-   "soort": "info",
-   "tekst": "2026-12-04-3 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-04T19:05:00",
-   "soort": "info",
-   "tekst": "2026-12-04-3 online op instagram: Psalm 130:5"
-  },
-  {
-   "t": "2026-12-04T19:05:08",
-   "soort": "info",
-   "tekst": "2026-12-04-3 online op facebook: Psalm 130:5"
-  },
-  {
    "t": "2026-12-04T19:05:17",
    "soort": "info",
    "tekst": "2026-12-04-2 online op facebook: Psalm 23:2-3"
@@ -30596,6 +30612,41 @@
    "t": "2026-12-06T17:47:04",
    "soort": "info",
    "tekst": "2026-12-06-4 online op instagram: Johannes 15:9"
+  },
+  {
+   "t": "2026-12-06T19:04:25",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-06T19:04:35",
+   "soort": "info",
+   "tekst": "2026-12-06-1 online op facebook: Psalm 25:5"
+  },
+  {
+   "t": "2026-12-06T19:04:46",
+   "soort": "info",
+   "tekst": "2026-12-06-5 online op facebook: Psalm 69:17"
+  },
+  {
+   "t": "2026-12-06T19:04:56",
+   "soort": "info",
+   "tekst": "2026-12-06-4 online op facebook: Johannes 15:9"
+  },
+  {
+   "t": "2026-12-06T19:06:23",
+   "soort": "info",
+   "tekst": "2026-12-06-2 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-06T19:06:23",
+   "soort": "info",
+   "tekst": "2026-12-06-2 online op instagram: Johannes 13:34"
+  },
+  {
+   "t": "2026-12-06T19:06:32",
+   "soort": "info",
+   "tekst": "2026-12-06-3 online op facebook: Johannes 15:13"
   }
  ],
  "recente_fouten": [
@@ -30804,9 +30855,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-06T17:47",
+   "ok": "2026-12-06T19:06",
    "laatst_ok": true,
-   "detail": "Johannes 15:9 geplaatst"
+   "detail": "Johannes 13:34 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-06T14:25",
@@ -30832,15 +30883,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-06T18:01",
+   "ok": "2026-12-06T19:02",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-05T22:04",
+   "ok": "2026-12-06T19:06",
    "laatst_ok": true,
-   "detail": "Jozua 1:9 geplaatst"
+   "detail": "Johannes 15:13 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-06T14:26",
@@ -31072,18 +31123,18 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
-   "reach": 1852,
-   "views": 2047,
-   "likes": 77,
+   "posts": 33,
+   "reach": 1990,
+   "views": 2227,
+   "likes": 84,
    "comments": 0,
-   "saves": 4,
+   "saves": 5,
    "shares": 0
   },
   "vorige": {
    "posts": 35,
-   "reach": 543,
-   "views": 612,
+   "reach": 544,
+   "views": 613,
    "likes": 13,
    "comments": 0,
    "saves": 2,
@@ -36349,8 +36400,8 @@
      },
      {
       "optie": "mint",
-      "online": 0,
-      "gepland": 2,
+      "online": 1,
+      "gepland": 1,
       "n": 12,
       "gem": 0.47,
       "oordeel": "waarschijnlijk slechter"
@@ -36405,8 +36456,8 @@
      },
      {
       "optie": "schaduw_groen",
-      "online": 0,
-      "gepland": 4,
+      "online": 2,
+      "gepland": 2,
       "n": 3,
       "gem": 1.56,
       "oordeel": "weinig data"
@@ -36481,32 +36532,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-06-2",
-    "ref": "Johannes 13:34",
-    "datum": "2026-12-06",
-    "tijdslot": "19:00",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-06-3",
-    "ref": "Johannes 15:13",
-    "datum": "2026-12-06",
-    "tijdslot": "20:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-07-4",
     "ref": "1 Johannes 4:12",
