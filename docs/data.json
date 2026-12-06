@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-06T13:15",
+ "gegenereerd": "2026-12-06T13:31",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1878,7 +1878,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "instagram": {}
+    "instagram": {
+     "1u": {
+      "views": 12,
+      "reach": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "instagram": "2026-12-06T12:17+01:00"
@@ -30060,11 +30070,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-04T09:04:25",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-06 (teksten uit de tekstbank)."
-  },
-  {
    "t": "2026-12-04T12:02:04",
    "soort": "fout",
    "tekst": "Nieuws (politiek, NOS): \"Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort str\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
@@ -30368,6 +30373,11 @@
    "t": "2026-12-06T12:17:08",
    "soort": "info",
    "tekst": "2026-12-06-5 online op instagram: Psalm 69:17"
+  },
+  {
+   "t": "2026-12-06T13:31:10",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
