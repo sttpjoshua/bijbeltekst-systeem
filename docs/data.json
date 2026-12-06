@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-06T17:01",
+ "gegenereerd": "2026-12-06T17:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -30596,13 +30596,6 @@
  ],
  "recente_fouten": [
   {
-   "t": "2026-12-04T17:01:42",
-   "soort": "fout",
-   "tekst": "Nieuws (sinterklaas, NOS): \"Kerst blijft Sint de baas, steeds minder Nederlanders vieren Sinterklaas\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120412023"
-  },
-  {
    "t": "2026-12-05T12:01:45",
    "soort": "fout",
    "tekst": "Nieuws (politiek, NOS): \"Trump benoemt Mike Waltz, die journalist aan geheime chat toevoegde, tot perschef\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
@@ -30867,9 +30860,9 @@
    "ok": "2026-12-06T12:01"
   },
   "nieuws": {
-   "ok": "2026-12-06T12:01",
+   "ok": "2026-12-06T17:01",
    "laatst_ok": true,
-   "detail": "3 nieuwe aanleidingen, 1 voorstellen"
+   "detail": "1 nieuwe aanleidingen, 0 voorstellen"
   },
   "maken": {
    "ok": "2026-12-06T09:04",
@@ -35741,6 +35734,18 @@
   },
   "recent": [
    {
+    "id": "n120617010",
+    "t": "2026-12-06T16:32+01:00",
+    "bron": "NOS",
+    "kop": "Hevige regenval overvalt Azoren, 'meegesleurde auto's vormen dammen'",
+    "link": "https://nos.nl/l/2642586",
+    "categorie": "regen",
+    "zwaar": false,
+    "status": "schrijven",
+    "post": null,
+    "opties": null
+   },
+   {
     "id": "n120612012",
     "t": "2026-12-04T20:23+01:00",
     "bron": "NOS",
@@ -35917,7 +35922,7 @@
     "link": "https://nos.nl/l/2642351",
     "categorie": "winter",
     "zwaar": false,
-    "status": "voorstel",
+    "status": "verlopen",
     "post": null,
     "opties": [
      {
@@ -36216,18 +36221,6 @@
     "bron": "NOS",
     "kop": "Nederland weigert zeven keer zoveel Oekraïners sinds aanscherping opvangregels",
     "link": "https://nos.nl/l/2642153",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120407024",
-    "t": "2026-12-03T18:33+01:00",
-    "bron": "NOS",
-    "kop": "Minister wil inkomensval door belastingmaatregel voorkomen, maar weet nog niet hoe",
-    "link": "https://nos.nl/l/2642138",
     "categorie": "politiek",
     "zwaar": false,
     "status": "overgeslagen",
