@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:04:59",
+ "updated": "2026-12-06T04:02:44",
  "agents": {
   "verskiezer": {
    "t": "2026-12-05T09:02:58",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-05T22:04:59",
-   "task": "Postte Jozua 1:9 op facebook",
+   "t": "2026-12-06T04:02:44",
+   "task": "Postte Psalm 25:5 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,9 +38,9 @@
   }
  },
  "stats": {
-  "posts_today": 5,
+  "posts_today": 0,
   "posts_total": 141,
-  "reach_7d": 1209,
+  "reach_7d": 1092,
   "best_time": "17:45",
   "next_post": "2026-12-06T04:00:00"
  },
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "04:02",
+   "msg": "2026-12-06-1 online op instagram: Psalm 25:5"
+  },
+  {
+   "t": "04:02",
+   "msg": "2026-12-06-1 ook als story geplaatst"
+  },
+  {
+   "t": "23:15",
+   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
   {
    "t": "22:04",
    "msg": "2026-12-05-4 online op facebook: Jozua 1:9"
@@ -91,18 +103,6 @@
   {
    "t": "19:05",
    "msg": "2026-12-05-4 online op instagram: Jozua 1:9"
-  },
-  {
-   "t": "19:05",
-   "msg": "2026-12-05-4 ook als story geplaatst"
-  },
-  {
-   "t": "19:04",
-   "msg": "2026-12-05-1 online op facebook: Romeinen 13:12"
-  },
-  {
-   "t": "19:04",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -146,7 +146,7 @@
   "ig": 15,
   "fb": 0,
   "totaal": 15,
-  "week": 8,
+  "week": 7,
   "reeks": [
    6,
    7,
