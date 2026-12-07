@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T17:31",
+ "gegenereerd": "2026-12-07T17:47",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1973,8 +1973,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-07-4.mp4"
    ],
    "thumb": "thumbs/2026-12-07-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dgp5Bgvhts4/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2005,11 +2009,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-07T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-07T17:47+01:00"
   },
   {
    "id": "2026-12-07-3",
@@ -31318,16 +31324,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-05T19:05:43",
-   "soort": "info",
-   "tekst": "2026-12-05-4 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-05T19:05:43",
-   "soort": "info",
-   "tekst": "2026-12-05-4 online op instagram: Jozua 1:9"
-  },
-  {
    "t": "2026-12-05T19:05:52",
    "soort": "info",
    "tekst": "2026-12-05-3 online op facebook: Mattheüs 11:28"
@@ -31623,6 +31619,16 @@
    "t": "2026-12-07T16:11:17",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 23 posts"
+  },
+  {
+   "t": "2026-12-07T17:47:39",
+   "soort": "info",
+   "tekst": "2026-12-07-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-07T17:47:39",
+   "soort": "info",
+   "tekst": "2026-12-07-4 online op instagram: 1 Johannes 4:12"
   }
  ],
  "recente_fouten": [
@@ -31777,9 +31783,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-07T12:16",
+   "ok": "2026-12-07T17:47",
    "laatst_ok": true,
-   "detail": "Johannes 15:12 geplaatst"
+   "detail": "1 Johannes 4:12 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-07T16:12",
@@ -37551,19 +37557,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-07-4",
-    "ref": "1 Johannes 4:12",
-    "datum": "2026-12-07",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-08-1",
     "ref": "Jesaja 7:14",
