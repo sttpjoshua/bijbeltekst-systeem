@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T13:45",
+ "gegenereerd": "2026-12-07T13:49",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -31099,11 +31099,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-05T14:34:36",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbrak in deze sessie); geen probleem, de posts waren al gemaakt"
-  },
-  {
    "t": "2026-12-05T14:34:37",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 6 en 7 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 7 december"
@@ -31406,6 +31401,11 @@
    "t": "2026-12-07T13:16:14",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-07T13:49:41",
+   "soort": "info",
+   "tekst": "Bediening: Nieuws: nieuwsposts uit"
   }
  ],
  "recente_fouten": [
@@ -35941,9 +35941,7 @@
      "ref": "1 Johannes 4:18"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #vrees bestaat niet of is te vaag"
-    ]
+    "fouten": []
    },
    {
     "id": "II_Timothy-1-7-7",
@@ -35972,9 +35970,7 @@
      "ref": "2 Timotheüs 1:7"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #vrees bestaat niet of is te vaag"
-    ]
+    "fouten": []
    },
    {
     "id": "Isaiah-43-19-19",
@@ -36115,9 +36111,7 @@
      "ref": "Spreuken 15:1"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #reactie bestaat niet of is te vaag"
-    ]
+    "fouten": []
    }
   ],
   "noor": [
@@ -36495,7 +36489,7 @@
  },
  "nieuws": {
   "instelling": {
-   "aan": true,
+   "aan": false,
    "max_per_dag": 1,
    "licht_automatisch": true
   },
