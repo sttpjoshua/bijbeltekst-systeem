@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T14:31",
+ "gegenereerd": "2026-12-07T14:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -902,7 +902,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Micha 7:7",
    "caption": "Denk jij dat je eerst beter moet worden?\n\n\"Maar God bevestigt Zijn liefde jegens ons, dat Christus voor ons gestorven is, als wij nog zondaars waren.\"\nRomeinen 5:8\n\nGods liefde hangt niet af van jouw prestaties.\n\nWat betekent het voor jou dat God niet wachtte?",
    "uitleg": "God laat Zijn liefde zien: Christus stierf voor ons toen we nog zondaars waren.",
    "media": "docs/media/2026-12/2026-12-09-5-1.jpg",
@@ -996,7 +996,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Johannes 4:8",
    "caption": "Wat heb jij vandaag gedaan uit liefde?\n\n\"Mijn kinderkens, laat ons niet liefhebben met den woorde, noch met de tong, maar met de daad en waarheid.\"\n1 Johannes 3:18\n\nEchte liefde zie je in daden.\n\nHoe laat jij liefde zien met daden?",
    "uitleg": "Laten we niet alleen met woorden liefhebben, maar met daden en in waarheid.",
    "media": "docs/media/2026-12/2026-12-09-4.mp4",
@@ -1089,7 +1089,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Efeze 4:2",
    "caption": "Wat blijft er over als alles voorbijgaat?\n\n\"En nu blijft geloof, hoop en liefde, deze drie; doch de meeste van deze is de liefde.\"\n1 Korinthe 13:13\n\nLiefde is het belangrijkste wat er is.\n\nWat is voor jou de liefdevolle keuze vandaag?",
    "uitleg": "Geloof, hoop en liefde blijven. De grootste is de liefde.",
    "media": "docs/media/2026-12/2026-12-09-3-1.jpg",
@@ -1184,7 +1184,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Korinthe 13:4",
    "caption": "Geloof jij dat God altijd van je blijft houden?\n\n\"De HEERE is mij verschenen van verre tijden! Ja, Ik heb u liefgehad met een eeuwige liefde; daarom heb Ik u getrokken met goedertierenheid.\"\nJeremia 31:3\n\nGods liefde heeft geen einddatum.\n\nWat betekent eeuwige liefde voor jou?",
    "uitleg": "Ik heb je liefgehad met een eeuwige liefde.",
    "media": "docs/media/2026-12/2026-12-09-2-1.jpg",
@@ -31099,13 +31099,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-05T17:01:57",
-   "soort": "fout",
-   "tekst": "Nieuws (winter, NOS): \"Aanval op koper- en goudmijn in Pakistan, 'tientallen mensen gegijzeld'\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120512011"
-  },
-  {
    "t": "2026-12-05T17:47:00",
    "soort": "info",
    "tekst": "2026-12-05-2 ook als story geplaatst"
@@ -31406,6 +31399,11 @@
    "t": "2026-12-07T13:54:59",
    "soort": "info",
    "tekst": "Bediening: Aandeel reels: het systeem kiest zelf"
+  },
+  {
+   "t": "2026-12-07T14:33:56",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 8 en 9 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 9 december. Materiaal-repo niet gekoppeld (add_repo ontbrak); geen probleem, de posts waren al gemaakt"
   }
  ],
  "recente_fouten": [
@@ -31616,9 +31614,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-06T14:35",
+   "ok": "2026-12-07T14:33",
    "laatst_ok": true,
-   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
+   "detail": "10 posts voor 8 en 9 december klaargezet"
   },
   "whatsapp": {
    "fout": "2026-11-24T19:03",
