@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:46:29",
+ "updated": "2026-12-07T19:03:09",
  "agents": {
   "verskiezer": {
    "t": "2026-12-07T13:49:41",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-07T17:47:39",
-   "task": "Postte 1 Johannes 4:12 op instagram",
+   "t": "2026-12-07T19:03:09",
+   "task": "Postte Efeze 2:4 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 1,
-  "posts_total": 147,
+  "posts_today": 3,
+  "posts_total": 149,
   "reach_7d": 2281,
   "best_time": "17:45",
-  "next_post": "2026-12-07T12:15:00"
+  "next_post": "2026-12-07T20:30:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,26 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "19:03",
+   "msg": "2026-12-07-2 online op facebook: Efeze 2:4"
+  },
+  {
+   "t": "19:03",
+   "msg": "2026-12-07-3 online op facebook: Klaagliederen 3:31-32"
+  },
+  {
+   "t": "19:02",
+   "msg": "2026-12-07-4 online op facebook: 1 Johannes 4:12"
+  },
+  {
+   "t": "19:02",
+   "msg": "2026-12-07-5 online op facebook: Johannes 15:12"
+  },
+  {
+   "t": "19:02",
+   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
   {
    "t": "17:47",
    "msg": "2026-12-07-4 online op instagram: 1 Johannes 4:12"
@@ -83,26 +103,6 @@
   {
    "t": "15:08",
    "msg": "Verbinding met Instagram werkt (@bibleverse_nl)"
-  },
-  {
-   "t": "14:33",
-   "msg": "Dagelijkse run: 10 posts voor 8 en 9 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld vo"
-  },
-  {
-   "t": "13:54",
-   "msg": "Bediening: Aandeel reels: het systeem kiest zelf"
-  },
-  {
-   "t": "13:49",
-   "msg": "Bediening: Nieuws: nieuwsposts uit"
-  },
-  {
-   "t": "13:16",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "12:16",
-   "msg": "2026-12-07-5 online op instagram: Johannes 15:12"
   }
  ],
  "lampen": [
