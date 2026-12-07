@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:14:57",
+ "updated": "2026-12-07T11:02:18",
  "agents": {
   "verskiezer": {
    "t": "2026-12-07T10:13:32",
@@ -27,8 +27,8 @@
    "state": "error"
   },
   "analist": {
-   "t": "2026-12-06T14:24:41",
-   "task": "Las cijfers van 22 posts",
+   "t": "2026-12-07T11:01:26",
+   "task": "Weekanalyse: strategie v18",
    "state": "done"
   },
   "community": {
@@ -44,7 +44,7 @@
   "best_time": "17:45",
   "next_post": "2026-12-07T12:15:00"
  },
- "learned": "Experiment vorige week (stijl): geen duidelijke winnaar. Per stijl zijn er nog maar 1 tot 10 reels gemeten en de verschillen vallen binnen het toeval. Thema's troost en moed scoren iets beter, maar ook dat is nog onzeker.",
+ "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
   "instagram": 3639,
   "facebook": 4,
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "11:02",
+   "msg": "Weekanalyse 7 dec: 35 posts (30 nov t/m 6 dec), Instagram-bereik 2438 (week ervoor 544), volgers van 8 naar 18"
+  },
+  {
+   "t": "11:02",
+   "msg": "Zelf opgelost: Facebook-cijfers die alleen uit nullen bestaan tellen niet meer mee in het leren. Daardoor leek"
+  },
   {
    "t": "10:13",
    "msg": "Bediening: Voorstel genegeerd"
@@ -95,14 +103,6 @@
   {
    "t": "20:33",
    "msg": "2026-12-06-3 online op instagram: Johannes 15:13"
-  },
-  {
-   "t": "20:33",
-   "msg": "2026-12-06-3 ook als story geplaatst"
-  },
-  {
-   "t": "20:16",
-   "msg": "Eerste-uurcijfers van 5 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -165,10 +165,10 @@
   ]
  },
  "top_post": {
-  "ref": "Mattheüs 22:39",
-  "thumb": "thumbs/2026-12-05-5.jpg",
-  "bereik": 114,
-  "score": 2.23,
+  "ref": "Psalm 130:5",
+  "thumb": "thumbs/2026-12-04-3.jpg",
+  "bereik": 117,
+  "score": 2.66,
   "formaat": "video"
  },
  "snel_leren": null

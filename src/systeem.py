@@ -827,6 +827,10 @@ def _score_detail(posts):
             per.setdefault((plat, m == "1u"), []).append((p, ratio, bereik, kijk, m))
     uit = []
     for (plat, vroeg), rijen in per.items():
+        # Geeft een platform (nu Facebook) voor minstens de helft van de posts bereik 0 of niets terug, dan is er niets om
+        # van te leren (7 dec): die nullen telden als 'slecht' en trokken elk onderdeel onder het gemiddelde.
+        if statistics.median([b for _, _, b, _, _ in rijen]) <= 0:
+            continue
         med_r = statistics.median([r for _, r, _, _, _ in rijen if r is not None] or [1e-6]) or 1e-6
         med_b = statistics.median([b for _, _, b, _, _ in rijen]) or 1
         kijks = [k for _, _, _, k, _ in rijen if k]
