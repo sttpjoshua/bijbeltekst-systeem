@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:02:36",
+ "updated": "2026-12-07T16:12:48",
  "agents": {
   "verskiezer": {
    "t": "2026-12-07T13:49:41",
@@ -27,8 +27,8 @@
    "state": "error"
   },
   "analist": {
-   "t": "2026-12-07T11:01:26",
-   "task": "Weekanalyse: strategie v18",
+   "t": "2026-12-07T16:11:17",
+   "task": "Las cijfers van 23 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 1,
   "posts_total": 147,
-  "reach_7d": 1573,
+  "reach_7d": 2281,
   "best_time": "17:45",
   "next_post": "2026-12-07T12:15:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
-  "instagram": 3639,
+  "instagram": 4352,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,10 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "16:11",
+   "msg": "Statistieken opgehaald voor 23 posts"
+  },
   {
    "t": "15:08",
    "msg": "Statistieken lezen werkt"
@@ -99,10 +103,6 @@
   {
    "t": "12:02",
    "msg": "Nieuws (zwaar nieuws, gaat pas 6 uur na het nieuws online, NOS): \"Bij Straat van Hormuz neergestorte Amerikaan"
-  },
-  {
-   "t": "12:02",
-   "msg": "Nieuws (politiek, NOS): \"Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert pa"
   }
  ],
  "lampen": [
@@ -165,10 +165,10 @@
   ]
  },
  "top_post": {
-  "ref": "Psalm 130:5",
-  "thumb": "thumbs/2026-12-04-3.jpg",
-  "bereik": 117,
-  "score": 2.66,
+  "ref": "Mattheüs 11:28",
+  "thumb": "thumbs/2026-12-05-3.jpg",
+  "bereik": 124,
+  "score": 3.0,
   "formaat": "video"
  },
  "snel_leren": null
