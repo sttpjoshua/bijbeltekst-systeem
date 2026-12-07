@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:03:29",
+ "updated": "2026-12-07T06:32:48",
  "agents": {
   "verskiezer": {
    "t": "2026-12-06T09:03:05",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-06T22:03:29",
-   "task": "Postte Johannes 13:34 op facebook",
+   "t": "2026-12-07T06:32:48",
+   "task": "Postte Johannes 1:5 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 5,
-  "posts_total": 146,
-  "reach_7d": 1671,
+  "posts_today": 1,
+  "posts_total": 147,
+  "reach_7d": 1573,
   "best_time": "17:45",
-  "next_post": "2026-12-07T06:30:00"
+  "next_post": "2026-12-07T12:15:00"
  },
  "learned": "Experiment vorige week (stijl): geen duidelijke winnaar. Per stijl zijn er nog maar 1 tot 10 reels gemeten en de verschillen vallen binnen het toeval. Thema's troost en moed scoren iets beter, maar ook dat is nog onzeker.",
  "platforms": {
@@ -56,6 +56,22 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:32",
+   "msg": "2026-12-07-1 online op facebook: Johannes 1:5"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-07-1 online op instagram: Johannes 1:5"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-07-1 ook als story geplaatst"
+  },
+  {
+   "t": "23:15",
+   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
   {
    "t": "22:03",
    "msg": "2026-12-06-2 online op facebook: Johannes 13:34"
@@ -87,22 +103,6 @@
   {
    "t": "19:06",
    "msg": "2026-12-06-2 ook als story geplaatst"
-  },
-  {
-   "t": "19:04",
-   "msg": "2026-12-06-4 online op facebook: Johannes 15:9"
-  },
-  {
-   "t": "19:04",
-   "msg": "2026-12-06-5 online op facebook: Psalm 69:17"
-  },
-  {
-   "t": "19:04",
-   "msg": "2026-12-06-1 online op facebook: Psalm 25:5"
-  },
-  {
-   "t": "19:04",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -146,7 +146,7 @@
   "ig": 18,
   "fb": 0,
   "totaal": 18,
-  "week": 10,
+  "week": 9,
   "reeks": [
    7,
    7,

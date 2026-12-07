@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-06T22:03",
+ "gegenereerd": "2026-12-07T06:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1684,7 +1684,7 @@
    "ref": "Johannes 1:5",
    "tekst": "En het Licht schijnt in de duisternis, en de duisternis heeft hetzelve niet begrepen.",
    "hook": "Advent, dag 9. Nieuwe ochtend, nieuwe kracht. Lees maar.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "mint",
     "thema": "hoop",
@@ -1731,8 +1731,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-07-1.mp4"
    ],
    "thumb": "thumbs/2026-12-07-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgorvXxTAzY/",
+    "facebook": "https://www.facebook.com/1478808433582857"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1763,11 +1769,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-07T06:32+01:00",
+    "facebook": "2026-12-07T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-07T06:32+01:00"
   },
   {
    "id": "2026-12-06-5",
@@ -2308,6 +2317,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-06T22:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2346,6 +2365,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -30493,26 +30523,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-04T21:45:55",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-04T22:08:44",
-   "soort": "info",
-   "tekst": "2026-12-04-4 story mislukt (post zelf staat wel online): Instagram verwerking duurde te lang"
-  },
-  {
-   "t": "2026-12-04T22:08:44",
-   "soort": "info",
-   "tekst": "2026-12-04-4 online op instagram: Psalm 143:8"
-  },
-  {
-   "t": "2026-12-04T22:08:52",
-   "soort": "info",
-   "tekst": "2026-12-04-4 online op facebook: Psalm 143:8"
-  },
-  {
    "t": "2026-12-04T23:15:54",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -30797,6 +30807,26 @@
    "t": "2026-12-06T22:03:29",
    "soort": "info",
    "tekst": "2026-12-06-2 online op facebook: Johannes 13:34"
+  },
+  {
+   "t": "2026-12-06T23:15:54",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-07T06:32:34",
+   "soort": "info",
+   "tekst": "2026-12-07-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-07T06:32:34",
+   "soort": "info",
+   "tekst": "2026-12-07-1 online op instagram: Johannes 1:5"
+  },
+  {
+   "t": "2026-12-07T06:32:48",
+   "soort": "info",
+   "tekst": "2026-12-07-1 online op facebook: Johannes 1:5"
   }
  ],
  "recente_fouten": [
@@ -31005,9 +31035,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-06T20:33",
+   "ok": "2026-12-07T06:32",
    "laatst_ok": true,
-   "detail": "Johannes 15:13 geplaatst"
+   "detail": "Johannes 1:5 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-06T14:25",
@@ -31033,15 +31063,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-06T22:01",
+   "ok": "2026-12-06T23:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-06T22:03",
+   "ok": "2026-12-07T06:32",
    "laatst_ok": true,
-   "detail": "Johannes 13:34 geplaatst"
+   "detail": "Johannes 1:5 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-06T14:26",
@@ -31273,19 +31303,19 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 2185,
-   "views": 2474,
-   "likes": 91,
+   "posts": 31,
+   "reach": 1967,
+   "views": 2216,
+   "likes": 78,
    "comments": 0,
    "saves": 5,
    "shares": 1
   },
   "vorige": {
    "posts": 35,
-   "reach": 544,
-   "views": 613,
-   "likes": 13,
+   "reach": 668,
+   "views": 759,
+   "likes": 24,
    "comments": 0,
    "saves": 2,
    "shares": 0
@@ -35922,13 +35952,12 @@
   ],
   "zonder_tekst": 274,
   "mac": {
-   "t": "2026-12-06T15:59+00:00",
+   "t": "2026-12-06T20:36+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
     "concepten": 0,
-    "mislukt": 10,
-    "nieuws": 1
+    "mislukt": 10
    }
   }
  },
@@ -36550,8 +36579,8 @@
      },
      {
       "optie": "mint",
-      "online": 1,
-      "gepland": 1,
+      "online": 2,
+      "gepland": 0,
       "n": 12,
       "gem": 0.47,
       "oordeel": "waarschijnlijk slechter"
