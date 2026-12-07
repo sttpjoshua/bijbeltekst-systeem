@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T11:02",
+ "gegenereerd": "2026-12-07T12:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1845,8 +1845,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-07-5-4.jpg"
    ],
    "thumb": "thumbs/2026-12-07-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/p/DgpTRo1l6t8/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1877,11 +1881,13 @@
     "video_uitleg": "n.v.t."
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-07T12:16+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-07T12:16+01:00"
   },
   {
    "id": "2026-12-07-4",
@@ -31063,28 +31069,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-05T12:01:45",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Trump benoemt Mike Waltz, die journalist aan geheime chat toevoegde, tot perschef\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120507010"
-  },
-  {
-   "t": "2026-12-05T12:17:13",
-   "soort": "info",
-   "tekst": "2026-12-05-5 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-05T12:17:13",
-   "soort": "info",
-   "tekst": "2026-12-05-5 online op instagram: Mattheüs 22:39"
-  },
-  {
-   "t": "2026-12-05T13:31:06",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-05T14:18:37",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 25 posts"
@@ -31368,22 +31352,53 @@
    "t": "2026-12-07T11:02:18",
    "soort": "info",
    "tekst": "Weekanalyse 7 dec: 35 posts (30 nov t/m 6 dec), Instagram-bereik 2438 (week ervoor 544), volgers van 8 naar 18. Experiment 'thema' zonder bewezen winnaar; nu experiment 'stijl' (t/m 12 dec). Beste post: Johannes 15:13 (bereik 147). 80 kandidaatverzen gekeurd: 25 goed, 55 af."
+  },
+  {
+   "t": "2026-12-07T12:02:45",
+   "soort": "fout",
+   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert partij\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120707010"
+  },
+  {
+   "t": "2026-12-07T12:02:47",
+   "soort": "fout",
+   "tekst": "Nieuws (zwaar nieuws, gaat pas 6 uur na het nieuws online, NOS): \"Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120707011"
+  },
+  {
+   "t": "2026-12-07T12:16:58",
+   "soort": "info",
+   "tekst": "2026-12-07-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-07T12:16:58",
+   "soort": "info",
+   "tekst": "2026-12-07-5 online op instagram: Johannes 15:12"
   }
  ],
  "recente_fouten": [
-  {
-   "t": "2026-12-05T12:01:45",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Trump benoemt Mike Waltz, die journalist aan geheime chat toevoegde, tot perschef\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120507010"
-  },
   {
    "t": "2026-12-05T17:01:57",
    "soort": "fout",
    "tekst": "Nieuws (winter, NOS): \"Aanval op koper- en goudmijn in Pakistan, 'tientallen mensen gegijzeld'\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
    "code": "nieuws_voorstel",
    "post": "n120512011"
+  },
+  {
+   "t": "2026-12-07T12:02:45",
+   "soort": "fout",
+   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert partij\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120707010"
+  },
+  {
+   "t": "2026-12-07T12:02:47",
+   "soort": "fout",
+   "tekst": "Nieuws (zwaar nieuws, gaat pas 6 uur na het nieuws online, NOS): \"Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
+   "code": "nieuws_voorstel",
+   "post": "n120707011"
   }
  ],
  "versen_totaal": 300,
@@ -31522,9 +31537,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-07T06:32",
+   "ok": "2026-12-07T12:16",
    "laatst_ok": true,
-   "detail": "Johannes 1:5 geplaatst"
+   "detail": "Johannes 15:12 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-06T14:25",
@@ -31550,7 +31565,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-07T10:13",
+   "ok": "2026-12-07T12:02",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
@@ -31578,13 +31593,13 @@
   "whatsapp": {
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
-   "detail": "3 bericht(en) verstuurd",
-   "ok": "2026-12-07T10:02"
+   "detail": "1 bericht(en) verstuurd",
+   "ok": "2026-12-07T12:02"
   },
   "nieuws": {
-   "ok": "2026-12-07T07:01",
+   "ok": "2026-12-07T12:02",
    "laatst_ok": true,
-   "detail": "2 nieuwe aanleidingen, 0 voorstellen"
+   "detail": "3 nieuwe aanleidingen, 2 voorstellen"
   },
   "maken": {
    "ok": "2026-12-07T09:04",
@@ -36456,6 +36471,42 @@
   },
   "recent": [
    {
+    "id": "n120712022",
+    "t": "2026-12-06T16:00+01:00",
+    "bron": "NOS",
+    "kop": "Een 'ondemocratisch' partijverbod om de democratie te beschermen?",
+    "link": "https://nos.nl/l/2642576",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120712021",
+    "t": "2026-12-06T20:17+01:00",
+    "bron": "NOS",
+    "kop": "Jetten bij COC: 'Als eerste homoseksuele premier voel ik een persoonlijke opdracht'",
+    "link": "https://nos.nl/l/2642633",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
+    "id": "n120712020",
+    "t": "2026-12-06T21:02+01:00",
+    "bron": "NOS",
+    "kop": "Eisenkot heeft Israëlisch minderheidskabinet rond, einde premierschap Netanyahu dichtbij",
+    "link": "https://nos.nl/l/2642642",
+    "categorie": "politiek",
+    "zwaar": false,
+    "status": "overgeslagen",
+    "post": null,
+    "opties": null
+   },
+   {
     "id": "n120707011",
     "t": "2026-12-06T22:57+01:00",
     "bron": "NOS",
@@ -36463,9 +36514,58 @@
     "link": "https://nos.nl/l/2642651",
     "categorie": "zwaar",
     "zwaar": true,
-    "status": "schrijven",
+    "status": "voorstel",
     "post": null,
-    "opties": null
+    "opties": [
+     {
+      "vers_id": "Isaiah-26-12-12",
+      "ref": "Jesaja 26:12",
+      "tekst": "HEERE! Gij zult ons vrede bestellen, want Gij hebt ons ook al onze zaken uitgericht.",
+      "zin": "Een gevoel van rust ondanks de zware gebeurtenis.",
+      "kernwoord": "vrede",
+      "betekenis": "Jesaja kijkt terug en ziet: alles wat goed ging, was Gods werk. Daarom vertrouwt hij ook dat God vrede zal geven. Niet door eigen prestatie, maar door Hem.",
+      "toepassing": "Kijk terug op iets wat je lukte. Zie je daarin Gods hand?",
+      "caption": "Een gevoel van rust ondanks de zware gebeurtenis.\n\n\"HEERE! Gij zult ons vrede bestellen, want Gij hebt ons ook al onze zaken uitgericht.\"\nJesaja 26:12\n\nVrede komt van God, niet van je prestaties.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-1-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-1-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-1-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-1-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Psalms-73-26-26",
+      "ref": "Psalm 73:26",
+      "tekst": "Bezwijkt mijn vlees en mijn hart, zo is God de Rotssteen mijns harten, en mijn Deel in eeuwigheid.",
+      "zin": "De ontreddering is groot, maar ik blijf sterk in de wetenschap dat God altijd aanwezig is.",
+      "kernwoord": "Rotssteen",
+      "betekenis": "De dichter is eerlijk: soms houden je lichaam en hart het niet meer vol. Maar zelfs dan blijft God de rots onder je voeten. Hij is wat je overhoudt als alles wegvalt.",
+      "toepassing": "Voel je je op? Zeg vandaag: God is de rots van mijn hart.",
+      "caption": "De ontreddering is groot, maar ik blijf sterk in de wetenschap dat God altijd aanwezig is.\n\n\"Bezwijkt mijn vlees en mijn hart, zo is God de Rotssteen mijns harten, en mijn Deel in eeuwigheid.\"\nPsalm 73:26\n\nAls alles wegvalt, blijft God.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-2-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-2-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-2-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-2-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Lamentations-3-22-23",
+      "ref": "Klaagliederen 3:22-23",
+      "tekst": "Het zijn de goedertierenheden des HEEREN, dat wij niet vernield zijn, dat Zijn barmhartigheden geen einde hebben; Zij zijn allen morgen nieuw, Uw trouw is groot.",
+      "zin": "De stilte na het nieuws is zwaar, maar God geeft nieuwe houvast elke morgen.",
+      "kernwoord": "trouw",
+      "betekenis": "Klaagliederen is een boek vol verdriet. Toch staat midden in de klacht deze zin: Gods barmhartigheid is elke morgen nieuw. Zelfs in de diepste rouw blijft God trouw.",
+      "toepassing": "Begin morgen de dag met deze woorden: Uw trouw is groot.",
+      "caption": "De stilte na het nieuws is zwaar, maar God geeft nieuwe houvast elke morgen.\n\n\"Het zijn de goedertierenheden des HEEREN, dat wij niet vernield zijn, dat Zijn barmhartigheden geen einde hebben; Zij zijn allen morgen nieuw, Uw trouw is groot.\"\nKlaagliederen 3:22-23\n\nElke morgen begint God opnieuw met je.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-3-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-3-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-3-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707011-3-4.jpg"
+      ]
+     }
+    ]
    },
    {
     "id": "n120707010",
@@ -36475,9 +36575,58 @@
     "link": "https://nos.nl/l/2642659",
     "categorie": "politiek",
     "zwaar": false,
-    "status": "schrijven",
+    "status": "voorstel",
     "post": null,
-    "opties": null
+    "opties": [
+     {
+      "vers_id": "Isaiah-26-4-4",
+      "ref": "Jesaja 26:4",
+      "tekst": "Vertrouwt op den HEERE tot in der eeuwigheid; want in den Heere HEERE is een eeuwige rotssteen.",
+      "zin": "De nieuwsberichten over veranderingen en nieuwe beginnen doen me weer aan mijn vastberadenheid herdenken om steeds in de Heer te vertrouwen.",
+      "kernwoord": "rotssteen",
+      "betekenis": "Jesaja zegt: vertrouw op God, niet voor even, maar voor altijd. Want Hij is een rots die nooit verandert of wegzakt. Op Hem kun je bouwen.",
+      "toepassing": "Waar bouw je op? Kies vandaag bewust om op God te bouwen.",
+      "caption": "De nieuwsberichten over veranderingen en nieuwe beginnen doen me weer aan mijn vastberadenheid herdenken om steeds in de Heer te vertrouwen.\n\n\"Vertrouwt op den HEERE tot in der eeuwigheid; want in den Heere HEERE is een eeuwige rotssteen.\"\nJesaja 26:4\n\nOp God kun je altijd bouwen.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-1-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-1-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-1-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-1-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Proverbs-22-1-1",
+      "ref": "Spreuken 22:1",
+      "tekst": "De naam is uitgelezener dan grote rijkdom, de goede gunst dan zilver en dan goud.",
+      "zin": "Terwijl de politicus haar partij introduceert, denk ik aan hoe een goede naam en gunst meer waard kunnen zijn dan al dat goud en zilver.",
+      "kernwoord": "naam",
+      "betekenis": "Geld kun je verdienen en verliezen. Een goede naam bouw je op door wie je bent en hoe je met mensen omgaat. Volgens Spreuken is dat het meer waard.",
+      "toepassing": "Doe vandaag wat je beloofd hebt, ook als niemand het controleert.",
+      "caption": "Terwijl de politicus haar partij introduceert, denk ik aan hoe een goede naam en gunst meer waard kunnen zijn dan al dat goud en zilver.\n\n\"De naam is uitgelezener dan grote rijkdom, de goede gunst dan zilver en dan goud.\"\nSpreuken 22:1\n\nEen goede naam is goud waard.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-2-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-2-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-2-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-2-4.jpg"
+      ]
+     },
+     {
+      "vers_id": "Psalms-9-11-11",
+      "ref": "Psalm 9:11",
+      "tekst": "En die Uw Naam kennen, zullen op U vertrouwen, omdat Gij, HEERE, niet hebt verlaten degenen, die U zoeken.",
+      "zin": "Nieuws over politieke initiatieven en monumenten raakt me, maar ik stop even bij die woorden over vertrouwen en zoektochten.",
+      "kernwoord": "verlaten",
+      "betekenis": "David zegt: wie God echt leert kennen, gaat Hem vertrouwen. Want God laat mensen die Hem zoeken nooit alleen. Vertrouwen groeit door Hem te leren kennen.",
+      "toepassing": "Neem vandaag tien minuten om iets over God te lezen of te leren.",
+      "caption": "Nieuws over politieke initiatieven en monumenten raakt me, maar ik stop even bij die woorden over vertrouwen en zoektochten.\n\n\"En die Uw Naam kennen, zullen op U vertrouwen, omdat Gij, HEERE, niet hebt verlaten degenen, die U zoeken.\"\nPsalm 9:11\n\nHoe beter je God kent, hoe meer je Hem vertrouwt.",
+      "media": [
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-3-1.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-3-2.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-3-3.jpg",
+       "https://sttpjoshua.github.io/bijbeltekst-systeem/media/nieuws/n120707010-3-4.jpg"
+      ]
+     }
+    ]
    },
    {
     "id": "n120617010",
@@ -36907,42 +37056,6 @@
     "bron": "NOS",
     "kop": "Dwangsommen asielzoekers mogen van rechter niet afgeschaft: kabinet in hoger beroep",
     "link": "https://nos.nl/l/2642216",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120412020",
-    "t": "2026-12-04T11:51+01:00",
-    "bron": "NOS",
-    "kop": "Kabinet aangesproken door ombudsman op aanpak aardbevingsschade in Drenthe",
-    "link": "https://nos.nl/l/2642219",
-    "categorie": "zwaar",
-    "zwaar": true,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120407028",
-    "t": "2026-12-04T01:12+01:00",
-    "bron": "NU.nl",
-    "kop": "Live | Oekraïne | Polen waarschuwt voor mankementen in luchtverdediging NAVO",
-    "link": "https://www.nu.nl/spanningen-oekraine/6418692/oekraine-polen-waarschuwt-voor-mankementen-in-luchtverdediging-navo.html",
-    "categorie": "politiek",
-    "zwaar": false,
-    "status": "overgeslagen",
-    "post": null,
-    "opties": null
-   },
-   {
-    "id": "n120407027",
-    "t": "2026-12-03T15:27+01:00",
-    "bron": "NOS",
-    "kop": "3/12 in Nieuwsuur: Reconstructie schietincident gevangenis • Verhoor Jensen Huang • Wetsvoorstel verbod politieke partijen",
-    "link": "https://nos.nl/l/2642103",
     "categorie": "politiek",
     "zwaar": false,
     "status": "overgeslagen",
