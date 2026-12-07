@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:45:56",
+ "updated": "2026-12-07T22:06:13",
  "agents": {
   "verskiezer": {
    "t": "2026-12-07T13:49:41",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-07T20:35:34",
-   "task": "Postte Klaagliederen 3:31-32 op instagram",
+   "t": "2026-12-07T22:06:12",
+   "task": "Postte Efeze 2:4 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 4,
-  "posts_total": 150,
+  "posts_today": 5,
+  "posts_total": 151,
   "reach_7d": 2281,
   "best_time": "17:45",
-  "next_post": "2026-12-07T22:00:00"
+  "next_post": "2026-12-08T06:30:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "22:06",
+   "msg": "2026-12-07-2 online op instagram: Efeze 2:4"
+  },
+  {
+   "t": "22:06",
+   "msg": "2026-12-07-2 ook als story geplaatst"
+  },
   {
    "t": "21:45",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "17:47",
    "msg": "2026-12-07-4 online op instagram: 1 Johannes 4:12"
-  },
-  {
-   "t": "17:47",
-   "msg": "2026-12-07-4 ook als story geplaatst"
-  },
-  {
-   "t": "16:11",
-   "msg": "Statistieken opgehaald voor 23 posts"
   }
  ],
  "lampen": [
