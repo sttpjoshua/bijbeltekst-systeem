@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T20:01",
+ "gegenereerd": "2026-12-07T20:35",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1871,6 +1871,16 @@
      "saves": 0,
      "follows": 0,
      "t": "2026-12-07T19:01+01:00"
+    },
+    "facebook": {
+     "views": null,
+     "reach": null,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -1910,6 +1920,17 @@
       "shares": 0,
       "saves": 0,
       "follows": 0
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": null,
+      "reach": null,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": null,
+      "follows": null
      }
     }
    },
@@ -2002,6 +2023,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-07T19:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2042,6 +2073,17 @@
       "saves": 0,
       "follows": null
      }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
     }
    },
    "pub": {
@@ -2059,7 +2101,7 @@
    "ref": "Klaagliederen 3:31-32",
    "tekst": "Want de Heere zal niet verstoten in eeuwigheid. Maar als Hij bedroefd heeft, zo zal Hij Zich ontfermen, naar de grootheid Zijner goedertierenheden.",
    "hook": "Lees dit vers en onderstreep het woord 'maar'.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "salie",
     "thema": "troost",
@@ -2108,13 +2150,33 @@
    ],
    "thumb": "thumbs/2026-12-07-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/2711967085891245"
+    "facebook": "https://www.facebook.com/2711967085891245",
+    "instagram": "https://www.instagram.com/reel/DgqMQDbh9O0/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2142,9 +2204,22 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
-    "facebook": "2026-12-07T19:03+01:00"
+    "facebook": "2026-12-07T19:03+01:00",
+    "instagram": "2026-12-07T20:35+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2210,8 +2285,26 @@
    "links": {
     "facebook": "https://www.facebook.com/2300366520862094"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2239,7 +2332,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "facebook": "2026-12-07T19:03+01:00"
    },
@@ -31372,21 +31477,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-05T21:31:12",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-05T21:45:52",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-05T22:04:59",
-   "soort": "info",
-   "tekst": "2026-12-05-4 online op facebook: Jozua 1:9"
-  },
-  {
    "t": "2026-12-05T23:15:49",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -31677,6 +31767,21 @@
    "t": "2026-12-07T19:03:09",
    "soort": "info",
    "tekst": "2026-12-07-2 online op facebook: Efeze 2:4"
+  },
+  {
+   "t": "2026-12-07T20:34:24",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-07T20:35:34",
+   "soort": "info",
+   "tekst": "2026-12-07-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-07T20:35:34",
+   "soort": "info",
+   "tekst": "2026-12-07-3 online op instagram: Klaagliederen 3:31-32"
   }
  ],
  "recente_fouten": [
@@ -31831,9 +31936,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-07T17:47",
+   "ok": "2026-12-07T20:35",
    "laatst_ok": true,
-   "detail": "1 Johannes 4:12 geplaatst"
+   "detail": "Klaagliederen 3:31-32 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-07T16:12",
@@ -32105,7 +32210,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
+   "posts": 34,
    "reach": 2358,
    "views": 2639,
    "likes": 88,
@@ -36748,7 +36853,7 @@
   ],
   "zonder_tekst": 299,
   "mac": {
-   "t": "2026-12-07T15:41+00:00",
+   "t": "2026-12-07T19:14+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -37425,8 +37530,8 @@
      },
      {
       "optie": "salie",
-      "online": 0,
-      "gepland": 3,
+      "online": 1,
+      "gepland": 2,
       "n": 6,
       "gem": 1.49,
       "oordeel": "geen duidelijk verschil"

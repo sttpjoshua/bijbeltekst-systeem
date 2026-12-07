@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:01:47",
+ "updated": "2026-12-07T20:35:34",
  "agents": {
   "verskiezer": {
    "t": "2026-12-07T13:49:41",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-07T19:03:09",
-   "task": "Postte Efeze 2:4 op facebook",
+   "t": "2026-12-07T20:35:34",
+   "task": "Postte Klaagliederen 3:31-32 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 3,
-  "posts_total": 149,
+  "posts_today": 4,
+  "posts_total": 150,
   "reach_7d": 2281,
   "best_time": "17:45",
-  "next_post": "2026-12-07T20:30:00"
+  "next_post": "2026-12-07T22:00:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:35",
+   "msg": "2026-12-07-3 online op instagram: Klaagliederen 3:31-32"
+  },
+  {
+   "t": "20:35",
+   "msg": "2026-12-07-3 ook als story geplaatst"
+  },
+  {
+   "t": "20:34",
+   "msg": "Eerste-uurcijfers van 4 posts vastgelegd"
+  },
   {
    "t": "19:03",
    "msg": "2026-12-07-2 online op facebook: Efeze 2:4"
@@ -91,18 +103,6 @@
   {
    "t": "15:08",
    "msg": "Statistieken lezen werkt"
-  },
-  {
-   "t": "15:08",
-   "msg": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
-  },
-  {
-   "t": "15:08",
-   "msg": "Token heeft alle rechten, ook voor statistieken"
-  },
-  {
-   "t": "15:08",
-   "msg": "Verbinding met Instagram werkt (@bibleverse_nl)"
   }
  ],
  "lampen": [
