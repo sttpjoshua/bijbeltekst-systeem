@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T21:31",
+ "gegenereerd": "2026-12-07T21:45",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2158,8 +2158,8 @@
     "instagram": "https://www.instagram.com/reel/DgqMQDbh9O0/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 18,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2173,6 +2173,16 @@
      "comments": null,
      "shares": null,
      "saves": null,
+     "follows": null,
+     "t": null
+    },
+    "instagram": {
+     "views": 18,
+     "reach": 9,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
      "follows": null,
      "t": null
     }
@@ -2213,6 +2223,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 18,
+      "reach": 9,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -31477,11 +31498,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-05T23:15:49",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-06T04:02:44",
    "soort": "info",
    "tekst": "2026-12-06-1 ook als story geplaatst"
@@ -31782,6 +31798,11 @@
    "t": "2026-12-07T20:35:34",
    "soort": "info",
    "tekst": "2026-12-07-3 online op instagram: Klaagliederen 3:31-32"
+  },
+  {
+   "t": "2026-12-07T21:45:55",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -31993,7 +32014,7 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-07T13:03"
+   "ok": "2026-12-07T21:31"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -32211,8 +32232,8 @@
  "weken": {
   "deze": {
    "posts": 34,
-   "reach": 2358,
-   "views": 2639,
+   "reach": 2367,
+   "views": 2657,
    "likes": 88,
    "comments": 0,
    "saves": 5,
