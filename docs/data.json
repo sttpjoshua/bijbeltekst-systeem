@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T15:01",
+ "gegenereerd": "2026-12-07T15:08",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -31099,26 +31099,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-05T17:47:00",
-   "soort": "info",
-   "tekst": "2026-12-05-2 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-05T17:47:00",
-   "soort": "info",
-   "tekst": "2026-12-05-2 online op instagram: Psalm 118:24"
-  },
-  {
-   "t": "2026-12-05T17:47:10",
-   "soort": "info",
-   "tekst": "2026-12-05-2 online op facebook: Psalm 118:24"
-  },
-  {
-   "t": "2026-12-05T19:04:19",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-12-05T19:04:28",
    "soort": "info",
    "tekst": "2026-12-05-1 online op facebook: Romeinen 13:12"
@@ -31404,6 +31384,26 @@
    "t": "2026-12-07T14:33:56",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 8 en 9 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 9 december. Materiaal-repo niet gekoppeld (add_repo ontbrak); geen probleem, de posts waren al gemaakt"
+  },
+  {
+   "t": "2026-12-07T15:08:07",
+   "soort": "info",
+   "tekst": "Verbinding met Instagram werkt (@bibleverse_nl)"
+  },
+  {
+   "t": "2026-12-07T15:08:07",
+   "soort": "info",
+   "tekst": "Token heeft alle rechten, ook voor statistieken"
+  },
+  {
+   "t": "2026-12-07T15:08:08",
+   "soort": "info",
+   "tekst": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
+  },
+  {
+   "t": "2026-12-07T15:08:11",
+   "soort": "info",
+   "tekst": "Statistieken lezen werkt"
   }
  ],
  "recente_fouten": [
@@ -31570,20 +31570,20 @@
    "detail": "Johannes 15:12 geplaatst"
   },
   "instagram_lezen": {
-   "ok": "2026-12-06T14:25",
+   "ok": "2026-12-07T15:08",
    "laatst_ok": true,
-   "detail": "18 volgers"
+   "detail": "23 volgers"
   },
   "sleutel_instagram": {
    "verloopt": "nooit",
    "geldig": true,
-   "ok": "2026-12-06T14:25",
+   "ok": "2026-12-07T15:08",
    "laatst_ok": true
   },
   "sleutel_facebook": {
    "verloopt": "nooit",
    "geldig": true,
-   "ok": "2026-12-06T14:25",
+   "ok": "2026-12-07T15:08",
    "laatst_ok": true
   },
   "materiaal_actions": {
@@ -31609,7 +31609,7 @@
    "detail": "22 nieuwe metingen"
   },
   "zelftest": {
-   "ok": "2026-12-06T14:34",
+   "ok": "2026-12-07T15:08",
    "laatst_ok": true,
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
@@ -31828,6 +31828,12 @@
    "datum": "2026-12-06",
    "instagram": 18,
    "ig_posts": 144,
+   "facebook": 0
+  },
+  {
+   "datum": "2026-12-07",
+   "instagram": 23,
+   "ig_posts": 149,
    "facebook": 0
   }
  ],
@@ -35939,9 +35945,7 @@
      "ref": "1 Johannes 4:18"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #vrees bestaat niet of is te vaag"
-    ]
+    "fouten": []
    },
    {
     "id": "II_Timothy-1-7-7",
@@ -35970,9 +35974,7 @@
      "ref": "2 Timotheüs 1:7"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #vrees bestaat niet of is te vaag"
-    ]
+    "fouten": []
    },
    {
     "id": "Isaiah-43-19-19",
@@ -36113,9 +36115,7 @@
      "ref": "Spreuken 15:1"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #reactie bestaat niet of is te vaag"
-    ]
+    "fouten": []
    }
   ],
   "noor": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:01:46",
+ "updated": "2026-12-07T15:08:55",
  "agents": {
   "verskiezer": {
    "t": "2026-12-07T13:49:41",
@@ -57,6 +57,22 @@
  ],
  "log": [
   {
+   "t": "15:08",
+   "msg": "Statistieken lezen werkt"
+  },
+  {
+   "t": "15:08",
+   "msg": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
+  },
+  {
+   "t": "15:08",
+   "msg": "Token heeft alle rechten, ook voor statistieken"
+  },
+  {
+   "t": "15:08",
+   "msg": "Verbinding met Instagram werkt (@bibleverse_nl)"
+  },
+  {
    "t": "14:33",
    "msg": "Dagelijkse run: 10 posts voor 8 en 9 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld vo"
   },
@@ -87,22 +103,6 @@
   {
    "t": "12:02",
    "msg": "Nieuws (politiek, NOS): \"Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert pa"
-  },
-  {
-   "t": "11:02",
-   "msg": "Weekanalyse 7 dec: 35 posts (30 nov t/m 6 dec), Instagram-bereik 2438 (week ervoor 544), volgers van 8 naar 18"
-  },
-  {
-   "t": "11:02",
-   "msg": "Zelf opgelost: Facebook-cijfers die alleen uit nullen bestaan tellen niet meer mee in het leren. Daardoor leek"
-  },
-  {
-   "t": "10:13",
-   "msg": "Bediening: Voorstel genegeerd"
-  },
-  {
-   "t": "09:04",
-   "msg": "Zelfstandig 5 posts klaargezet voor 2026-12-09 (teksten uit de tekstbank)."
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 18,
+  "ig": 23,
   "fb": 0,
-  "totaal": 18,
-  "week": 9,
+  "totaal": 23,
+  "week": 14,
   "reeks": [
-   7,
    7,
    7,
    7,
@@ -161,7 +160,8 @@
    10,
    11,
    15,
-   18
+   18,
+   23
   ]
  },
  "top_post": {
