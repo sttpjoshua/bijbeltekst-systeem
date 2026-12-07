@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T13:03",
+ "gegenereerd": "2026-12-07T13:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1899,7 +1899,17 @@
     "video_uitleg": "n.v.t."
    },
    "momenten": {
-    "instagram": {}
+    "instagram": {
+     "1u": {
+      "views": 4,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0
+     }
+    }
    },
    "pub": {
     "instagram": "2026-12-07T12:16+01:00"
@@ -31089,11 +31099,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-05T14:18:37",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 25 posts"
-  },
-  {
    "t": "2026-12-05T14:34:36",
    "soort": "info",
    "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbrak in deze sessie); geen probleem, de posts waren al gemaakt"
@@ -31396,6 +31401,11 @@
    "t": "2026-12-07T12:16:58",
    "soort": "info",
    "tekst": "2026-12-07-5 online op instagram: Johannes 15:12"
+  },
+  {
+   "t": "2026-12-07T13:16:14",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -31614,7 +31624,7 @@
    "fout": "2026-11-24T19:03",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-07T12:02"
+   "ok": "2026-12-07T13:03"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -36474,7 +36484,7 @@
   ],
   "zonder_tekst": 299,
   "mac": {
-   "t": "2026-12-07T08:23+00:00",
+   "t": "2026-12-07T12:02+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
