@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-08T14:31",
+ "gegenereerd": "2026-12-08T14:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -903,7 +903,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Johannes 4:16",
    "caption": "Hoe zie jij God?\n\n\"Maar Gij, Heere! zijt een barmhartig en genadig God, lankmoedig, en groot van goedertierenheid en waarheid.\"\nPsalm 86:15\n\nGod is barmhartig en geduldig.\n\nWelk woord over God uit dit vers raakt jou?",
    "uitleg": "God is barmhartig, genadig en geduldig, vol trouw en liefde.",
    "media": "docs/media/2026-12/2026-12-10-5.mp4",
@@ -996,7 +996,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Galaten 5:13",
    "caption": "Wat is voor jou echte liefde?\n\n\"De liefde doet den naaste geen kwaad. Zo is dan de liefde de vervulling der wet.\"\nRomeinen 13:10\n\nLiefde doet de ander geen kwaad.\n\nHoe merk jij dat iemand je echt liefheeft?",
    "uitleg": "Wie echt liefheeft, doet een ander geen kwaad.",
    "media": "docs/media/2026-12/2026-12-10-4.mp4",
@@ -1089,7 +1089,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Efeze 3:17-18",
    "caption": "Wie begon met liefhebben?\n\n\"Hierin is de liefde, niet dat wij God liefgehad hebben, maar dat Hij ons lief heeft gehad, en Zijn Zoon gezonden heeft tot een verzoening voor onze zonden.\"\n1 Johannes 4:10\n\nEchte liefde begon bij God.\n\nWat betekent het voor jou dat God eerst liefhad?",
    "uitleg": "Dit is liefde: niet dat wij God liefhadden, maar dat Hij ons liefhad en Zijn Zoon stuurde.",
    "media": "docs/media/2026-12/2026-12-10-3.mp4",
@@ -1181,7 +1181,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Hooglied 8:7",
    "caption": "Wat zou er op de vlag boven jouw leven staan?\n\n\"Hij voert mij in het wijnhuis, en de liefde is Zijn banier over mij.\"\nHooglied 2:4\n\nLiefde is de vlag boven je leven.\n\nWelk woord zou jij op jouw vlag willen zien?",
    "uitleg": "Liefde wappert als een vlag boven mij. Dat is wat over mij gezegd wordt.",
    "media": "docs/media/2026-12/2026-12-10-2.mp4",
@@ -32092,11 +32092,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-06T13:31:10",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-06T14:24:41",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 22 posts"
@@ -32394,6 +32389,11 @@
    "t": "2026-12-08T07:46:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-08T14:33:51",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 9 en 10 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 10 december. Materiaal-repo niet gekoppeld (add_repo ontbrak); geen probleem, de posts waren al gemaakt"
   }
  ],
  "recente_fouten": [
@@ -32597,9 +32597,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-07T14:33",
+   "ok": "2026-12-08T14:33",
    "laatst_ok": true,
-   "detail": "10 posts voor 8 en 9 december klaargezet"
+   "detail": "10 posts voor 9 en 10 december staan klaar"
   },
   "whatsapp": {
    "fout": "2026-11-24T19:03",
