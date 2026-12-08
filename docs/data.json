@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-08T03:20",
+ "gegenereerd": "2026-12-08T06:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1936,8 +1936,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-08-4.mp4"
    ],
    "thumb": "thumbs/2026-12-08-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1747567806980233"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1968,11 +1972,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-08T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-08T06:32+01:00"
   },
   {
    "id": "2026-12-08-3",
@@ -2027,8 +2033,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-08-3.mp4"
    ],
    "thumb": "thumbs/2026-12-08-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1071595442615785"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2059,11 +2069,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-08T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-08T06:32+01:00"
   },
   {
    "id": "2026-12-08-2",
@@ -2211,8 +2223,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-08-1.mp4"
    ],
    "thumb": "thumbs/2026-12-08-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgrQjOsBDKG/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2243,11 +2259,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-08T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-08T06:32+01:00"
   },
   {
    "id": "2026-12-07-5",
@@ -31984,29 +32002,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-06T09:03:05",
-   "soort": "info",
-   "tekst": "Ochtendslot verplaatst van 04:00 naar 06:30: 04:00 scoorde na 20 metingen waarschijnlijk slechter dan gemiddeld (5 geplande posts verschoven)"
-  },
-  {
-   "t": "2026-12-06T09:04:08",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-08 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-06T12:01:40",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Russische bombardementen intensiveren maar aan de frontlinie winnen de Oekraïners\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120607010",
-   "opgelost": true
-  },
-  {
-   "t": "2026-12-06T12:17:07",
-   "soort": "info",
-   "tekst": "2026-12-06-5 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-06T12:17:08",
    "soort": "info",
    "tekst": "2026-12-06-5 online op instagram: Psalm 69:17"
@@ -32289,6 +32284,26 @@
    "t": "2026-12-08T03:20:51",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-10 (teksten uit de tekstbank)."
+  },
+  {
+   "t": "2026-12-08T06:32:23",
+   "soort": "info",
+   "tekst": "2026-12-08-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-08T06:32:23",
+   "soort": "info",
+   "tekst": "2026-12-08-1 online op instagram: Jesaja 7:14"
+  },
+  {
+   "t": "2026-12-08T06:32:33",
+   "soort": "info",
+   "tekst": "2026-12-08-4 online op facebook: Lukas 6:31"
+  },
+  {
+   "t": "2026-12-08T06:32:40",
+   "soort": "info",
+   "tekst": "2026-12-08-3 online op facebook: Titus 2:13"
   }
  ],
  "recente_fouten": [
@@ -32443,9 +32458,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-07T22:06",
+   "ok": "2026-12-08T06:32",
    "laatst_ok": true,
-   "detail": "Efeze 2:4 geplaatst"
+   "detail": "Jesaja 7:14 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-07T16:12",
@@ -32477,9 +32492,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-07T19:03",
+   "ok": "2026-12-08T06:32",
    "laatst_ok": true,
-   "detail": "Efeze 2:4 geplaatst"
+   "detail": "Titus 2:13 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-07T16:12",
@@ -36817,7 +36832,9 @@
      "ref": "1 Johannes 4:18"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": []
+    "fouten": [
+     "hashtag #vrees bestaat niet of is te vaag"
+    ]
    },
    {
     "id": "II_Timothy-1-7-7",
@@ -36846,7 +36863,9 @@
      "ref": "2 Timotheüs 1:7"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": []
+    "fouten": [
+     "hashtag #vrees bestaat niet of is te vaag"
+    ]
    },
    {
     "id": "Isaiah-43-19-19",
@@ -36987,7 +37006,9 @@
      "ref": "Spreuken 15:1"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": []
+    "fouten": [
+     "hashtag #reactie bestaat niet of is te vaag"
+    ]
    }
   ],
   "noor": [
@@ -37354,7 +37375,7 @@
   ],
   "zonder_tekst": 299,
   "mac": {
-   "t": "2026-12-07T22:47+00:00",
+   "t": "2026-12-08T02:23+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -38212,45 +38233,6 @@
   ],
   "komend": [
    {
-    "id": "2026-12-08-1",
-    "ref": "Jesaja 7:14",
-    "datum": "2026-12-08",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-08-4",
-    "ref": "Lukas 6:31",
-    "datum": "2026-12-08",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-08-3",
-    "ref": "Titus 2:13",
-    "datum": "2026-12-08",
-    "tijdslot": "20:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
     "id": "2026-12-09-1",
     "ref": "Jesaja 60:2",
     "datum": "2026-12-09",
@@ -38383,6 +38365,24 @@
      {
       "dimensie": "huisstijl",
       "optie": "papier_rood",
+      "bron": "experiment"
+     },
+     {
+      "dimensie": "reel_stijl",
+      "optie": "markeren",
+      "bron": "test markeren"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-10-4",
+    "ref": "Romeinen 13:10",
+    "datum": "2026-12-10",
+    "tijdslot": "22:00",
+    "tests": [
+     {
+      "dimensie": "huisstijl",
+      "optie": "papier_blauw",
       "bron": "experiment"
      },
      {
