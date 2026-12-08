@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:16:05",
+ "updated": "2026-12-08T16:31:51",
  "agents": {
   "verskiezer": {
    "t": "2026-12-08T03:19:26",
@@ -27,8 +27,8 @@
    "state": "error"
   },
   "analist": {
-   "t": "2026-12-07T16:11:17",
-   "task": "Las cijfers van 23 posts",
+   "t": "2026-12-08T16:28:56",
+   "task": "Las cijfers van 21 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 0,
   "posts_total": 151,
-  "reach_7d": 2066,
+  "reach_7d": 2437,
   "best_time": "17:45",
   "next_post": "2026-12-08T06:30:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
-  "instagram": 4352,
+  "instagram": 4726,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "16:31",
+   "msg": "Opgeruimd: media van 1 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "16:28",
+   "msg": "Statistieken opgehaald voor 21 posts"
+  },
   {
    "t": "14:33",
    "msg": "Dagelijkse run: 10 posts voor 9 en 10 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld v"
@@ -95,14 +103,6 @@
   {
    "t": "22:06",
    "msg": "2026-12-07-2 ook als story geplaatst"
-  },
-  {
-   "t": "21:45",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "20:35",
-   "msg": "2026-12-07-3 online op instagram: Klaagliederen 3:31-32"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 23,
+  "ig": 24,
   "fb": 0,
-  "totaal": 23,
-  "week": 13,
+  "totaal": 24,
+  "week": 14,
   "reeks": [
-   7,
    7,
    7,
    7,
@@ -161,14 +160,15 @@
    11,
    15,
    18,
-   23
+   23,
+   24
   ]
  },
  "top_post": {
   "ref": "Mattheüs 11:28",
   "thumb": "thumbs/2026-12-05-3.jpg",
   "bereik": 124,
-  "score": 3.0,
+  "score": 2.88,
   "formaat": "video"
  },
  "snel_leren": null
