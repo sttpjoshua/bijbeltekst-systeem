@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-08T17:31",
+ "gegenereerd": "2026-12-08T17:47",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1888,7 +1888,7 @@
    "ref": "Lukas 6:31",
    "tekst": "En gelijk gij wilt, dat u de mensen doen zullen, doet gij hun ook desgelijks.",
    "hook": "Hoe wil jij behandeld worden?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "salie",
     "thema": "liefde",
@@ -1937,10 +1937,12 @@
    ],
    "thumb": "thumbs/2026-12-08-4.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1747567806980233"
+    "facebook": "https://www.facebook.com/1747567806980233",
+    "instagram": "https://www.instagram.com/reel/Dgsd1U1B7zX/"
    },
    "totaal": {
     "views": 0,
@@ -2003,7 +2005,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-08T06:32+01:00"
+    "facebook": "2026-12-08T06:32+01:00",
+    "instagram": "2026-12-08T17:47+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -32289,16 +32292,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-06T14:35:04",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 7 en 8 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 8 december. Materiaal-repo niet gekoppeld (add_repo ontbrak); geen probleem, de posts waren al gemaakt"
-  },
-  {
-   "t": "2026-12-06T17:47:04",
-   "soort": "info",
-   "tekst": "2026-12-06-4 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-06T17:47:04",
    "soort": "info",
    "tekst": "2026-12-06-4 online op instagram: Johannes 15:9"
@@ -32591,6 +32584,16 @@
    "t": "2026-12-08T16:31:51",
    "soort": "info",
    "tekst": "Opgeruimd: media van 1 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-08T17:47:37",
+   "soort": "info",
+   "tekst": "2026-12-08-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-08T17:47:37",
+   "soort": "info",
+   "tekst": "2026-12-08-4 online op instagram: Lukas 6:31"
   }
  ],
  "recente_fouten": [
@@ -32750,9 +32753,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-08T06:32",
+   "ok": "2026-12-08T17:47",
    "laatst_ok": true,
-   "detail": "Jesaja 7:14 geplaatst"
+   "detail": "Lukas 6:31 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-08T16:31",
@@ -33030,7 +33033,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
+   "posts": 31,
    "reach": 2446,
    "views": 2736,
    "likes": 94,
@@ -38349,8 +38352,8 @@
      },
      {
       "optie": "salie",
-      "online": 1,
-      "gepland": 2,
+      "online": 2,
+      "gepland": 1,
       "n": 6,
       "gem": 1.43,
       "oordeel": "geen duidelijk verschil"
