@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-08T20:16",
+ "gegenereerd": "2026-12-08T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2076,7 +2076,7 @@
    "ref": "Titus 2:13",
    "tekst": "Verwachtende de zalige hoop en verschijning der heerlijkheid van den groten God en onzen Zaligmaker Jezus Christus.",
    "hook": "Waar kijk jij naar uit?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "hoop",
@@ -2124,10 +2124,12 @@
    ],
    "thumb": "thumbs/2026-12-08-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1071595442615785"
+    "facebook": "https://www.facebook.com/1071595442615785",
+    "instagram": "https://www.instagram.com/reel/DgswrslBBP0/"
    },
    "totaal": {
     "views": 0,
@@ -2190,7 +2192,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-08T06:32+01:00"
+    "facebook": "2026-12-08T06:32+01:00",
+    "instagram": "2026-12-08T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -32433,16 +32436,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-06T19:06:32",
-   "soort": "info",
-   "tekst": "2026-12-06-3 online op facebook: Johannes 15:13"
-  },
-  {
-   "t": "2026-12-06T20:16:01",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 5 posts vastgelegd"
-  },
-  {
    "t": "2026-12-06T20:33:39",
    "soort": "info",
    "tekst": "2026-12-06-3 ook als story geplaatst"
@@ -32735,6 +32728,16 @@
    "t": "2026-12-08T20:16:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-08T20:32:28",
+   "soort": "info",
+   "tekst": "2026-12-08-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-08T20:32:28",
+   "soort": "info",
+   "tekst": "2026-12-08-3 online op instagram: Titus 2:13"
   }
  ],
  "recente_fouten": [
@@ -32894,9 +32897,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-08T19:06",
+   "ok": "2026-12-08T20:32",
    "laatst_ok": true,
-   "detail": "Psalm 51:3 geplaatst"
+   "detail": "Titus 2:13 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-08T16:31",
@@ -33174,7 +33177,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
+   "posts": 34,
    "reach": 2572,
    "views": 2879,
    "likes": 100,
@@ -38557,8 +38560,8 @@
      },
      {
       "optie": "postit",
-      "online": 1,
-      "gepland": 3,
+      "online": 2,
+      "gepland": 2,
       "n": 5,
       "gem": 1.98,
       "oordeel": "waarschijnlijk beter"

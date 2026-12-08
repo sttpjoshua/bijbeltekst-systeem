@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:16:07",
+ "updated": "2026-12-08T20:32:29",
  "agents": {
   "verskiezer": {
    "t": "2026-12-08T03:19:26",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-08T19:07:18",
-   "task": "Postte Judas 1:21 op facebook",
+   "t": "2026-12-08T20:32:28",
+   "task": "Postte Titus 2:13 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 3,
-  "posts_total": 154,
+  "posts_today": 4,
+  "posts_total": 155,
   "reach_7d": 2437,
   "best_time": "17:45",
-  "next_post": "2026-12-08T20:30:00"
+  "next_post": "2026-12-08T22:00:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:32",
+   "msg": "2026-12-08-3 online op instagram: Titus 2:13"
+  },
+  {
+   "t": "20:32",
+   "msg": "2026-12-08-3 ook als story geplaatst"
+  },
   {
    "t": "20:16",
    "msg": "Eerste-uurcijfers van 4 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "16:31",
    "msg": "Opgeruimd: media van 1 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "16:28",
-   "msg": "Statistieken opgehaald voor 21 posts"
-  },
-  {
-   "t": "14:33",
-   "msg": "Dagelijkse run: 10 posts voor 9 en 10 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld v"
   }
  ],
  "lampen": [
