@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-09T18:31",
+ "gegenereerd": "2026-12-09T18:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2131,8 +2131,8 @@
     "instagram": "https://www.instagram.com/p/DgvCo3Fl-3T/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2148,6 +2148,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-09T16:02+01:00"
+    },
+    "instagram": {
+     "views": 4,
+     "reach": 1,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "t": null
     }
    },
    "score": {},
@@ -2187,6 +2197,17 @@
       "shares": 0,
       "saves": null,
       "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 4,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0
      }
     }
    },
@@ -33175,11 +33196,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T14:33:56",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 8 en 9 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 9 december. Materiaal-repo niet gekoppeld (add_repo ontbrak); geen probleem, de posts waren al gemaakt"
-  },
-  {
    "t": "2026-12-07T15:08:07",
    "soort": "info",
    "tekst": "Verbinding met Instagram werkt (@bibleverse_nl)"
@@ -33473,6 +33489,11 @@
    "t": "2026-12-09T17:46:57",
    "soort": "info",
    "tekst": "2026-12-09-3 online op instagram: 1 Korinthe 13:13"
+  },
+  {
+   "t": "2026-12-09T18:46:20",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -33898,8 +33919,8 @@
  "weken": {
   "deze": {
    "posts": 33,
-   "reach": 2536,
-   "views": 2863,
+   "reach": 2537,
+   "views": 2867,
    "likes": 91,
    "comments": 0,
    "saves": 5,
