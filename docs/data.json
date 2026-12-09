@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-09T20:16",
+ "gegenereerd": "2026-12-09T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1943,7 +1943,7 @@
    "ref": "1 Johannes 3:18",
    "tekst": "Mijn kinderkens, laat ons niet liefhebben met den woorde, noch met de tong, maar met de daad en waarheid.",
    "hook": "Wat heb jij vandaag gedaan uit liefde?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "perzik",
     "thema": "liefde",
@@ -1991,10 +1991,12 @@
    ],
    "thumb": "thumbs/2026-12-09-4.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1803710570894315"
+    "facebook": "https://www.facebook.com/1803710570894315",
+    "instagram": "https://www.instagram.com/reel/DgvVelZBWDX/"
    },
    "totaal": {
     "views": 0,
@@ -2057,7 +2059,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-09T06:34+01:00"
+    "facebook": "2026-12-09T06:34+01:00",
+    "instagram": "2026-12-09T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -33414,16 +33417,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T17:47:39",
-   "soort": "info",
-   "tekst": "2026-12-07-4 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-07T17:47:39",
-   "soort": "info",
-   "tekst": "2026-12-07-4 online op instagram: 1 Johannes 4:12"
-  },
-  {
    "t": "2026-12-07T19:02:37",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -33712,6 +33705,16 @@
    "t": "2026-12-09T20:16:03",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-09T20:32:44",
+   "soort": "info",
+   "tekst": "2026-12-09-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-09T20:32:44",
+   "soort": "info",
+   "tekst": "2026-12-09-4 online op instagram: 1 Johannes 3:18"
   }
  ],
  "recente_fouten": [],
@@ -33856,9 +33859,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-09T19:05",
+   "ok": "2026-12-09T20:32",
    "laatst_ok": true,
-   "detail": "Jeremia 31:3 geplaatst"
+   "detail": "1 Johannes 3:18 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-09T18:59",
@@ -34142,7 +34145,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 34,
+   "posts": 35,
    "reach": 2554,
    "views": 2882,
    "likes": 91,
@@ -39517,8 +39520,8 @@
      },
      {
       "optie": "perzik",
-      "online": 0,
-      "gepland": 1,
+      "online": 1,
+      "gepland": 0,
       "n": 15,
       "gem": 1.2,
       "oordeel": "geen duidelijk verschil"
