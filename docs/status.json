@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:31:19",
+ "updated": "2026-12-09T17:46:58",
  "agents": {
   "verskiezer": {
    "t": "2026-12-09T00:39:51",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-09T12:17:06",
-   "task": "Postte Romeinen 5:8 op instagram",
+   "t": "2026-12-09T17:46:57",
+   "task": "Postte 1 Korinthe 13:13 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 2,
-  "posts_total": 158,
+  "posts_today": 3,
+  "posts_total": 159,
   "reach_7d": 2180,
   "best_time": "17:45",
-  "next_post": "2026-12-09T17:45:00"
+  "next_post": "2026-12-09T19:00:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "17:46",
+   "msg": "2026-12-09-3 online op instagram: 1 Korinthe 13:13"
+  },
+  {
+   "t": "17:46",
+   "msg": "2026-12-09-3 ook als story geplaatst"
+  },
   {
    "t": "14:34",
    "msg": "Dagelijkse run: 10 posts voor 10 en 11 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld "
@@ -95,14 +103,6 @@
   {
    "t": "06:33",
    "msg": "2026-12-09-5 online op facebook: Romeinen 5:8"
-  },
-  {
-   "t": "06:33",
-   "msg": "2026-12-09-1 online op facebook: Jesaja 60:2"
-  },
-  {
-   "t": "06:33",
-   "msg": "2026-12-09-1 online op instagram: Jesaja 60:2"
   }
  ],
  "lampen": [

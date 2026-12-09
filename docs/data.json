@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-09T17:31",
+ "gegenereerd": "2026-12-09T17:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2070,7 +2070,7 @@
    "ref": "1 Korinthe 13:13",
    "tekst": "En nu blijft geloof, hoop en liefde, deze drie; doch de meeste van deze is de liefde.",
    "hook": "Wat blijft er over als alles voorbijgaat?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "liefde",
@@ -2123,10 +2123,12 @@
    ],
    "thumb": "thumbs/2026-12-09-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1015160368352770_122136992486879910"
+    "facebook": "https://www.facebook.com/1015160368352770_122136992486879910",
+    "instagram": "https://www.instagram.com/p/DgvCo3Fl-3T/"
    },
    "totaal": {
     "views": 0,
@@ -2189,7 +2191,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-09T06:33+01:00"
+    "facebook": "2026-12-09T06:33+01:00",
+    "instagram": "2026-12-09T17:46+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -33172,16 +33175,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T13:49:41",
-   "soort": "info",
-   "tekst": "Bediening: Nieuws: nieuwsposts uit"
-  },
-  {
-   "t": "2026-12-07T13:54:59",
-   "soort": "info",
-   "tekst": "Bediening: Aandeel reels: het systeem kiest zelf"
-  },
-  {
    "t": "2026-12-07T14:33:56",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 8 en 9 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 9 december. Materiaal-repo niet gekoppeld (add_repo ontbrak); geen probleem, de posts waren al gemaakt"
@@ -33470,6 +33463,16 @@
    "t": "2026-12-09T14:34:36",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 10 en 11 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 11 december en dubbel reservevers (1 Johannes 4:16) bij 10 december vervangen door Psalm 34:2."
+  },
+  {
+   "t": "2026-12-09T17:46:57",
+   "soort": "info",
+   "tekst": "2026-12-09-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-09T17:46:57",
+   "soort": "info",
+   "tekst": "2026-12-09-3 online op instagram: 1 Korinthe 13:13"
   }
  ],
  "recente_fouten": [],
@@ -33614,9 +33617,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-09T12:17",
+   "ok": "2026-12-09T17:46",
    "laatst_ok": true,
-   "detail": "Romeinen 5:8 geplaatst"
+   "detail": "1 Korinthe 13:13 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-08T16:31",
@@ -33894,7 +33897,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 32,
+   "posts": 33,
    "reach": 2536,
    "views": 2863,
    "likes": 91,
@@ -39317,8 +39320,8 @@
      },
      {
       "optie": "schaduw_groen",
-      "online": 4,
-      "gepland": 2,
+      "online": 5,
+      "gepland": 1,
       "n": 8,
       "gem": 1.94,
       "oordeel": "weinig data"
