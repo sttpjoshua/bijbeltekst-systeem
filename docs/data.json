@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-09T14:31",
+ "gegenereerd": "2026-12-09T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -903,7 +903,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Deuteronomium 31:6",
    "caption": "Wie zou jij vandaag meer liefde kunnen geven?\n\n\"Die niet liefheeft, die heeft God niet gekend; want God is liefde.\"\n1 Johannes 4:8\n\nWie God kent, leert liefhebben.\n\nBij wie vind jij liefhebben moeilijk?",
    "uitleg": "Wie niet liefheeft, kent God niet. Want God is liefde.",
    "media": "docs/media/2026-12/2026-12-11-5.mp4",
@@ -996,7 +996,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 148:3",
    "caption": "Hoe lang hou jij vol in de liefde?\n\n\"Zij bedekt alle dingen, zij gelooft alle dingen, zij hoopt alle dingen, zij verdraagt alle dingen.\"\n1 Korinthe 13:7\n\nLiefde houdt vol.\n\nWie heeft jou laten zien wat volhoudende liefde is?",
    "uitleg": "Liefde draagt alles, gelooft alles, hoopt alles en houdt alles vol.",
    "media": "docs/media/2026-12/2026-12-11-4.mp4",
@@ -1089,7 +1089,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Galaten 2:20",
    "caption": "Geloof jij echt dat God liefde is?\n\n\"En wij hebben gekend en geloofd de liefde, die God tot ons heeft. God is liefde; en die in de liefde blijft, blijft in God, en God in hem.\"\n1 Johannes 4:16\n\nGod is liefde.\n\nWaar merk jij Gods liefde in je leven?",
    "uitleg": "God is liefde. Wie in de liefde blijft, blijft dicht bij God.",
    "media": "docs/media/2026-12/2026-12-11-3.mp4",
@@ -1181,7 +1181,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 103:11",
    "caption": "Blijf jij weleens oude koeien uit de sloot halen?\n\n\"Haat verwekt krakelen; maar de liefde dekt alle overtredingen toe.\"\nSpreuken 10:12\n\nLiefde laat ruimte voor een nieuwe start.\n\nWat helpt jou om iets los te laten?",
    "uitleg": "Haat zoekt ruzie. Liefde laat dingen rusten en dekt fouten toe.",
    "media": "docs/media/2026-12/2026-12-11-2.mp4",
@@ -1366,7 +1366,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": "1 Johannes 4:16",
+   "reserve_ref": "Psalm 34:2",
    "caption": "Hoe zie jij God?\n\n\"Maar Gij, Heere! zijt een barmhartig en genadig God, lankmoedig, en groot van goedertierenheid en waarheid.\"\nPsalm 86:15\n\nGod is barmhartig en geduldig.\n\nWelk woord over God uit dit vers raakt jou?",
    "uitleg": "God is barmhartig, genadig en geduldig, vol trouw en liefde.",
    "media": "docs/media/2026-12/2026-12-10-5.mp4",
@@ -33172,16 +33172,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T12:16:58",
-   "soort": "info",
-   "tekst": "2026-12-07-5 online op instagram: Johannes 15:12"
-  },
-  {
-   "t": "2026-12-07T13:16:14",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-07T13:49:41",
    "soort": "info",
    "tekst": "Bediening: Nieuws: nieuwsposts uit"
@@ -33470,6 +33460,16 @@
    "t": "2026-12-09T13:31:19",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-09T14:34:36",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
+  },
+  {
+   "t": "2026-12-09T14:34:36",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 10 en 11 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 11 december en dubbel reservevers (1 Johannes 4:16) bij 10 december vervangen door Psalm 34:2."
   }
  ],
  "recente_fouten": [],
@@ -33663,9 +33663,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-08T14:33",
+   "ok": "2026-12-09T14:34",
    "laatst_ok": true,
-   "detail": "10 posts voor 9 en 10 december staan klaar"
+   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
   "whatsapp": {
    "fout": "2026-11-24T19:03",
