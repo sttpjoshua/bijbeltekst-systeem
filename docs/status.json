@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:02:51",
+ "updated": "2026-12-09T12:17:07",
  "agents": {
   "verskiezer": {
    "t": "2026-12-09T00:39:51",
@@ -17,14 +17,14 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-09T06:34:05",
-   "task": "Postte 1 Johannes 3:18 op facebook",
+   "t": "2026-12-09T12:17:06",
+   "task": "Postte Romeinen 5:8 op instagram",
    "state": "done"
   },
   "controller": {
-   "t": "2026-12-07T12:02:47",
-   "task": "Nieuws (zwaar nieuws, gaat pas 6 uur na het nieuws online, NOS): \"Bij ",
-   "state": "error"
+   "t": "2026-12-09T00:41:25",
+   "task": "Posts klaargezet uit de tekstbank",
+   "state": "done"
   },
   "analist": {
    "t": "2026-12-08T16:28:56",
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 1,
-  "posts_total": 157,
+  "posts_today": 2,
+  "posts_total": 158,
   "reach_7d": 2180,
   "best_time": "17:45",
-  "next_post": "2026-12-09T12:15:00"
+  "next_post": "2026-12-09T17:45:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "12:17",
+   "msg": "2026-12-09-5 online op instagram: Romeinen 5:8"
+  },
+  {
+   "t": "12:17",
+   "msg": "2026-12-09-5 ook als story geplaatst"
+  },
   {
    "t": "07:46",
    "msg": "Eerste-uurcijfers van 6 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "23:16",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "22:05",
-   "msg": "2026-12-08-5 online op instagram: Judas 1:21"
-  },
-  {
-   "t": "22:05",
-   "msg": "2026-12-08-5 ook als story geplaatst"
   }
  ],
  "lampen": [

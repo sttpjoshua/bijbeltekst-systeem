@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-09T12:02",
+ "gegenereerd": "2026-12-09T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1789,7 +1789,7 @@
    "ref": "Romeinen 5:8",
    "tekst": "Maar God bevestigt Zijn liefde jegens ons, dat Christus voor ons gestorven is, als wij nog zondaars waren.",
    "hook": "Denk jij dat je eerst beter moet worden?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "liefde",
@@ -1840,10 +1840,12 @@
    ],
    "thumb": "thumbs/2026-12-09-5.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1015160368352770_122136992102879910"
+    "facebook": "https://www.facebook.com/1015160368352770_122136992102879910",
+    "instagram": "https://www.instagram.com/p/Dguc4S2FTX5/"
    },
    "totaal": {
     "views": 0,
@@ -1906,7 +1908,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-09T06:33+01:00"
+    "facebook": "2026-12-09T06:33+01:00",
+    "instagram": "2026-12-09T12:17+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -33148,20 +33151,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T12:02:45",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert partij\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120707010"
-  },
-  {
-   "t": "2026-12-07T12:02:47",
-   "soort": "fout",
-   "tekst": "Nieuws (zwaar nieuws, gaat pas 6 uur na het nieuws online, NOS): \"Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120707011"
-  },
-  {
    "t": "2026-12-07T12:16:58",
    "soort": "info",
    "tekst": "2026-12-07-5 ook als story geplaatst"
@@ -33450,24 +33439,19 @@
    "t": "2026-12-09T07:46:12",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 6 posts vastgelegd"
-  }
- ],
- "recente_fouten": [
-  {
-   "t": "2026-12-07T12:02:45",
-   "soort": "fout",
-   "tekst": "Nieuws (politiek, NOS): \"Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert partij\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120707010"
   },
   {
-   "t": "2026-12-07T12:02:47",
-   "soort": "fout",
-   "tekst": "Nieuws (zwaar nieuws, gaat pas 6 uur na het nieuws online, NOS): \"Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur\". Voorstel in de persoonlijke stem staat klaar; gaat alleen online met jouw akkoord.",
-   "code": "nieuws_voorstel",
-   "post": "n120707011"
+   "t": "2026-12-09T12:17:06",
+   "soort": "info",
+   "tekst": "2026-12-09-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-09T12:17:06",
+   "soort": "info",
+   "tekst": "2026-12-09-5 online op instagram: Romeinen 5:8"
   }
  ],
+ "recente_fouten": [],
  "versen_totaal": 300,
  "reacties": [],
  "inzichten_extra": {
@@ -33609,9 +33593,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-09T06:33",
+   "ok": "2026-12-09T12:17",
    "laatst_ok": true,
-   "detail": "Jesaja 60:2 geplaatst"
+   "detail": "Romeinen 5:8 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-08T16:31",
@@ -33889,7 +33873,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 31,
+   "posts": 32,
    "reach": 2505,
    "views": 2808,
    "likes": 91,
@@ -39272,8 +39256,8 @@
      },
      {
       "optie": "postit",
-      "online": 3,
-      "gepland": 1,
+      "online": 4,
+      "gepland": 0,
       "n": 5,
       "gem": 1.98,
       "oordeel": "waarschijnlijk beter"
