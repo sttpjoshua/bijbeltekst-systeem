@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-09T20:01",
+ "gegenereerd": "2026-12-09T20:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2302,6 +2302,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-09T19:03+01:00"
+    },
+    "instagram": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "t": null
     }
    },
    "score": {},
@@ -2341,6 +2351,17 @@
       "shares": 0,
       "saves": null,
       "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0
      }
     }
    },
@@ -33393,11 +33414,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T16:11:17",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 23 posts"
-  },
-  {
    "t": "2026-12-07T17:47:39",
    "soort": "info",
    "tekst": "2026-12-07-4 ook als story geplaatst"
@@ -33691,6 +33707,11 @@
    "t": "2026-12-09T19:05:29",
    "soort": "info",
    "tekst": "2026-12-09-2 online op instagram: Jeremia 31:3"
+  },
+  {
+   "t": "2026-12-09T20:16:03",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -38763,7 +38784,7 @@
   ],
   "zonder_tekst": 299,
   "mac": {
-   "t": "2026-12-09T15:14+00:00",
+   "t": "2026-12-09T18:57+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
