@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:46:21",
+ "updated": "2026-12-09T18:59:38",
  "agents": {
   "verskiezer": {
    "t": "2026-12-09T00:39:51",
@@ -27,8 +27,8 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-08T16:28:56",
-   "task": "Las cijfers van 21 posts",
+   "t": "2026-12-09T18:57:39",
+   "task": "Las cijfers van 20 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 3,
   "posts_total": 159,
-  "reach_7d": 2180,
+  "reach_7d": 2638,
   "best_time": "17:45",
   "next_post": "2026-12-09T19:00:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
-  "instagram": 4726,
+  "instagram": 5186,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "18:59",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "18:57",
+   "msg": "Statistieken opgehaald voor 20 posts"
+  },
   {
    "t": "18:46",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "06:34",
    "msg": "2026-12-09-4 online op facebook: 1 Johannes 3:18"
-  },
-  {
-   "t": "06:33",
-   "msg": "2026-12-09-2 online op facebook: Jeremia 31:3"
-  },
-  {
-   "t": "06:33",
-   "msg": "2026-12-09-3 online op facebook: 1 Korinthe 13:13"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 24,
+  "ig": 25,
   "fb": 0,
-  "totaal": 24,
-  "week": 14,
+  "totaal": 25,
+  "week": 15,
   "reeks": [
-   7,
    7,
    7,
    7,
@@ -161,14 +160,15 @@
    15,
    18,
    23,
-   24
+   24,
+   25
   ]
  },
  "top_post": {
   "ref": "Mattheüs 11:28",
   "thumb": "thumbs/2026-12-05-3.jpg",
   "bereik": 124,
-  "score": 2.88,
+  "score": 2.89,
   "formaat": "video"
  },
  "snel_leren": null
