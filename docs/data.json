@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T20:16",
+ "gegenereerd": "2026-12-10T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1788,7 +1788,7 @@
    "ref": "Psalm 86:15",
    "tekst": "Maar Gij, Heere! zijt een barmhartig en genadig God, lankmoedig, en groot van goedertierenheid en waarheid.",
    "hook": "Hoe zie jij God?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "papier_rood",
     "thema": "liefde",
@@ -1837,10 +1837,12 @@
    ],
    "thumb": "thumbs/2026-12-10-5.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/29495548350101626"
+    "facebook": "https://www.facebook.com/29495548350101626",
+    "instagram": "https://www.instagram.com/reel/Dgx6R9CtUEl/"
    },
    "totaal": {
     "views": 0,
@@ -1903,7 +1905,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-10T06:32+01:00"
+    "facebook": "2026-12-10T06:32+01:00",
+    "instagram": "2026-12-10T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -1965,8 +1968,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-10-4.mp4"
    ],
    "thumb": "thumbs/2026-12-10-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1905999193834125"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1997,11 +2004,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-10T20:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-10T20:32+01:00"
   },
   {
    "id": "2026-12-10-3",
@@ -34115,21 +34124,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-08T16:28:56",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 21 posts"
-  },
-  {
-   "t": "2026-12-08T16:31:51",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 1 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "2026-12-08T17:47:37",
-   "soort": "info",
-   "tekst": "2026-12-08-4 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-08T17:47:37",
    "soort": "info",
    "tekst": "2026-12-08-4 online op instagram: Lukas 6:31"
@@ -34413,6 +34407,21 @@
    "t": "2026-12-10T20:16:09",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-10T20:32:25",
+   "soort": "info",
+   "tekst": "2026-12-10-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-10T20:32:25",
+   "soort": "info",
+   "tekst": "2026-12-10-5 online op instagram: Psalm 86:15"
+  },
+  {
+   "t": "2026-12-10T20:32:34",
+   "soort": "info",
+   "tekst": "2026-12-10-4 online op facebook: Romeinen 13:10"
   }
  ],
  "recente_fouten": [],
@@ -34557,9 +34566,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-10T19:06",
+   "ok": "2026-12-10T20:32",
    "laatst_ok": true,
-   "detail": "Hooglied 2:4 geplaatst"
+   "detail": "Psalm 86:15 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-09T18:59",
@@ -34591,9 +34600,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-10T17:46",
+   "ok": "2026-12-10T20:32",
    "laatst_ok": true,
-   "detail": "Habakuk 2:3 geplaatst"
+   "detail": "Romeinen 13:10 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-09T18:59",
@@ -34614,7 +34623,7 @@
    "fout": "2026-12-09T18:59",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-10T10:02"
+   "ok": "2026-12-10T20:16"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -34843,7 +34852,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
+   "posts": 34,
    "reach": 2509,
    "views": 2835,
    "likes": 83,
@@ -40234,8 +40243,8 @@
      },
      {
       "optie": "papier_rood",
-      "online": 1,
-      "gepland": 1,
+      "online": 2,
+      "gepland": 0,
       "n": 4,
       "gem": 1.04,
       "oordeel": "weinig data"
@@ -40342,24 +40351,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-10-4",
-    "ref": "Romeinen 13:10",
-    "datum": "2026-12-10",
-    "tijdslot": "22:00",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "papier_blauw",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-11-1",
     "ref": "Lukas 1:37",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:16:09",
+ "updated": "2026-12-10T20:32:34",
  "agents": {
   "verskiezer": {
    "t": "2026-12-10T04:22:31",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-10T19:06:36",
-   "task": "Postte Hooglied 2:4 op instagram",
+   "t": "2026-12-10T20:32:34",
+   "task": "Postte Romeinen 13:10 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 3,
-  "posts_total": 164,
+  "posts_today": 4,
+  "posts_total": 165,
   "reach_7d": 2432,
   "best_time": "17:45",
-  "next_post": "2026-12-10T20:30:00"
+  "next_post": "2026-12-10T22:00:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:32",
+   "msg": "2026-12-10-4 online op facebook: Romeinen 13:10"
+  },
+  {
+   "t": "20:32",
+   "msg": "2026-12-10-5 online op instagram: Psalm 86:15"
+  },
+  {
+   "t": "20:32",
+   "msg": "2026-12-10-5 ook als story geplaatst"
+  },
   {
    "t": "20:16",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -91,18 +103,6 @@
   {
    "t": "14:34",
    "msg": "Dagelijkse run: 10 posts voor 11 en 12 december gecontroleerd (zelfstandig gemaakt). Hook van 12-12-2 en tekst"
-  },
-  {
-   "t": "14:34",
-   "msg": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
-  },
-  {
-   "t": "13:16",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "12:16",
-   "msg": "2026-12-10-2 online op facebook: Hooglied 2:4"
   }
  ],
  "lampen": [
