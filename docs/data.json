@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T12:01",
+ "gegenereerd": "2026-12-10T12:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2186,8 +2186,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-10-2.mp4"
    ],
    "thumb": "thumbs/2026-12-10-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1832792804595176"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2218,11 +2222,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-10T12:16+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-10T12:16+01:00"
   },
   {
    "id": "2026-12-10-1",
@@ -34007,11 +34013,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T20:35:34",
-   "soort": "info",
-   "tekst": "2026-12-07-3 online op instagram: Klaagliederen 3:31-32"
-  },
-  {
    "t": "2026-12-07T21:45:55",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -34305,6 +34306,11 @@
    "t": "2026-12-10T07:46:05",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-10T12:16:12",
+   "soort": "info",
+   "tekst": "2026-12-10-2 online op facebook: Hooglied 2:4"
   }
  ],
  "recente_fouten": [],
@@ -34483,9 +34489,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-10T06:32",
+   "ok": "2026-12-10T12:16",
    "laatst_ok": true,
-   "detail": "Psalm 86:15 geplaatst"
+   "detail": "Hooglied 2:4 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-09T18:59",
@@ -40234,24 +40240,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-10-2",
-    "ref": "Hooglied 2:4",
-    "datum": "2026-12-10",
-    "tijdslot": "19:00",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "papier_rood",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-10-4",
     "ref": "Romeinen 13:10",
