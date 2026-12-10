@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T14:31",
+ "gegenereerd": "2026-12-10T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -904,7 +904,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 24:14",
    "caption": "Wie heeft jouw troost vandaag nodig?\n\n\"Juicht, gij hemelen! en verheug u, gij aarde! en gij bergen! maakt gedreun met gejuich; want de HEERE heeft Zijn volk vertroost, en Hij zal Zich over Zijn ellendigen ontfermen.\"\nJesaja 49:13\n\nGod troost wie het zwaar heeft.\n\nWie kun jij vandaag troosten?",
    "uitleg": "Juich, hemel en aarde! God troost Zijn volk en ontfermt Zich over wie het zwaar heeft.",
    "media": "docs/media/2026-12/2026-12-12-5.mp4",
@@ -997,7 +997,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 9:3",
    "caption": "Wie hield er eerst van jou?\n\n\"Wij hebben Hem lief, omdat Hij ons eerst liefgehad heeft.\"\n1 Johannes 4:19\n\nJe kunt liefhebben omdat je eerst geliefd bent.\n\nWaar merk jij dat God jou eerst liefhad?",
    "uitleg": "Wij hebben God lief, omdat Hij ons eerst liefhad.",
    "media": "docs/media/2026-12/2026-12-12-4.mp4",
@@ -1088,7 +1088,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Kolossenzen 2:7",
    "caption": "Heb jij je weleens een buitenstaander gevoeld?\n\n\"Gij, die eertijds geen volk waart, maar nu Gods volk zijt; die eertijds niet ontfermd waart, maar nu ontfermd zijt geworden.\"\n1 Petrus 2:10\n\nNu hoor je erbij.\n\nWanneer voelde jij je echt welkom?",
    "uitleg": "Vroeger hoorde je er niet bij. Nu ben je van God en heeft Hij Zich over je ontfermd.",
    "media": "docs/media/2026-12/2026-12-12-3.mp4",
@@ -1140,7 +1140,7 @@
    "datum": "2026-12-12",
    "ref": "Efeze 5:2",
    "tekst": "En wandelt in de liefde, gelijkerwijs ook Christus ons liefgehad heeft, en Zichzelven voor ons heeft overgegeven tot een offerande en een slachtoffer, Gode tot een welriekenden reuk.",
-   "hook": "Hoe ziet liefde er bij jou uit op een gewone dinsdag?",
+   "hook": "Hoe ziet liefde er bij jou uit op een gewone dag?",
    "status": "gerenderd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
@@ -1181,8 +1181,8 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
-   "caption": "Hoe ziet liefde er bij jou uit op een gewone dinsdag?\n\n\"En wandelt in de liefde, gelijkerwijs ook Christus ons liefgehad heeft, en Zichzelven voor ons heeft overgegeven tot een offerande en een slachtoffer, Gode tot een welriekenden reuk.\"\nEfeze 5:2\n\nLiefde is een manier van leven.\n\nWie liet jou zien wat echte liefde is?",
+   "reserve_ref": "Mattheüs 5:14",
+   "caption": "Hoe ziet liefde er bij jou uit op een gewone dag?\n\n\"En wandelt in de liefde, gelijkerwijs ook Christus ons liefgehad heeft, en Zichzelven voor ons heeft overgegeven tot een offerande en een slachtoffer, Gode tot een welriekenden reuk.\"\nEfeze 5:2\n\nLiefde is een manier van leven.\n\nWie liet jou zien wat echte liefde is?",
    "uitleg": "Leef in liefde, zoals Christus van ons hield en Zichzelf voor ons gaf.",
    "media": "docs/media/2026-12/2026-12-12-2.mp4",
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-12-2.mp4",
@@ -34043,16 +34043,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T22:06:12",
-   "soort": "info",
-   "tekst": "2026-12-07-2 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-07T22:06:12",
-   "soort": "info",
-   "tekst": "2026-12-07-2 online op instagram: Efeze 2:4"
-  },
-  {
    "t": "2026-12-07T23:06:33",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -34341,6 +34331,16 @@
    "t": "2026-12-10T13:16:04",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-10T14:34:43",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
+  },
+  {
+   "t": "2026-12-10T14:34:43",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 11 en 12 december gecontroleerd (zelfstandig gemaakt). Hook van 12-12-2 en tekstbank aangepast ('gewone dinsdag' viel op zaterdag). Reserveverzen voor 12 december gekozen en ingevuld (Job 11:18 overgeslagen, los onduidelijk)."
   }
  ],
  "recente_fouten": [],
@@ -34534,9 +34534,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-09T14:34",
+   "ok": "2026-12-10T14:34",
    "laatst_ok": true,
-   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
+   "detail": "10 posts voor 11 en 12 december klaargezet"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",
