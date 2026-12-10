@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T07:31",
+ "gegenereerd": "2026-12-10T07:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1842,8 +1842,26 @@
    "links": {
     "facebook": "https://www.facebook.com/29495548350101626"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -1871,7 +1889,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "facebook": "2026-12-10T06:32+01:00"
    },
@@ -2034,8 +2064,26 @@
    "links": {
     "facebook": "https://www.facebook.com/1938894067762432"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2063,7 +2111,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "facebook": "2026-12-10T06:32+01:00"
    },
@@ -2224,8 +2284,26 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DgwaLdXOlvr/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 12,
+    "reach": 7,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 12,
+     "reach": 7,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -2253,7 +2331,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 12,
+      "reach": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-10T06:32+01:00"
    },
@@ -33919,11 +34009,6 @@
   {
    "t": "2026-12-07T20:35:34",
    "soort": "info",
-   "tekst": "2026-12-07-3 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-07T20:35:34",
-   "soort": "info",
    "tekst": "2026-12-07-3 online op instagram: Klaagliederen 3:31-32"
   },
   {
@@ -34215,6 +34300,11 @@
    "t": "2026-12-10T06:32:59",
    "soort": "info",
    "tekst": "2026-12-10-5 online op facebook: Psalm 86:15"
+  },
+  {
+   "t": "2026-12-10T07:46:05",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
