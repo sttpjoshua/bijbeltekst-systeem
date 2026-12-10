@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:46:04",
+ "updated": "2026-12-10T22:05:50",
  "agents": {
   "verskiezer": {
    "t": "2026-12-10T04:22:31",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-10T20:32:34",
-   "task": "Postte Romeinen 13:10 op facebook",
+   "t": "2026-12-10T22:05:50",
+   "task": "Postte Romeinen 13:10 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 4,
-  "posts_total": 165,
+  "posts_today": 5,
+  "posts_total": 166,
   "reach_7d": 2621,
   "best_time": "17:45",
-  "next_post": "2026-12-10T22:00:00"
+  "next_post": "2026-12-11T06:30:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "22:05",
+   "msg": "2026-12-10-4 online op instagram: Romeinen 13:10"
+  },
+  {
+   "t": "22:05",
+   "msg": "2026-12-10-4 ook als story geplaatst"
+  },
   {
    "t": "21:32",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "19:05",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "18:46",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "17:48",
-   "msg": "2026-12-10-3 online op instagram: 1 Johannes 4:10"
   }
  ],
  "lampen": [
@@ -167,7 +167,7 @@
  "top_post": {
   "ref": "Mattheüs 11:28",
   "thumb": "thumbs/2026-12-05-3.jpg",
-  "bereik": 124,
+  "bereik": 125,
   "score": 2.95,
   "formaat": "video"
  },
