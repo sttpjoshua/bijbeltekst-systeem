@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T21:16",
+ "gegenereerd": "2026-12-10T21:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1913,7 +1913,17 @@
       "follows": null
      }
     },
-    "instagram": {}
+    "instagram": {
+     "1u": {
+      "views": 2,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "facebook": "2026-12-10T06:32+01:00",
@@ -2033,7 +2043,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "facebook": {}
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "facebook": "2026-12-10T20:32+01:00"
@@ -34399,11 +34419,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-08T19:05:28",
-   "soort": "info",
-   "tekst": "2026-12-08-1 online op facebook: Jesaja 7:14"
-  },
-  {
    "t": "2026-12-08T19:06:55",
    "soort": "info",
    "tekst": "2026-12-08-2 ook als story geplaatst"
@@ -34697,6 +34712,11 @@
    "t": "2026-12-10T20:42:25",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-10T21:32:09",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
