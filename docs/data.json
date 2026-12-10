@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T17:31",
+ "gegenereerd": "2026-12-10T17:48",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2009,7 +2009,7 @@
    "ref": "1 Johannes 4:10",
    "tekst": "Hierin is de liefde, niet dat wij God liefgehad hebben, maar dat Hij ons lief heeft gehad, en Zijn Zoon gezonden heeft tot een verzoening voor onze zonden.",
    "hook": "Wie begon met liefhebben?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "papier_blauw",
     "thema": "liefde",
@@ -2059,10 +2059,12 @@
    ],
    "thumb": "thumbs/2026-12-10-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1938894067762432"
+    "facebook": "https://www.facebook.com/1938894067762432",
+    "instagram": "https://www.instagram.com/reel/DgxnfRzBxnq/"
    },
    "totaal": {
     "views": 0,
@@ -2125,7 +2127,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-10T06:32+01:00"
+    "facebook": "2026-12-10T06:32+01:00",
+    "instagram": "2026-12-10T17:48+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2266,7 +2269,7 @@
    "ref": "Habakuk 2:3",
    "tekst": "Want het gezicht zal nog tot een bestemden tijd zijn, dan zal Hij het op het einde voortbrengen, en niet liegen; zo Hij vertoeft, verbeid Hem, want Hij zal gewisselijk komen, Hij zal niet achterblijven.",
    "hook": "Advent, dag 12. Goedemorgen. Dit is voor jou, vandaag.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "zand",
     "thema": "vertrouwen",
@@ -2315,10 +2318,12 @@
    ],
    "thumb": "thumbs/2026-12-10-1.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DgwaLdXOlvr/"
+    "instagram": "https://www.instagram.com/reel/DgwaLdXOlvr/",
+    "facebook": "https://www.facebook.com/2026311351371627"
    },
    "totaal": {
     "views": 44,
@@ -2381,7 +2386,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-10T06:32+01:00"
+    "instagram": "2026-12-10T06:32+01:00",
+    "facebook": "2026-12-10T17:46+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -34043,21 +34049,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-07T23:06:33",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-08T03:20:51",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-10 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-08T06:32:23",
-   "soort": "info",
-   "tekst": "2026-12-08-1 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-08T06:32:23",
    "soort": "info",
    "tekst": "2026-12-08-1 online op instagram: Jesaja 7:14"
@@ -34341,6 +34332,21 @@
    "t": "2026-12-10T14:34:43",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 11 en 12 december gecontroleerd (zelfstandig gemaakt). Hook van 12-12-2 en tekstbank aangepast ('gewone dinsdag' viel op zaterdag). Reserveverzen voor 12 december gekozen en ingevuld (Job 11:18 overgeslagen, los onduidelijk)."
+  },
+  {
+   "t": "2026-12-10T17:46:22",
+   "soort": "info",
+   "tekst": "2026-12-10-1 online op facebook: Habakuk 2:3"
+  },
+  {
+   "t": "2026-12-10T17:48:22",
+   "soort": "info",
+   "tekst": "2026-12-10-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-10T17:48:22",
+   "soort": "info",
+   "tekst": "2026-12-10-3 online op instagram: 1 Johannes 4:10"
   }
  ],
  "recente_fouten": [],
@@ -34485,9 +34491,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-10T06:32",
+   "ok": "2026-12-10T17:48",
    "laatst_ok": true,
-   "detail": "Habakuk 2:3 geplaatst"
+   "detail": "1 Johannes 4:10 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-09T18:59",
@@ -34519,9 +34525,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-10T12:16",
+   "ok": "2026-12-10T17:46",
    "laatst_ok": true,
-   "detail": "Hooglied 2:4 geplaatst"
+   "detail": "Habakuk 2:3 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-09T18:59",
@@ -34771,9 +34777,9 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
-   "reach": 2446,
-   "views": 2758,
+   "posts": 32,
+   "reach": 2482,
+   "views": 2802,
    "likes": 83,
    "comments": 0,
    "saves": 5,
@@ -40082,8 +40088,8 @@
      },
      {
       "optie": "zand",
-      "online": 0,
-      "gepland": 1,
+      "online": 1,
+      "gepland": 0,
       "n": 25,
       "gem": 0.85,
       "oordeel": "geen duidelijk verschil"
@@ -40178,8 +40184,8 @@
      },
      {
       "optie": "papier_blauw",
-      "online": 1,
-      "gepland": 4,
+      "online": 2,
+      "gepland": 3,
       "n": 5,
       "gem": 1.37,
       "oordeel": "weinig data"
