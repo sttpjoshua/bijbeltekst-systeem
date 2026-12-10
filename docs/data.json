@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T20:01",
+ "gegenereerd": "2026-12-10T20:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2219,8 +2219,8 @@
     "instagram": "https://www.instagram.com/reel/Dgxwc78hywg/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 7,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2236,6 +2236,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-10T19:02+01:00"
+    },
+    "instagram": {
+     "views": 7,
+     "reach": 6,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2274,6 +2284,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 7,
+      "reach": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -34094,11 +34115,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-08T14:33:51",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 9 en 10 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 10 december. Materiaal-repo niet gekoppeld (add_repo ontbrak); geen probleem, de posts waren al gemaakt"
-  },
-  {
    "t": "2026-12-08T16:28:56",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 21 posts"
@@ -34392,6 +34408,11 @@
    "t": "2026-12-10T19:06:36",
    "soort": "info",
    "tekst": "2026-12-10-2 online op instagram: Hooglied 2:4"
+  },
+  {
+   "t": "2026-12-10T20:16:09",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -34823,8 +34844,8 @@
  "weken": {
   "deze": {
    "posts": 33,
-   "reach": 2503,
-   "views": 2828,
+   "reach": 2509,
+   "views": 2835,
    "likes": 83,
    "comments": 0,
    "saves": 5,
@@ -39464,7 +39485,7 @@
   ],
   "zonder_tekst": 299,
   "mac": {
-   "t": "2026-12-10T13:39+00:00",
+   "t": "2026-12-10T17:11+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
