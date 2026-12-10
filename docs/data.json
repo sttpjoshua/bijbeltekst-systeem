@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T18:31",
+ "gegenereerd": "2026-12-10T18:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2343,6 +2343,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-10T16:02+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2381,6 +2391,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -34049,11 +34070,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-08T06:32:23",
-   "soort": "info",
-   "tekst": "2026-12-08-1 online op instagram: Jesaja 7:14"
-  },
-  {
    "t": "2026-12-08T06:32:33",
    "soort": "info",
    "tekst": "2026-12-08-4 online op facebook: Lukas 6:31"
@@ -34347,6 +34363,11 @@
    "t": "2026-12-10T17:48:22",
    "soort": "info",
    "tekst": "2026-12-10-3 online op instagram: 1 Johannes 4:10"
+  },
+  {
+   "t": "2026-12-10T18:46:09",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
