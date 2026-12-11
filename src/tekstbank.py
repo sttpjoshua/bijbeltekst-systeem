@@ -162,6 +162,8 @@ def vul_post(p, e, cfg, vermijd=()):
         hook = f"{label}{', ' + dag if dag else ''}: {hook}" if hook else f"{label}{', ' + dag if dag else ''}."
     if v.get("toon") == "noor":
         hook = noor.opener(p, vermijd)   # persoonlijke regel die klopt met tijdslot, dag en seizoen; nooit een naam
+        if p.get("reeks_label"):         # reeks altijd noemen in de caption (TAKEN.md, Strategie)
+            hook = f"{label}{', ' + dag if dag else ''}. {hook}" if hook else f"{label}{', ' + dag if dag else ''}."
     elif is_ochtend(p):
         hook = ochtend_opener(p, vermijd)
         if p.get("reeks_label"):

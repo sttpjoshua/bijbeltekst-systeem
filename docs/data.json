@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-11T14:31",
+ "gegenereerd": "2026-12-11T14:35",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -904,7 +904,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 103:1",
    "caption": "Wie test jouw geduld op dit moment?\n\n\"Met alle ootmoedigheid en zachtmoedigheid, met lankmoedigheid, verdragende elkander in liefde.\"\nEfeze 4:2\n\nVerdraag elkaar in liefde.\n\nBij wie heb jij vandaag extra geduld nodig?",
    "uitleg": "Wees nederig, zacht en geduldig, en verdraag elkaar in liefde.",
    "media": "docs/media/2026-12/2026-12-13-5.mp4",
@@ -956,7 +956,7 @@
    "datum": "2026-12-13",
    "ref": "Jesaja 40:31",
    "tekst": "Maar dien den HEERE verwachten, zullen de kracht vernieuwen; zij zullen opvaren met vleugelen, gelijk de arenden; zij zullen lopen, en niet moede worden; zij zullen wandelen, en niet mat worden.",
-   "hook": "Ik zit met mijn koffie en dit vers, voor de rest van de stad wakker is.",
+   "hook": "Advent, dag 15. Ik zit met mijn koffie en dit vers, voor de rest van de stad wakker is.",
    "status": "gerenderd",
    "variabelen": {
     "huisstijl": "papier_groen",
@@ -998,7 +998,7 @@
    "reeks": "Advent",
    "reeks_label": "ADVENT · DAG 15",
    "reserve_ref": null,
-   "caption": "Ik zit met mijn koffie en dit vers, voor de rest van de stad wakker is.\n\n\"Maar dien den HEERE verwachten, zullen de kracht vernieuwen; zij zullen opvaren met vleugelen, gelijk de arenden; zij zullen lopen, en niet moede worden; zij zullen wandelen, en niet mat worden.\"\nJesaja 40:31\n\nEr staat dat wie wacht nieuwe kracht krijgt. Ik probeer te wachten zonder me te haasten.\n\nWaar wacht jij op?",
+   "caption": "Advent, dag 15. Ik zit met mijn koffie en dit vers, voor de rest van de stad wakker is.\n\n\"Maar dien den HEERE verwachten, zullen de kracht vernieuwen; zij zullen opvaren met vleugelen, gelijk de arenden; zij zullen lopen, en niet moede worden; zij zullen wandelen, en niet mat worden.\"\nJesaja 40:31\n\nEr staat dat wie wacht nieuwe kracht krijgt. Ik probeer te wachten zonder me te haasten.\n\nWaar wacht jij op?",
    "uitleg": "Wie op God wacht, krijgt nieuwe kracht. Ze vliegen als arenden en worden niet moe.",
    "media": "docs/media/2026-12/2026-12-13-4.mp4",
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-13-4.mp4",
@@ -1090,7 +1090,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 136:1",
    "caption": "Waar gebruik jij jouw vrijheid voor?\n\n\"Want gij zijt tot vrijheid geroepen, broeders, alleenlijk gebruikt de vrijheid niet tot een oorzaak voor het vlees; maar dient elkander door de liefde.\"\nGalaten 5:13\n\nVrij om te dienen.\n\nWat betekent vrijheid voor jou?",
    "uitleg": "Je bent vrij. Gebruik die vrijheid niet voor jezelf, maar om anderen te dienen.",
    "media": "docs/media/2026-12/2026-12-13-3.mp4",
@@ -1183,7 +1183,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 121:1-2",
    "caption": "Hoe diep denk jij dat Gods liefde gaat?\n\n\"Opdat Christus door het geloof in uw harten wone, en gij in de liefde geworteld en gegrond zijt; Opdat gij ten volle kondet begrijpen met al de heiligen, welke de breedte, en lengte, en diepte, en hoogte zij.\"\nEfeze 3:17-18\n\nGods liefde is breder en dieper dan je denkt.\n\nHoe zou jij Gods liefde beschrijven in één woord?",
    "uitleg": "Christus woont in je hart. Je bent geworteld in liefde, breder en dieper dan je denkt.",
    "media": "docs/media/2026-12/2026-12-13-2.mp4",
@@ -1274,7 +1274,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 107:1",
    "caption": "Denk jij weleens dat God je vergeten is?\n\n\"Kan ook een vrouw haar zuigeling vergeten, dat zij zich niet ontferme over den zoon haars buiks? Ofschoon deze vergate, zo zal Ik toch u niet vergeten.\"\nJesaja 49:15\n\nGod vergeet jou nooit.\n\nWanneer voelde jij je voor het laatst vergeten?",
    "uitleg": "Zelfs als een moeder haar kind zou vergeten, God vergeet jou nooit.",
    "media": "docs/media/2026-12/2026-12-13-1.mp4",
@@ -35074,21 +35074,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-09T06:33:16",
-   "soort": "info",
-   "tekst": "2026-12-09-1 online op instagram: Jesaja 60:2"
-  },
-  {
-   "t": "2026-12-09T06:33:29",
-   "soort": "info",
-   "tekst": "2026-12-09-1 online op facebook: Jesaja 60:2"
-  },
-  {
-   "t": "2026-12-09T06:33:38",
-   "soort": "info",
-   "tekst": "2026-12-09-5 online op facebook: Romeinen 5:8"
-  },
-  {
    "t": "2026-12-09T06:33:47",
    "soort": "info",
    "tekst": "2026-12-09-3 online op facebook: 1 Korinthe 13:13"
@@ -35372,6 +35357,21 @@
    "t": "2026-12-11T13:40:34",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-11T14:35:06",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
+  },
+  {
+   "t": "2026-12-11T14:35:06",
+   "soort": "info",
+   "tekst": "Zelf opgelost: bij posts in de persoonlijke toon (noor) viel de reeksnaam weg uit de caption. tekstbank.py zet nu altijd 'Advent, dag N.' ervoor; caption van 2026-12-13-4 hersteld."
+  },
+  {
+   "t": "2026-12-11T14:35:06",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 12 en 13 december gecontroleerd (zelfstandig gemaakt), reserveverzen voor 13 december geschreven."
   }
  ],
  "recente_fouten": [],
@@ -35565,9 +35565,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-10T14:34",
+   "ok": "2026-12-11T14:35",
    "laatst_ok": true,
-   "detail": "10 posts voor 11 en 12 december klaargezet"
+   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",

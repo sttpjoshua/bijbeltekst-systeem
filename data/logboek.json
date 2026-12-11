@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-11-23T14:34:59",
-  "soort": "info",
-  "tekst": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
- },
- {
-  "t": "2026-11-23T14:35:01",
-  "soort": "info",
-  "tekst": "Statistieken lezen werkt"
- },
- {
-  "t": "2026-11-23T15:33:26",
-  "soort": "info",
-  "tekst": "Statistieken opgehaald voor 21 posts"
- },
- {
   "t": "2026-11-23T15:36:52",
   "soort": "info",
   "tekst": "Snel leren: strategie bijgewerkt met de cijfers van gisteren"
@@ -2541,5 +2526,20 @@
   "t": "2026-12-11T13:40:34",
   "soort": "info",
   "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+ },
+ {
+  "t": "2026-12-11T14:35:06",
+  "soort": "info",
+  "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
+ },
+ {
+  "t": "2026-12-11T14:35:06",
+  "soort": "info",
+  "tekst": "Zelf opgelost: bij posts in de persoonlijke toon (noor) viel de reeksnaam weg uit de caption. tekstbank.py zet nu altijd 'Advent, dag N.' ervoor; caption van 2026-12-13-4 hersteld."
+ },
+ {
+  "t": "2026-12-11T14:35:06",
+  "soort": "info",
+  "tekst": "Dagelijkse run: 10 posts voor 12 en 13 december gecontroleerd (zelfstandig gemaakt), reserveverzen voor 13 december geschreven."
  }
 ]
