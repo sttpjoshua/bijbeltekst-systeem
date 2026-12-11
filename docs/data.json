@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-11T20:02",
+ "gegenereerd": "2026-12-11T20:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2124,8 +2124,26 @@
    "links": {
     "facebook": "https://www.facebook.com/1165798866344731"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2153,7 +2171,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "facebook": "2026-12-11T19:04+01:00"
    },
@@ -2225,12 +2255,12 @@
     "instagram": "https://www.instagram.com/reel/Dg0U-bZh-m_/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 21,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 0
+    "saves": 1
    },
    "per_platform": {
     "facebook": {
@@ -2242,6 +2272,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-11T19:01+01:00"
+    },
+    "instagram": {
+     "views": 21,
+     "reach": 11,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 1,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2280,6 +2320,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 21,
+      "reach": 11,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
       "follows": null
      }
     }
@@ -35107,11 +35158,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-09T13:31:19",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-09T14:34:36",
    "soort": "info",
    "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
@@ -35405,6 +35451,11 @@
    "t": "2026-12-11T19:04:21",
    "soort": "info",
    "tekst": "2026-12-11-3 online op facebook: 1 Johannes 4:16"
+  },
+  {
+   "t": "2026-12-11T20:16:08",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -35842,11 +35893,11 @@
  "weken": {
   "deze": {
    "posts": 33,
-   "reach": 2406,
-   "views": 2748,
+   "reach": 2417,
+   "views": 2769,
    "likes": 68,
    "comments": 0,
-   "saves": 6,
+   "saves": 7,
    "shares": 2
   },
   "vorige": {
