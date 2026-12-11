@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:31:19",
+ "updated": "2026-12-11T17:57:27",
  "agents": {
   "verskiezer": {
    "t": "2026-12-11T07:00:37",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-11T12:17:26",
-   "task": "Postte Spreuken 10:12 op facebook",
+   "t": "2026-12-11T17:57:27",
+   "task": "Postte 1 Korinthe 13:7 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,8 +38,8 @@
   }
  },
  "stats": {
-  "posts_today": 1,
-  "posts_total": 167,
+  "posts_today": 2,
+  "posts_total": 168,
   "reach_7d": 2373,
   "best_time": "17:45",
   "next_post": "2026-12-11T12:15:00"
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "17:57",
+   "msg": "2026-12-11-4 online op instagram: 1 Korinthe 13:7"
+  },
+  {
+   "t": "17:57",
+   "msg": "2026-12-11-4 ook als story geplaatst"
+  },
   {
    "t": "14:35",
    "msg": "Dagelijkse run: 10 posts voor 12 en 13 december gecontroleerd (zelfstandig gemaakt), reserveverzen voor 13 dec"
@@ -95,14 +103,6 @@
   {
    "t": "07:02",
    "msg": "Zelfstandig 5 posts klaargezet voor 2026-12-13 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "06:32",
-   "msg": "2026-12-11-1 online op facebook: Lukas 1:37"
-  },
-  {
-   "t": "06:32",
-   "msg": "2026-12-11-1 online op instagram: Lukas 1:37"
   }
  ],
  "lampen": [
