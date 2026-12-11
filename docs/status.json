@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:46:07",
+ "updated": "2026-12-11T21:51:28",
  "agents": {
   "verskiezer": {
    "t": "2026-12-11T07:00:37",
@@ -27,8 +27,8 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-10T20:39:05",
-   "task": "Las cijfers van 26 posts",
+   "t": "2026-12-11T21:49:56",
+   "task": "Las cijfers van 19 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 4,
   "posts_total": 170,
-  "reach_7d": 2373,
+  "reach_7d": 2689,
   "best_time": "17:45",
   "next_post": "2026-12-11T12:15:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
-  "instagram": 5380,
+  "instagram": 5697,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "21:51",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "21:49",
+   "msg": "Statistieken opgehaald voor 19 posts"
+  },
   {
    "t": "21:46",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "17:57",
    "msg": "2026-12-11-4 ook als story geplaatst"
-  },
-  {
-   "t": "14:35",
-   "msg": "Dagelijkse run: 10 posts voor 12 en 13 december gecontroleerd (zelfstandig gemaakt), reserveverzen voor 13 dec"
-  },
-  {
-   "t": "14:35",
-   "msg": "Zelf opgelost: bij posts in de persoonlijke toon (noor) viel de reeksnaam weg uit de caption. tekstbank.py zet"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 26,
+  "ig": 27,
   "fb": 0,
-  "totaal": 26,
-  "week": 15,
+  "totaal": 27,
+  "week": 16,
   "reeks": [
-   7,
    7,
    7,
    8,
@@ -161,14 +160,15 @@
    23,
    24,
    25,
-   26
+   26,
+   27
   ]
  },
  "top_post": {
   "ref": "Mattheüs 11:28",
   "thumb": "thumbs/2026-12-05-3.jpg",
   "bereik": 125,
-  "score": 2.95,
+  "score": 2.98,
   "formaat": "video"
  },
  "snel_leren": null
