@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-11T20:16",
+ "gegenereerd": "2026-12-11T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2069,7 +2069,7 @@
    "ref": "1 Johannes 4:16",
    "tekst": "En wij hebben gekend en geloofd de liefde, die God tot ons heeft. God is liefde; en die in de liefde blijft, blijft in God, en God in hem.",
    "hook": "Geloof jij echt dat God liefde is?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_rood",
     "thema": "liefde",
@@ -2119,10 +2119,12 @@
    ],
    "thumb": "thumbs/2026-12-11-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1165798866344731"
+    "facebook": "https://www.facebook.com/1165798866344731",
+    "instagram": "https://www.instagram.com/reel/Dg0fEhHveFZ/"
    },
    "totaal": {
     "views": 0,
@@ -2185,7 +2187,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-11T19:04+01:00"
+    "facebook": "2026-12-11T19:04+01:00",
+    "instagram": "2026-12-11T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -35158,16 +35161,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-09T14:34:36",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
-  },
-  {
-   "t": "2026-12-09T14:34:36",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 10 en 11 december gecontroleerd (zelfstandig gemaakt), reserveteksten aangevuld voor 11 december en dubbel reservevers (1 Johannes 4:16) bij 10 december vervangen door Psalm 34:2."
-  },
-  {
    "t": "2026-12-09T17:46:57",
    "soort": "info",
    "tekst": "2026-12-09-3 ook als story geplaatst"
@@ -35456,6 +35449,16 @@
    "t": "2026-12-11T20:16:08",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-11T20:32:14",
+   "soort": "info",
+   "tekst": "2026-12-11-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-11T20:32:14",
+   "soort": "info",
+   "tekst": "2026-12-11-3 online op instagram: 1 Johannes 4:16"
   }
  ],
  "recente_fouten": [],
@@ -35600,9 +35603,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-11T19:04",
+   "ok": "2026-12-11T20:32",
    "laatst_ok": true,
-   "detail": "Spreuken 10:12 geplaatst"
+   "detail": "1 Johannes 4:16 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-10T20:41",
@@ -35892,7 +35895,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
+   "posts": 34,
    "reach": 2417,
    "views": 2769,
    "likes": 68,
@@ -41307,8 +41310,8 @@
      },
      {
       "optie": "schaduw_rood",
-      "online": 0,
-      "gepland": 1,
+      "online": 1,
+      "gepland": 0,
       "n": 8,
       "gem": 1.37,
       "oordeel": "waarschijnlijk beter"

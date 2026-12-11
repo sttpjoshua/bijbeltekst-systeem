@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:16:08",
+ "updated": "2026-12-11T20:32:14",
  "agents": {
   "verskiezer": {
    "t": "2026-12-11T07:00:37",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-11T19:04:21",
-   "task": "Postte 1 Johannes 4:16 op facebook",
+   "t": "2026-12-11T20:32:14",
+   "task": "Postte 1 Johannes 4:16 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,8 +38,8 @@
   }
  },
  "stats": {
-  "posts_today": 3,
-  "posts_total": 169,
+  "posts_today": 4,
+  "posts_total": 170,
   "reach_7d": 2373,
   "best_time": "17:45",
   "next_post": "2026-12-11T12:15:00"
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:32",
+   "msg": "2026-12-11-3 online op instagram: 1 Johannes 4:16"
+  },
+  {
+   "t": "20:32",
+   "msg": "2026-12-11-3 ook als story geplaatst"
+  },
   {
    "t": "20:16",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "14:35",
    "msg": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
-  },
-  {
-   "t": "13:40",
-   "msg": "Eerste-uurcijfers van 3 posts vastgelegd"
-  },
-  {
-   "t": "12:17",
-   "msg": "2026-12-11-2 online op facebook: Spreuken 10:12"
   }
  ],
  "lampen": [
