@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-10T22:05",
+ "gegenereerd": "2026-12-11T06:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1695,7 +1695,7 @@
    "ref": "Lukas 1:37",
    "tekst": "Want geen ding zal bij God onmogelijk zijn.",
    "hook": "Advent, dag 13. Een goede start begint hier.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "papier_blauw",
     "thema": "vertrouwen",
@@ -1744,8 +1744,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-11-1.mp4"
    ],
    "thumb": "thumbs/2026-12-11-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dgy-8Ibt-MF/",
+    "facebook": "https://www.facebook.com/2390939578318244"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1776,11 +1782,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-11T06:32+01:00",
+    "facebook": "2026-12-11T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-11T06:32+01:00"
   },
   {
    "id": "2026-12-10-5",
@@ -1998,8 +2007,8 @@
     "instagram": "https://www.instagram.com/reel/DgyE9l3grNf/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 21,
+    "reach": 14,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2015,6 +2024,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-10T22:02+01:00"
+    },
+    "instagram": {
+     "views": 21,
+     "reach": 14,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2053,6 +2072,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 21,
+      "reach": 14,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -34422,26 +34452,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-08T19:07:06",
-   "soort": "info",
-   "tekst": "2026-12-08-2 online op facebook: Psalm 51:3"
-  },
-  {
-   "t": "2026-12-08T19:07:18",
-   "soort": "info",
-   "tekst": "2026-12-08-5 online op facebook: Judas 1:21"
-  },
-  {
-   "t": "2026-12-08T20:16:06",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-08T20:32:28",
-   "soort": "info",
-   "tekst": "2026-12-08-3 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-08T20:32:28",
    "soort": "info",
    "tekst": "2026-12-08-3 online op instagram: Titus 2:13"
@@ -34720,6 +34730,26 @@
    "t": "2026-12-10T22:05:50",
    "soort": "info",
    "tekst": "2026-12-10-4 online op instagram: Romeinen 13:10"
+  },
+  {
+   "t": "2026-12-10T23:16:08",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-11T06:32:30",
+   "soort": "info",
+   "tekst": "2026-12-11-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-11T06:32:30",
+   "soort": "info",
+   "tekst": "2026-12-11-1 online op instagram: Lukas 1:37"
+  },
+  {
+   "t": "2026-12-11T06:32:40",
+   "soort": "info",
+   "tekst": "2026-12-11-1 online op facebook: Lukas 1:37"
   }
  ],
  "recente_fouten": [],
@@ -34864,9 +34894,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-10T22:05",
+   "ok": "2026-12-11T06:32",
    "laatst_ok": true,
-   "detail": "Romeinen 13:10 geplaatst"
+   "detail": "Lukas 1:37 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-10T20:41",
@@ -34892,15 +34922,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-10T22:02",
+   "ok": "2026-12-10T23:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-10T20:32",
+   "ok": "2026-12-11T06:32",
    "laatst_ok": true,
-   "detail": "Romeinen 13:10 geplaatst"
+   "detail": "Lukas 1:37 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-10T20:42",
@@ -35156,21 +35186,21 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 2559,
-   "views": 2910,
-   "likes": 83,
+   "posts": 31,
+   "reach": 2182,
+   "views": 2502,
+   "likes": 66,
    "comments": 0,
-   "saves": 5,
+   "saves": 4,
    "shares": 2
   },
   "vorige": {
    "posts": 35,
-   "reach": 1271,
-   "views": 1433,
-   "likes": 48,
+   "reach": 1552,
+   "views": 1745,
+   "likes": 63,
    "comments": 0,
-   "saves": 2,
+   "saves": 3,
    "shares": 0
   }
  },
@@ -39798,7 +39828,7 @@
   ],
   "zonder_tekst": 299,
   "mac": {
-   "t": "2026-12-10T17:11+00:00",
+   "t": "2026-12-11T01:20+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -40563,8 +40593,8 @@
      },
      {
       "optie": "papier_blauw",
-      "online": 3,
-      "gepland": 2,
+      "online": 4,
+      "gepland": 1,
       "n": 5,
       "gem": 1.38,
       "oordeel": "weinig data"
@@ -40655,24 +40685,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-11-1",
-    "ref": "Lukas 1:37",
-    "datum": "2026-12-11",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "papier_blauw",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-11-5",
     "ref": "1 Johannes 4:8",

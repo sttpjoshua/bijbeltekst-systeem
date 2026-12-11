@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:05:50",
+ "updated": "2026-12-11T06:32:40",
  "agents": {
   "verskiezer": {
    "t": "2026-12-10T04:22:31",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-10T22:05:50",
-   "task": "Postte Romeinen 13:10 op instagram",
+   "t": "2026-12-11T06:32:40",
+   "task": "Postte Lukas 1:37 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 5,
-  "posts_total": 166,
-  "reach_7d": 2621,
+  "posts_today": 1,
+  "posts_total": 167,
+  "reach_7d": 2373,
   "best_time": "17:45",
-  "next_post": "2026-12-11T06:30:00"
+  "next_post": "2026-12-11T12:15:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,22 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:32",
+   "msg": "2026-12-11-1 online op facebook: Lukas 1:37"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-11-1 online op instagram: Lukas 1:37"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-11-1 ook als story geplaatst"
+  },
+  {
+   "t": "23:16",
+   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
   {
    "t": "22:05",
    "msg": "2026-12-10-4 online op instagram: Romeinen 13:10"
@@ -87,22 +103,6 @@
   {
    "t": "20:32",
    "msg": "2026-12-10-5 ook als story geplaatst"
-  },
-  {
-   "t": "20:16",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "19:06",
-   "msg": "2026-12-10-2 online op instagram: Hooglied 2:4"
-  },
-  {
-   "t": "19:06",
-   "msg": "2026-12-10-2 ook als story geplaatst"
-  },
-  {
-   "t": "19:05",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -146,7 +146,7 @@
   "ig": 26,
   "fb": 0,
   "totaal": 26,
-  "week": 16,
+  "week": 15,
   "reeks": [
    7,
    7,
