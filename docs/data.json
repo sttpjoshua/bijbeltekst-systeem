@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-11T10:04",
+ "gegenereerd": "2026-12-11T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1836,8 +1836,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-11-5.mp4"
    ],
    "thumb": "thumbs/2026-12-11-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgzmZlpoouE/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1868,11 +1872,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-11T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-11T12:17+01:00"
   },
   {
    "id": "2026-12-11-4",
@@ -1929,8 +1935,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-11-4.mp4"
    ],
    "thumb": "thumbs/2026-12-11-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1661310522414055"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1961,11 +1971,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-11T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-11T12:17+01:00"
   },
   {
    "id": "2026-12-11-3",
@@ -2114,8 +2126,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-11-2.mp4"
    ],
    "thumb": "thumbs/2026-12-11-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1628429258966442"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2146,11 +2162,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-11T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-11T12:17+01:00"
   },
   {
    "id": "2026-12-11-1",
@@ -34966,26 +34984,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-08T22:05:35",
-   "soort": "info",
-   "tekst": "2026-12-08-5 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-08T22:05:35",
-   "soort": "info",
-   "tekst": "2026-12-08-5 online op instagram: Judas 1:21"
-  },
-  {
-   "t": "2026-12-08T23:16:12",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-09T00:41:25",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-11 (teksten uit de tekstbank)."
-  },
-  {
    "t": "2026-12-09T06:33:16",
    "soort": "info",
    "tekst": "2026-12-09-1 ook als story geplaatst"
@@ -35264,6 +35262,26 @@
    "t": "2026-12-11T07:46:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-11T12:17:09",
+   "soort": "info",
+   "tekst": "2026-12-11-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-11T12:17:09",
+   "soort": "info",
+   "tekst": "2026-12-11-5 online op instagram: 1 Johannes 4:8"
+  },
+  {
+   "t": "2026-12-11T12:17:19",
+   "soort": "info",
+   "tekst": "2026-12-11-4 online op facebook: 1 Korinthe 13:7"
+  },
+  {
+   "t": "2026-12-11T12:17:26",
+   "soort": "info",
+   "tekst": "2026-12-11-2 online op facebook: Spreuken 10:12"
   }
  ],
  "recente_fouten": [],
@@ -35408,9 +35426,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-11T06:32",
+   "ok": "2026-12-11T12:17",
    "laatst_ok": true,
-   "detail": "Lukas 1:37 geplaatst"
+   "detail": "1 Johannes 4:8 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-10T20:41",
@@ -35436,15 +35454,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-11T10:02",
+   "ok": "2026-12-11T12:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-11T06:32",
+   "ok": "2026-12-11T12:17",
    "laatst_ok": true,
-   "detail": "Lukas 1:37 geplaatst"
+   "detail": "Spreuken 10:12 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-10T20:42",
@@ -41199,55 +41217,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-11-5",
-    "ref": "1 Johannes 4:8",
-    "datum": "2026-12-11",
-    "tijdslot": "12:15",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "bosgroen",
-      "bron": "experiment"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-11-4",
-    "ref": "1 Korinthe 13:7",
-    "datum": "2026-12-11",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "schaduw_groen",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-11-2",
-    "ref": "Spreuken 10:12",
-    "datum": "2026-12-11",
-    "tijdslot": "19:00",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "bosgroen",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-11-3",
     "ref": "1 Johannes 4:16",
