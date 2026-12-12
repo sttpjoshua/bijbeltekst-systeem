@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-12T12:01",
+ "gegenereerd": "2026-12-12T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1837,8 +1837,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-12-5.mp4"
    ],
    "thumb": "thumbs/2026-12-12-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg2LKxsu_3r/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1869,11 +1873,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-12T12:16+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-12T12:16+01:00"
   },
   {
    "id": "2026-12-12-4",
@@ -2057,8 +2063,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-12-3.mp4"
    ],
    "thumb": "thumbs/2026-12-12-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1643848650383320"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2089,11 +2099,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-12T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-12T12:17+01:00"
   },
   {
    "id": "2026-12-12-2",
@@ -2194,7 +2206,7 @@
    "ref": "Jesaja 25:9",
    "tekst": "En men zal te dien dage zeggen: Ziet, Deze is onze God; wij hebben Hem verwacht, en Hij zal ons zalig maken. Deze is de HEERE, wij hebben Hem verwacht, wij zullen ons verheugen en verblijden in Zijn zaligheid.",
    "hook": "Advent, dag 14. Goedemorgen. Mag deze dag goed beginnen.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "dankbaarheid",
@@ -2242,10 +2254,12 @@
    ],
    "thumb": "thumbs/2026-12-12-1.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/Dg1jvsFBI_J/"
+    "instagram": "https://www.instagram.com/reel/Dg1jvsFBI_J/",
+    "facebook": "https://www.facebook.com/1150038800999806"
    },
    "totaal": {
     "views": 56,
@@ -2308,7 +2322,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-12T06:32+01:00"
+    "instagram": "2026-12-12T06:32+01:00",
+    "facebook": "2026-12-12T12:15+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -35920,26 +35935,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-09T21:46:08",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-10T04:24:15",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-12 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-10T06:32:42",
-   "soort": "info",
-   "tekst": "2026-12-10-1 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-10T06:32:42",
-   "soort": "info",
-   "tekst": "2026-12-10-1 online op instagram: Habakuk 2:3"
-  },
-  {
    "t": "2026-12-10T06:32:52",
    "soort": "info",
    "tekst": "2026-12-10-3 online op facebook: 1 Johannes 4:10"
@@ -36218,6 +36213,26 @@
    "t": "2026-12-12T07:45:48",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-12T12:15:50",
+   "soort": "info",
+   "tekst": "2026-12-12-1 online op facebook: Jesaja 25:9"
+  },
+  {
+   "t": "2026-12-12T12:16:58",
+   "soort": "info",
+   "tekst": "2026-12-12-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-12T12:16:58",
+   "soort": "info",
+   "tekst": "2026-12-12-5 online op instagram: Jesaja 49:13"
+  },
+  {
+   "t": "2026-12-12T12:17:08",
+   "soort": "info",
+   "tekst": "2026-12-12-3 online op facebook: 1 Petrus 2:10"
   }
  ],
  "recente_fouten": [],
@@ -36362,9 +36377,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-12T06:32",
+   "ok": "2026-12-12T12:16",
    "laatst_ok": true,
-   "detail": "Jesaja 25:9 geplaatst"
+   "detail": "Jesaja 49:13 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-11T21:51",
@@ -36396,9 +36411,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-12T06:32",
+   "ok": "2026-12-12T12:17",
    "laatst_ok": true,
-   "detail": "1 Johannes 4:19 geplaatst"
+   "detail": "1 Petrus 2:10 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-11T21:51",
@@ -36660,9 +36675,9 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
-   "reach": 2248,
-   "views": 2574,
+   "posts": 31,
+   "reach": 2300,
+   "views": 2630,
    "likes": 55,
    "comments": 0,
    "saves": 8,
@@ -42043,8 +42058,8 @@
      },
      {
       "optie": "postit",
-      "online": 4,
-      "gepland": 5,
+      "online": 5,
+      "gepland": 4,
       "n": 9,
       "gem": 1.77,
       "oordeel": "waarschijnlijk beter"
@@ -42160,24 +42175,6 @@
   ],
   "komend": [
    {
-    "id": "2026-12-12-5",
-    "ref": "Jesaja 49:13",
-    "datum": "2026-12-12",
-    "tijdslot": "12:15",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "papier_blauw",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
     "id": "2026-12-12-2",
     "ref": "Efeze 5:2",
     "datum": "2026-12-12",
@@ -42187,24 +42184,6 @@
       "dimensie": "huisstijl",
       "optie": "schaduw_groen",
       "bron": "experiment"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-12-3",
-    "ref": "1 Petrus 2:10",
-    "datum": "2026-12-12",
-    "tijdslot": "20:30",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "postit",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
      }
     ]
    },
