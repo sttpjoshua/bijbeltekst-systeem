@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:03:42",
+ "updated": "2026-12-12T06:32:38",
  "agents": {
   "verskiezer": {
    "t": "2026-12-11T07:00:37",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-11T22:03:42",
-   "task": "Postte 1 Johannes 4:8 op facebook",
+   "t": "2026-12-12T06:32:37",
+   "task": "Postte 1 Johannes 4:19 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,9 +38,9 @@
   }
  },
  "stats": {
-  "posts_today": 5,
+  "posts_today": 0,
   "posts_total": 171,
-  "reach_7d": 2689,
+  "reach_7d": 2298,
   "best_time": "17:45",
   "next_post": "2026-12-12T06:30:00"
  },
@@ -56,6 +56,22 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:32",
+   "msg": "2026-12-12-4 online op facebook: 1 Johannes 4:19"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-12-1 online op instagram: Jesaja 25:9"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-12-1 ook als story geplaatst"
+  },
+  {
+   "t": "23:16",
+   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
   {
    "t": "22:03",
    "msg": "2026-12-11-5 online op facebook: 1 Johannes 4:8"
@@ -87,22 +103,6 @@
   {
    "t": "19:04",
    "msg": "2026-12-11-3 online op facebook: 1 Johannes 4:16"
-  },
-  {
-   "t": "19:04",
-   "msg": "2026-12-11-2 online op instagram: Spreuken 10:12"
-  },
-  {
-   "t": "19:04",
-   "msg": "2026-12-11-2 ook als story geplaatst"
-  },
-  {
-   "t": "19:02",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "17:57",
-   "msg": "2026-12-11-4 online op instagram: 1 Korinthe 13:7"
   }
  ],
  "lampen": [
@@ -146,7 +146,7 @@
   "ig": 27,
   "fb": 0,
   "totaal": 27,
-  "week": 16,
+  "week": 12,
   "reeks": [
    7,
    7,

@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-11T22:03",
+ "gegenereerd": "2026-12-12T06:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1469,8 +1469,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-12-4.mp4"
    ],
    "thumb": "thumbs/2026-12-12-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1108337142222891"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1501,11 +1505,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-12T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-12T06:32+01:00"
   },
   {
    "id": "2026-12-12-3",
@@ -1744,8 +1750,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-12-1.mp4"
    ],
    "thumb": "thumbs/2026-12-12-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg1jvsFBI_J/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1776,11 +1786,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-12T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-12T06:32+01:00"
   },
   {
    "id": "2026-12-11-5",
@@ -1862,6 +1874,16 @@
      "saves": 1,
      "follows": null,
      "t": "2026-12-11T22:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -1900,6 +1922,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -35366,26 +35399,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-09T18:59:38",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "2026-12-09T19:05:29",
-   "soort": "info",
-   "tekst": "2026-12-09-2 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-09T19:05:29",
-   "soort": "info",
-   "tekst": "2026-12-09-2 online op instagram: Jeremia 31:3"
-  },
-  {
-   "t": "2026-12-09T20:16:03",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-09T20:32:44",
    "soort": "info",
    "tekst": "2026-12-09-4 ook als story geplaatst"
@@ -35664,6 +35677,26 @@
    "t": "2026-12-11T22:03:42",
    "soort": "info",
    "tekst": "2026-12-11-5 online op facebook: 1 Johannes 4:8"
+  },
+  {
+   "t": "2026-12-11T23:16:05",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-12T06:32:23",
+   "soort": "info",
+   "tekst": "2026-12-12-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-12T06:32:23",
+   "soort": "info",
+   "tekst": "2026-12-12-1 online op instagram: Jesaja 25:9"
+  },
+  {
+   "t": "2026-12-12T06:32:37",
+   "soort": "info",
+   "tekst": "2026-12-12-4 online op facebook: 1 Johannes 4:19"
   }
  ],
  "recente_fouten": [],
@@ -35808,9 +35841,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-11T20:32",
+   "ok": "2026-12-12T06:32",
    "laatst_ok": true,
-   "detail": "1 Johannes 4:16 geplaatst"
+   "detail": "Jesaja 25:9 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-11T21:51",
@@ -35836,15 +35869,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-11T22:01",
+   "ok": "2026-12-11T23:02",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-11T22:03",
+   "ok": "2026-12-12T06:32",
    "laatst_ok": true,
-   "detail": "1 Johannes 4:8 geplaatst"
+   "detail": "1 Johannes 4:19 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-11T21:51",
@@ -35865,7 +35898,7 @@
    "fout": "2026-12-09T18:59",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-11T21:51"
+   "ok": "2026-12-11T22:03"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -36106,21 +36139,21 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 2604,
-   "views": 2977,
-   "likes": 75,
+   "posts": 30,
+   "reach": 2051,
+   "views": 2371,
+   "likes": 52,
    "comments": 0,
-   "saves": 8,
+   "saves": 5,
    "shares": 2
   },
   "vorige": {
    "posts": 35,
-   "reach": 1554,
-   "views": 1747,
-   "likes": 63,
+   "reach": 1986,
+   "views": 2214,
+   "likes": 82,
    "comments": 0,
-   "saves": 3,
+   "saves": 5,
    "shares": 0
   }
  },
@@ -40748,7 +40781,7 @@
   ],
   "zonder_tekst": 299,
   "mac": {
-   "t": "2026-12-11T15:19+00:00",
+   "t": "2026-12-12T02:29+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -41606,24 +41639,6 @@
   ],
   "komend": [
    {
-    "id": "2026-12-12-1",
-    "ref": "Jesaja 25:9",
-    "datum": "2026-12-12",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "postit",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
     "id": "2026-12-12-5",
     "ref": "Jesaja 49:13",
     "datum": "2026-12-12",
@@ -41632,24 +41647,6 @@
      {
       "dimensie": "huisstijl",
       "optie": "papier_blauw",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-12-4",
-    "ref": "1 Johannes 4:19",
-    "datum": "2026-12-12",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "schaduw_groen",
       "bron": "experiment"
      },
      {
