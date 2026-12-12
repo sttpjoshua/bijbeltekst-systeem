@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-12T20:01",
+ "gegenereerd": "2026-12-12T20:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2255,8 +2255,8 @@
     "instagram": "https://www.instagram.com/reel/Dg25x7toOcB/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 16,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2272,6 +2272,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-12T19:01+01:00"
+    },
+    "instagram": {
+     "views": 16,
+     "reach": 8,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2310,6 +2320,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 16,
+      "reach": 8,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -36079,11 +36100,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-10T18:46:09",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-10T19:05:25",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -36377,6 +36393,11 @@
    "t": "2026-12-12T19:04:27",
    "soort": "info",
    "tekst": "2026-12-12-2 online op instagram: Efeze 5:2"
+  },
+  {
+   "t": "2026-12-12T20:15:53",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -36820,8 +36841,8 @@
  "weken": {
   "deze": {
    "posts": 33,
-   "reach": 2482,
-   "views": 2849,
+   "reach": 2490,
+   "views": 2865,
    "likes": 57,
    "comments": 0,
    "saves": 9,
