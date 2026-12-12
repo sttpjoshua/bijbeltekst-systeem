@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-12T14:30",
+ "gegenereerd": "2026-12-12T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -904,7 +904,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Thessalonicenzen 5:16-18",
    "caption": "Waar voel jij je nu klem zitten?\n\n\"Uit de benauwdheid heb ik den HEERE aangeroepen; de HEERE heeft mij verhoord, stellende mij in de ruimte.\"\nPsalm 118:5\n\nGod geeft ruimte.\n\nWaar heb jij nu ruimte nodig?",
    "uitleg": "In mijn benauwdheid riep ik God aan. Hij antwoordde en gaf me ruimte.",
    "media": "docs/media/2026-12/2026-12-14-5.mp4",
@@ -997,7 +997,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 16:3",
    "caption": "Hoe groot denk jij dat Gods liefde is?\n\n\"Want zo hoog de hemel is boven de aarde, is Zijn goedertierenheid geweldig over degenen, die Hem vrezen.\"\nPsalm 103:11\n\nGods liefde is zo groot als de hemel.\n\nWaar denk jij aan als je naar de lucht kijkt?",
    "uitleg": "Zo hoog als de hemel boven de aarde is, zo groot is Gods liefde.",
    "media": "docs/media/2026-12/2026-12-14-4.mp4",
@@ -1090,7 +1090,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Habakuk 3:18",
    "caption": "Hoeveel van wat jij doet, doe je met liefde?\n\n\"Dat al uw dingen in de liefde geschieden.\"\n1 Korinthe 16:14\n\nDoe alles met liefde.\n\nWelke gewone klus kun jij vandaag met liefde doen?",
    "uitleg": "Doe alles wat je doet met liefde.",
    "media": "docs/media/2026-12/2026-12-14-3.mp4",
@@ -1181,7 +1181,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 92:5",
    "caption": "Met wie heb jij vandaag geduld nodig?\n\n\"De liefde is lankmoedig, zij is goedertieren; de liefde is niet afgunstig; de liefde handelt niet lichtvaardiglijk, zij is niet opgeblazen.\"\n1 Korinthe 13:4\n\nLiefde zie je vooral in kleine dingen.\n\nBij wie vind jij geduld het moeilijkst?",
    "uitleg": "Liefde is geduldig en vriendelijk, niet jaloers en niet opschepperig.",
    "media": "docs/media/2026-12/2026-12-14-2.mp4",
@@ -36016,16 +36016,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-10T07:46:05",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-10T12:16:12",
-   "soort": "info",
-   "tekst": "2026-12-10-2 online op facebook: Hooglied 2:4"
-  },
-  {
    "t": "2026-12-10T13:16:04",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -36314,6 +36304,16 @@
    "t": "2026-12-12T13:31:00",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-12T14:34:15",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekloond (add_repo ontbrak in deze sessie); niet nodig, posts van morgen en overmorgen hebben al muziek"
+  },
+  {
+   "t": "2026-12-12T14:34:15",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 13 en 14 dec gecontroleerd (zelfstandig gemaakt), 4 reserveverzen voor 14 dec ingevuld"
   }
  ],
  "recente_fouten": [],
@@ -36507,7 +36507,7 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-11T14:35",
+   "ok": "2026-12-12T14:34",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
