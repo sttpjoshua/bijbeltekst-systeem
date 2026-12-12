@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:15:54",
+ "updated": "2026-12-12T20:32:05",
  "agents": {
   "verskiezer": {
    "t": "2026-12-12T06:59:08",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-12T19:04:27",
-   "task": "Postte Efeze 5:2 op instagram",
+   "t": "2026-12-12T20:32:05",
+   "task": "Postte 1 Petrus 2:10 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 3,
-  "posts_total": 174,
+  "posts_today": 5,
+  "posts_total": 176,
   "reach_7d": 2298,
   "best_time": "17:45",
-  "next_post": "2026-12-12T12:15:00"
+  "next_post": "2026-12-13T06:30:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:32",
+   "msg": "2026-12-12-3 online op instagram: 1 Petrus 2:10"
+  },
+  {
+   "t": "20:32",
+   "msg": "2026-12-12-3 ook als story geplaatst"
+  },
+  {
+   "t": "20:30",
+   "msg": "2026-12-12-5 online op facebook: Jesaja 49:13"
+  },
   {
    "t": "20:15",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -91,18 +103,6 @@
   {
    "t": "14:34",
    "msg": "Materiaal-repo niet gekloond (add_repo ontbrak in deze sessie); niet nodig, posts van morgen en overmorgen heb"
-  },
-  {
-   "t": "13:31",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "13:15",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "12:17",
-   "msg": "2026-12-12-3 online op facebook: 1 Petrus 2:10"
   }
  ],
  "lampen": [
