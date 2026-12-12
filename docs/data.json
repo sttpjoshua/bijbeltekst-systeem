@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-12T17:31",
+ "gegenereerd": "2026-12-12T17:47",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1917,7 +1917,7 @@
    "ref": "1 Johannes 4:19",
    "tekst": "Wij hebben Hem lief, omdat Hij ons eerst liefgehad heeft.",
    "hook": "Wie hield er eerst van jou?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "liefde",
@@ -1967,10 +1967,12 @@
    ],
    "thumb": "thumbs/2026-12-12-4.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1108337142222891"
+    "facebook": "https://www.facebook.com/1108337142222891",
+    "instagram": "https://www.instagram.com/reel/Dg2w-13hZas/"
    },
    "totaal": {
     "views": 0,
@@ -2033,7 +2035,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-12T06:32+01:00"
+    "facebook": "2026-12-12T06:32+01:00",
+    "instagram": "2026-12-12T17:47+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2222,8 +2225,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-12-2.mp4"
    ],
    "thumb": "thumbs/2026-12-12-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/2241088020151475"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2254,11 +2261,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-12T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-12T17:47+01:00"
   },
   {
    "id": "2026-12-12-1",
@@ -36016,21 +36025,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-10T13:16:04",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-10T14:34:43",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
-  },
-  {
-   "t": "2026-12-10T14:34:43",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 11 en 12 december gecontroleerd (zelfstandig gemaakt). Hook van 12-12-2 en tekstbank aangepast ('gewone dinsdag' viel op zaterdag). Reserveverzen voor 12 december gekozen en ingevuld (Job 11:18 overgeslagen, los onduidelijk)."
-  },
-  {
    "t": "2026-12-10T17:46:22",
    "soort": "info",
    "tekst": "2026-12-10-1 online op facebook: Habakuk 2:3"
@@ -36314,6 +36308,21 @@
    "t": "2026-12-12T14:34:15",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 13 en 14 dec gecontroleerd (zelfstandig gemaakt), 4 reserveverzen voor 14 dec ingevuld"
+  },
+  {
+   "t": "2026-12-12T17:47:31",
+   "soort": "info",
+   "tekst": "2026-12-12-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-12T17:47:31",
+   "soort": "info",
+   "tekst": "2026-12-12-4 online op instagram: 1 Johannes 4:19"
+  },
+  {
+   "t": "2026-12-12T17:47:41",
+   "soort": "info",
+   "tekst": "2026-12-12-2 online op facebook: Efeze 5:2"
   }
  ],
  "recente_fouten": [],
@@ -36458,9 +36467,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-12T12:16",
+   "ok": "2026-12-12T17:47",
    "laatst_ok": true,
-   "detail": "Jesaja 49:13 geplaatst"
+   "detail": "1 Johannes 4:19 geplaatst"
   },
   "instagram_lezen": {
    "ok": "2026-12-11T21:51",
@@ -36492,9 +36501,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-12T12:17",
+   "ok": "2026-12-12T17:47",
    "laatst_ok": true,
-   "detail": "1 Petrus 2:10 geplaatst"
+   "detail": "Efeze 5:2 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-11T21:51",
@@ -36756,7 +36765,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 31,
+   "posts": 32,
    "reach": 2390,
    "views": 2736,
    "likes": 55,
@@ -42179,8 +42188,8 @@
      },
      {
       "optie": "schaduw_groen",
-      "online": 6,
-      "gepland": 7,
+      "online": 7,
+      "gepland": 6,
       "n": 9,
       "gem": 1.88,
       "oordeel": "weinig data"
@@ -42255,19 +42264,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-12-2",
-    "ref": "Efeze 5:2",
-    "datum": "2026-12-12",
-    "tijdslot": "19:00",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "schaduw_groen",
-      "bron": "experiment"
-     }
-    ]
-   },
    {
     "id": "2026-12-13-4",
     "ref": "Jesaja 40:31",
