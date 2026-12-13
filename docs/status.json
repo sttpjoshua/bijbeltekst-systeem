@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:45:41",
+ "updated": "2026-12-13T20:02:59",
  "agents": {
   "verskiezer": {
    "t": "2026-12-13T05:42:36",
@@ -27,8 +27,8 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-12T20:36:05",
-   "task": "Las cijfers van 21 posts",
+   "t": "2026-12-13T20:01:20",
+   "task": "Las cijfers van 19 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 1,
   "posts_total": 177,
-  "reach_7d": 2290,
+  "reach_7d": 2913,
   "best_time": "17:45",
   "next_post": "2026-12-13T06:30:00"
  },
  "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
  "platforms": {
-  "instagram": 6246,
+  "instagram": 6869,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:02",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "20:01",
+   "msg": "Statistieken opgehaald voor 19 posts"
+  },
   {
    "t": "19:05",
    "msg": "2026-12-13-5 online op instagram: Efeze 4:2"
@@ -95,14 +103,6 @@
   {
    "t": "07:45",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "06:32",
-   "msg": "2026-12-13-1 online op facebook: Jesaja 49:15"
-  },
-  {
-   "t": "06:32",
-   "msg": "2026-12-13-4 online op instagram: Jesaja 40:31"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 30,
+  "ig": 33,
   "fb": 0,
-  "totaal": 30,
-  "week": 12,
+  "totaal": 33,
+  "week": 15,
   "reeks": [
-   7,
    8,
    9,
    10,
@@ -161,14 +160,15 @@
    25,
    26,
    27,
-   30
+   30,
+   33
   ]
  },
  "top_post": {
   "ref": "Lukas 1:37",
   "thumb": "thumbs/2026-12-11-1.jpg",
   "bereik": 76,
-  "score": 2.41,
+  "score": 2.51,
   "formaat": "video"
  },
  "snel_leren": null
