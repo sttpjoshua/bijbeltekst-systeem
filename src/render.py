@@ -520,11 +520,11 @@ def tekstlaag(b, h, post, ruimte_boven=0, ruimte_onder=0, geo=None, kern_info=No
 
     rf = _klein_font(int(b * 0.032), b"SemiBold")
     ry = y0 + blok_h + int(b * 0.05)
-    reftekst = (post["ref"] + ("  \u00b7  NBV21" if post.get("vertaling") == "NBV21" else "")).upper()
+    reftekst = (post["ref"] + ("  \u00b7  " + post["vertaling"] if post.get("vertaling") not in (None, "SV") else "")).upper()
     if post.get("_stopper"):
         reftekst = post["ref"].upper() + "  \u00b7  LEES VERDER \u2192"
     if v.get("accent_hand"):
-        rf, reftekst = _hand(b * 0.032 * 1.45), reftekst.title().replace("  ·  Nbv21", "  ·  NBV21").replace("  ·  Lees Verder →", "  ·  lees verder")
+        rf, reftekst = _hand(b * 0.032 * 1.45), reftekst.title().replace("  ·  " + (post.get("vertaling") or "SV").title(), "  ·  " + (post.get("vertaling") or "")).replace("  ·  Lees Verder →", "  ·  lees verder")
     if links:
         d.text((tx, ry), reftekst, font=rf, fill=accent + (255,), anchor="la")
     else:
@@ -689,7 +689,7 @@ def _uitleglaag(post, titel, body, b, h, boven, onder, onderschrift=None, tot=No
         for i, r in enumerate(oregels[:max(0, tot - len(regels))]):
             d.text((marge if links else b // 2, oy + i * olh), r, font=of, fill=accent + (255,), anchor="la" if links else "ma")
     rf = _klein_font(int(b * 0.028), b"SemiBold")
-    d.text((b // 2, h - onder - int(b * 0.09)), (post["ref"] + ("  \u00b7  NBV21" if post.get("vertaling") == "NBV21" else "")).upper(), font=rf, fill=accent + (220,), anchor="ma")
+    d.text((b // 2, h - onder - int(b * 0.09)), (post["ref"] + ("  \u00b7  " + post["vertaling"] if post.get("vertaling") not in (None, "SV") else "")).upper(), font=rf, fill=accent + (220,), anchor="ma")
     _woordmerk(d, b // 2, h - onder - int(b * 0.03), "BIBLEVERSE", _klein_font(int(b * 0.024), b"Bold"), accent + (235,), int(b * 0.009))
     laag.regels = [r for _, r in alle]
     return laag
@@ -936,7 +936,7 @@ def _tekstslide(post, titel, body, pad, nummer, bg=None, groot=False):
         d.text((b // 2, int(h * 0.86)), "swipe  \u2192", font=_klein_font(int(b * 0.03), b"SemiBold"), fill=accent + (230,), anchor="ma")
     rf = _klein_font(int(b * 0.026), b"SemiBold")
     if not groot:
-        reftxt = (post["ref"] + ("  \u00b7  NBV21" if post.get("vertaling") == "NBV21" else ""))
+        reftxt = (post["ref"] + ("  \u00b7  " + post["vertaling"] if post.get("vertaling") not in (None, "SV") else ""))
         if v.get("accent_hand"):
             d.text((b // 2, int(h * 0.845)), reftxt, font=_hand(b * 0.042), fill=accent + (230,), anchor="ma")
         else:

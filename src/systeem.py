@@ -179,7 +179,10 @@ def materiaal(cfg):
         bewaar("data/materiaal_lijst.json", {"bijgewerkt": dt.date.today().isoformat(), "lijst": lijst})
     return uit
 
-BRON = {"NBV21": "NBV21 \u00a9 Nederlands-Vlaams Bijbelgenootschap"}
+BRON = {"NBV21": "NBV21 \u00a9 Nederlands-Vlaams Bijbelgenootschap",
+        "HSV": "HSV \u00a9 Stichting Herziening Statenvertaling"}  # Joshua, 13 dec: toestemming voor de HSV, korte bronvermelding
+# Extra vertalingen naast de Statenvertaling: bestand in de privé repo bibleverse-materiaal (ref;tekst;thema)
+VERTALINGEN = {"NBV21": "verzen_nbv21.csv", "HSV": "verzen_hsv.csv"}
 
 GROEP_NL = {"Psalm": "psalmen", "Spreuken": "spreuken", "Prediker": "wijsheid", "Job": "wijsheid", "Hooglied": "wijsheid",
             "Mattheüs": "evangelien", "Markus": "evangelien", "Lukas": "evangelien", "Johannes": "evangelien"}
@@ -234,24 +237,26 @@ def toppers(posts):
     return {k for k, v in sc.items() if len(v) and sum(v) / len(v) >= 1.3}
 
 def extra_verzen():
-    """Verzen uit een moderne vertaling, aangeleverd in de privé repo (verzen_nbv21.csv: ref;tekst;thema)."""
+    """Verzen uit moderne vertalingen (NBV21, HSV), aangeleverd in de privé repo als ref;tekst;thema (zie VERTALINGEN).
+    Alleen regels met een ingevulde tekst tellen mee; de tekst wordt nooit door Claude getypt of aangevuld."""
     import csv
-    pad = os.path.join(materiaal_map(), "verzen_nbv21.csv")
-    if not os.path.exists(pad):
-        return []
     uit = []
-    with open(pad, encoding="utf-8-sig") as f:
-        proef = f.read(2048); f.seek(0)
-        sep = ";" if proef.count(";") >= proef.count(",") else ","
-        for r in csv.DictReader(f, delimiter=sep):
-            ref, tekst = (r.get("ref") or "").strip(), " ".join((r.get("tekst") or "").split())
-            if not ref or not tekst or len(tekst) > 260:
-                continue
-            thema = (r.get("thema") or "").strip().lower().replace(" ", "_")
-            if thema not in DIMENSIES["thema"]:
-                thema = "hoop"
-            uit.append({"id": "NBV21-" + ref.replace(" ", "_"), "ref": ref, "tekst": tekst, "thema": thema,
-                        "lengte": len(tekst), "vertaling": "NBV21"})
+    for code, naam in VERTALINGEN.items():
+        pad = os.path.join(materiaal_map(), naam)
+        if not os.path.exists(pad):
+            continue
+        with open(pad, encoding="utf-8-sig") as f:
+            proef = f.read(2048); f.seek(0)
+            sep = ";" if proef.count(";") >= proef.count(",") else ","
+            for r in csv.DictReader(f, delimiter=sep):
+                ref, tekst = (r.get("ref") or "").strip(), " ".join((r.get("tekst") or "").split())
+                if not ref or not tekst or len(tekst) > 260:
+                    continue
+                thema = (r.get("thema") or "").strip().lower().replace(" ", "_")
+                if thema not in DIMENSIES["thema"]:
+                    thema = "hoop"
+                uit.append({"id": f"{code}-" + ref.replace(" ", "_"), "ref": ref, "tekst": tekst, "thema": thema,
+                            "lengte": len(tekst), "vertaling": code})
     return uit
 
 def minst_gebruikt(opties, posts, veld, rnd):
@@ -762,8 +767,8 @@ def valideer_tekst(p, cfg):
             return f"engagement-bait in caption ('{v}')"
     if "—" in p["caption"] or "—" in p["hook"]:
         return "gebruik geen lange streep"
-    if p.get("vertaling") in BRON and "NBV21" not in p["caption"]:
-        return "bronvermelding NBV21 ontbreekt in de caption"
+    if p.get("vertaling") in BRON and BRON[p["vertaling"]] not in p["caption"]:
+        return f"bronvermelding {p['vertaling']} ontbreekt in de caption: {BRON[p['vertaling']]}"
     if p["tekst"][:40] not in p["caption"]:
         return "caption moet de verstekst letterlijk bevatten"
     if p["variabelen"].get("vraag_onderaan") is True and not p["caption"].rstrip().endswith("?"):

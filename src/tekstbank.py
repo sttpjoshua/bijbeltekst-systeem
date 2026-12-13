@@ -169,8 +169,9 @@ def vul_post(p, e, cfg, vermijd=()):
         if p.get("reeks_label"):
             hook = f"{label}{', ' + dag if dag else ''}. {hook}"
     vers = f"\"{p['tekst']}\"\n{p['ref']}"
-    if p.get("vertaling") == "NBV21":
-        vers += "\nNBV21 © Nederlands-Vlaams Bijbelgenootschap"
+    from systeem import BRON  # korte bronvermelding per vertaling (NBV21, HSV)
+    if p.get("vertaling") in BRON:
+        vers += "\n" + BRON[p["vertaling"]]
     delen = ([hook] if hook else []) + [vers, e["zin"].strip()]
     if v.get("vraag_onderaan") is True and not (e.get("vraag") or "").strip():
         v["vraag_onderaan"] = False

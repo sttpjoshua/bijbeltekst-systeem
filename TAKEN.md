@@ -10,6 +10,7 @@ Dit bestand is de handleiding voor Claude bij elke geplande run. Volg het letter
 - Nooit meer dan `max_posts_per_dag` posts per dag.
 - Verstekst altijd letterlijk uit de post in `data/posts.json` (Statenvertaling uit `data/verzen.json`, of NBV21 uit `verzen_nbv21.csv` in de privé repo). Nooit een vers zelf typen, aanvullen of "verbeteren", en nooit NBV21-tekst uit je geheugen of van een website halen.
 - Heeft een post `"vertaling": "NBV21"`, zet dan direct onder de referentie in de caption: `NBV21 © Nederlands-Vlaams Bijbelgenootschap` (Joshua heeft toestemming van het NBG). Laat bij NBV21-posts `uitleg_op_beeld` gewoon zoals gekozen.
+- HSV (Herziene Statenvertaling, 13 dec): Joshua zegt toestemming te hebben. Teksten alleen uit `verzen_hsv.csv` in de privé repo (ref;tekst;thema), aangeleverd door Joshua. Nooit HSV-tekst uit je geheugen of van een website halen, ook niet van een link die Joshua stuurt: alleen uit een bestand van de rechthebbende of een officiële bron. Onder de referentie in de caption: `HSV © Stichting Herziening Statenvertaling` (systeem.BRON). Een nieuwe vertaling voeg je toe in `VERTALINGEN` en `BRON` in src/systeem.py.
 - Geen lange streep (het teken U+2014) in captions of hooks.
 - Geen engagement-bait ("typ amen", "deel met 10 mensen", "zegen als je...").
 - Respectvol: geen spot met het geloof, politiek alleen neutraal en alleen met akkoord van Joshua (nooit een partij of standpunt), geen beloften over gezondheid of geld.
