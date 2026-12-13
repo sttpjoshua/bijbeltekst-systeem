@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-13T14:30",
+ "gegenereerd": "2026-12-13T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -902,7 +902,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Jakobus 3:17",
    "caption": "Weet jij dat je Gods kind bent?\n\n\"Ziet, hoe grote liefde ons de Vader gegeven heeft, namelijk dat wij kinderen Gods genaamd zouden worden. Daarom kent ons de wereld niet, omdat zij Hem niet kent.\"\n1 Johannes 3:1\n\nJe mag je kind van God noemen.\n\nWat betekent het voor jou om Gods kind te zijn?",
    "uitleg": "Kijk hoe groot de liefde van de Vader is: we heten kinderen van God.",
    "media": "docs/media/2026-12/2026-12-15-5.mp4",
@@ -995,7 +995,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Efeze 5:20",
    "caption": "Waar word jij blij van?\n\n\"Verblijdt u in den Heere te allen tijd; wederom zeg ik: Verblijdt u.\"\nFilippenzen 4:4\n\nWees altijd blij in de Heer.\n\nWaar ben jij vandaag blij om?",
    "uitleg": "Wees altijd blij in de Heer. Echt, wees blij!",
    "media": "docs/media/2026-12/2026-12-15-4.mp4",
@@ -1087,7 +1087,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Efeze 6:10",
    "caption": "Wanneer sprong jij voor het laatst van blijdschap?\n\n\"In U zal ik mij verblijden, en van vreugde opspringen; ik zal Uw Naam psalmzingen, o Allerhoogste!\"\nPsalm 9:3\n\nBlijdschap in God.\n\nWaar werd jij laatst echt blij van?",
    "uitleg": "In U ben ik blij. Ik spring op van vreugde en zing voor Uw naam.",
    "media": "docs/media/2026-12/2026-12-15-3.mp4",
@@ -1179,7 +1179,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Openbaring 21:5",
    "caption": "Wie houdt er van jou, door alles heen?\n\n\"Vele wateren zouden deze liefde niet kunnen uitblussen; ja, de rivieren zouden ze niet verdrinken; al gaf iemand al het goed van zijn huis voor deze liefde, men zou hem te enenmale verachten.\"\nHooglied 8:7\n\nLiefde is sterker dan wat haar probeert te doven.\n\nWat maakt liefde voor jou sterk?",
    "uitleg": "Geen water kan deze liefde blussen, geen rivier kan haar verdrinken.",
    "media": "docs/media/2026-12/2026-12-15-2.mp4",
@@ -36916,16 +36916,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-11T06:32:40",
-   "soort": "info",
-   "tekst": "2026-12-11-1 online op facebook: Lukas 1:37"
-  },
-  {
-   "t": "2026-12-11T07:02:05",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-13 (teksten uit de tekstbank)."
-  },
-  {
    "t": "2026-12-11T07:46:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -37214,6 +37204,16 @@
    "t": "2026-12-13T13:30:51",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-13T14:33:27",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet beschikbaar in deze run (add_repo ontbreekt); systeem gebruikt kleurverloop, Actions vult muziek aan"
+  },
+  {
+   "t": "2026-12-13T14:34:30",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 14 en 15 dec gecontroleerd (zelfstandig gemaakt), 4 reserveverzen voor 15 dec ingevuld; tekstbank 31 dagen; kernwoord 1 Johannes 3:1 in tekstbank van Ziet naar liefde"
   }
  ],
  "recente_fouten": [],
@@ -37407,7 +37407,7 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-12T14:34",
+   "ok": "2026-12-13T14:34",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
@@ -39196,7 +39196,7 @@
   {
    "id": "I_John-3-1-1",
    "ref": "1 Johannes 3:1",
-   "kw": "Ziet",
+   "kw": "liefde",
    "herkenning": "Voor iedereen die zich vandaag geen kind van God voelt.",
    "uit": false,
    "laatst": "2026-12-15",
