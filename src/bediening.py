@@ -446,8 +446,8 @@ def main(raw):
         melding = "Reels: " + ("herkenbare situatie met echte video" if cfg["reel_formaat"] == "situatie" else "klassiek") + " (geldt voor reels die vanaf nu gemaakt worden)"
     elif a == "reel_aandeel":
         w = o.get("waarde")
-        cfg["reel_aandeel"] = None if w is None else max(0.2, min(0.9, float(w)))
-        melding = "Aandeel reels: " + ("het systeem kiest zelf" if w is None else f"ongeveer {round(cfg['reel_aandeel'] * 100)}%")
+        cfg["reel_aandeel"] = None if w is None else max(0.2, min(1.0, float(w)))
+        melding = "Aandeel reels: " + ("het systeem kiest zelf" if w is None else ("alleen reels" if cfg["reel_aandeel"] >= 1 else f"ongeveer {round(cfg['reel_aandeel'] * 100)}%"))
     elif a == "reel_tempo":
         cfg["reel_tempo"] = float(o["waarde"])
         melding = f"Tempo nieuwe reels: {dict([(0.8,'langzaam'),(1.0,'rustig'),(1.25,'vlot'),(1.6,'snel')]).get(cfg['reel_tempo'], cfg['reel_tempo'])} (geldt voor reels die vanaf nu gemaakt worden)"

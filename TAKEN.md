@@ -118,7 +118,8 @@ Het systeem kiest uit bekende verzen (`data/verzen.json`) en ontdekkingen uit de
 Joshua kan in het kantoor (📥 Goedkeuren) posts goedkeuren, een andere stijl kiezen, een ander vers kiezen of overslaan. Een andere stijl voor een afbeelding of carrousel wordt meteen in GitHub Actions opnieuw gemaakt. Video's en posts met foto-achtergrond krijgen status "opnieuw_maken", en een ander vers geeft status "wacht_op_tekst": die maak je ALTIJD af in zowel de dagelijkse run (14:32) als de avondcontrole (20:47), voor vandaag en morgen: teksten schrijven waar nodig en `python3 src/systeem.py render --datum DATUM`. Respecteer `goedkeuren` in config.json: verander die instelling nooit zelf.
 
 ## Formaat
-Joshua wil geen losse afbeeldingen meer: een beeldpost is altijd een carrousel (vers, "Wat betekent dit?", "Vandaag"), dus altijd met `betekenis` en `toepassing`. Het systeem test alleen nog carrousel tegen video.
+Joshua wil geen losse afbeeldingen meer: een beeldpost is altijd een carrousel (vers, "Wat betekent dit?", "Vandaag"), dus altijd met `betekenis` en `toepassing`.
+Sinds 13 december (Joshua akkoord): alleen nog reels (`reel_aandeel` = 1.0 in config, dashboard "Alleen reels"). Carrousels haalden gemiddeld 5 bereik, reels 90. Zet dit niet zelf terug.
 
 ## Reels (vaste regel)
 Elke reel heeft uitleg: vers frase voor frase, dan "Wat betekent dit?" en "Vandaag" met voortgangsbalkje, omslag op het volle vers, naadloze loop, oplichtend kernwoord en overgangen op de muziek. Dus bij elke video `betekenis` en `toepassing` schrijven.
@@ -215,3 +216,15 @@ Carrousel in de meelees-stijl (12 nov): dimensie `carrousel_stijl` (standaard | 
 - Gebouwd: src/noor.py, data/noor.json (teksten per vers), toon-dimensie, nieuws vanuit het karakter, goedkeuringspoort, Mac-helper v5 (nieuwsconcepten en persoonlijke teksten ter goedkeuring).
 - Nog te doen: persoonlijke teksten schrijven voor de rest van de tekstbank (Claude voor komende verzen, Mac-model later met goedkeuring); reactieantwoorden en Telegramteksten in de stem.
 - Joshua: GitHub-sleutel maken en install.sh draaien (zie TAKEN.md, Mac-programma).
+
+## Groei: meer volgers (13 dec 2026, Joshua akkoord met alle punten)
+- Alleen reels (zie Formaat). Reels korter: meelees-reel vlotter (0,42 s per woord), kortere uitleg en eindbeeld; situatie-reel korter leesblok. Geen lange verzen meer in reels, behalve een vast reeksvers. Doel 10 tot 18 seconden. Reden: kijkers bleven gemiddeld 3 s bij reels van gemiddeld 21 s.
+- Tijdslot 22:00 geschrapt (gemiddeld 31 bereik). Vaste slots nu 06:30, 12:15, 17:45, 19:00 en 20:30.
+- `hashtag_stijl` vast op mix en `vraag_onderaan` vast op true (de test is beslist). Niet terugzetten zonder Joshua.
+- Opening 'sterk' bij de meelees-reel scoorde slechter (62 tegen 102 bereik, 14 tegen 27 reels): blijft een gewone test, niet vastzetten.
+- Volgers per post: Instagram geeft 'follows' niet voor reels. `systeem.volgers_schatting()` verdeelt de dagelijkse groei uit data/groei.json over de posts van die periode naar bereik. Telt mee in de score (8 punten per volger) en staat als kolom "Volgers" (geschat) op het dashboard.
+- Facebook: bereik via `post_total_media_view_unique` (de oude 'impressions' is door Meta uitgefaseerd) en een dagelijkse controle of de pagina gepubliceerd is (gezondheid `facebook_pagina`, fout met code `facebook_pagina`). De pagina heeft 0 volgers: zonder publiek komt er op Facebook bijna niets binnen.
+- YouTube Shorts: `publiceer_youtube` in publiceer.py, werkt zodra de geheimen YT_CLIENT_ID, YT_CLIENT_SECRET en YT_REFRESH_TOKEN bestaan en YouTube aan staat bij Platformen. Sleutel maken met `tools/youtube_sleutel.py` op de Mac. Een mislukte Short houdt Instagram en Facebook nooit tegen (code `youtube`). Zolang Google het API-project niet heeft gekeurd, komen Shorts op privé.
+- TikTok: wacht op een goedgekeurde app (Content Posting API); niet bouwen voordat Joshua die heeft.
+- Joshua zelf: bio aanscherpen, Collab-posts met andere Nederlandse geloofsaccounts, reageren bij grotere accounts. Niet automatiseren.
+

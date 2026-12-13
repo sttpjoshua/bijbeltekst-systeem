@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:01:16",
+ "updated": "2026-12-13T21:05:21",
  "agents": {
   "verskiezer": {
    "t": "2026-12-13T05:42:36",
@@ -7,13 +7,13 @@
    "state": "done"
   },
   "designer": {
-   "t": "2026-12-13T05:44:17",
-   "task": "Ontwierp 1 Johannes 3:1 in stijl postit",
+   "t": "2026-12-13T21:04:03",
+   "task": "Ontwierp Hooglied 8:7 in stijl bosgroen",
    "state": "done"
   },
   "video": {
-   "t": "2026-12-13T05:44:17",
-   "task": "Monteerde video 1 Johannes 3:1 met muziek",
+   "t": "2026-12-13T21:04:03",
+   "task": "Monteerde video Hooglied 8:7 met muziek",
    "state": "done"
   },
   "dispatcher": {
@@ -22,9 +22,9 @@
    "state": "done"
   },
   "controller": {
-   "t": "2026-12-13T05:44:18",
-   "task": "Posts klaargezet uit de tekstbank",
-   "state": "done"
+   "t": "2026-12-13T21:04:46",
+   "task": "ACTIE VOOR JOU: Facebook groeit niet (0 volgers, posts worden nauwelij",
+   "state": "error"
   },
   "analist": {
    "t": "2026-12-13T20:01:20",
@@ -44,7 +44,7 @@
   "best_time": "17:45",
   "next_post": "2026-12-13T19:00:00"
  },
- "learned": "Meetfout hersteld: Facebook geeft bijna alleen nullen terug en die telden mee als slechte score, waardoor bijna alles 'waarschijnlijk slechter' leek. Het ochtendslot is op 6 december mede daardoor van 04:00 naar 06:30 gegaan. Op Instagram alleen was 04:00 niet aantoonbaar slechter (21 posts). 06:30 blijft staan, tenzij jij 04:00 terug wilt (via Vraag Claude).",
+ "learned": "Reels worden gemiddeld maar 3 seconden bekeken (ongeveer 16% van de video). Korte reels (onder 16 s) houden kijkers het langst vast (21%), lange verzen het kortst (12%). Daarom zijn reels vanaf nu korter en zonder lange verzen. Volgers groeiden van 10 naar 33 in twee weken.",
  "platforms": {
   "instagram": 6869,
   "facebook": 4,
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "21:04",
+   "msg": "ACTIE VOOR JOU: Facebook groeit niet (0 volgers, posts worden nauwelijks bekeken). Nodig vrienden uit om de pa"
+  },
+  {
+   "t": "21:04",
+   "msg": "ACTIE VOOR JOU: YouTube Shorts aanzetten (dezelfde reels, extra bereik). 1) Maak een YouTube-kanaal Bibleverse"
+  },
+  {
+   "t": "21:04",
+   "msg": "Groei (Joshua akkoord): alleen nog reels, reels korter (geen lange verzen meer, vlotter tempo), tijdslot 22:00"
+  },
   {
    "t": "20:33",
    "msg": "2026-12-13-3 online op facebook: Galaten 5:13"
@@ -91,18 +103,6 @@
   {
    "t": "19:05",
    "msg": "2026-12-13-5 ook als story geplaatst"
-  },
-  {
-   "t": "19:03",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "17:46",
-   "msg": "2026-12-13-2 online op instagram: Efeze 3:17-18"
-  },
-  {
-   "t": "17:46",
-   "msg": "2026-12-13-2 ook als story geplaatst"
   }
  ],
  "lampen": [
@@ -165,10 +165,10 @@
   ]
  },
  "top_post": {
-  "ref": "Lukas 1:37",
-  "thumb": "thumbs/2026-12-11-1.jpg",
-  "bereik": 76,
-  "score": 2.51,
+  "ref": "Johannes 15:13",
+  "thumb": "thumbs/2026-12-06-3.jpg",
+  "bereik": 152,
+  "score": 2.28,
   "formaat": "video"
  },
  "snel_leren": null

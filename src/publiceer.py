@@ -190,10 +190,11 @@ def stats_facebook(p, fb, tok):
             r = http("GET", f"{API_FB}/{fb['id']}/video_insights", {"access_token": ptok})
             for x in r.get("data", []):
                 waarde = (x.get("values") or [{}])[0].get("value")
-                if x["name"] in ("blue_reels_play_count", "fb_reels_total_plays"):
-                    uit["views"] = waarde
-                elif x["name"] == "post_impressions_unique":
-                    uit["reach"] = waarde
+                if x["name"] in ("blue_reels_play_count", "fb_reels_total_plays", "post_video_views"):
+                    uit["views"] = max(uit.get("views") or 0, waarde or 0) if isinstance(waarde, (int, float)) else uit.get("views")
+                elif x["name"] in ("post_impressions_unique", "post_total_media_view_unique", "post_video_views_unique"):
+                    if isinstance(waarde, (int, float)):
+                        uit["reach"] = max(uit.get("reach") or 0, waarde)
                 elif x["name"] == "post_video_social_actions":
                     if isinstance(waarde, dict):
                         uit.update({"likes": waarde.get("REACTION"), "comments": waarde.get("COMMENT"), "shares": waarde.get("SHARE")})
@@ -205,12 +206,55 @@ def stats_facebook(p, fb, tok):
     uit = {"likes": r.get("reactions", {}).get("summary", {}).get("total_count"),
            "comments": r.get("comments", {}).get("summary", {}).get("total_count"),
            "shares": (r.get("shares") or {}).get("count", 0)}
-    try:
-        i = http("GET", f"{API_FB}/{fb['id']}/insights", {"metric": "post_impressions_unique", "access_token": ptok})
-        uit["reach"] = (i["data"][0]["values"] or [{}])[0].get("value")
-    except Exception:
-        pass
+    # 13 dec: Meta heeft de 'impressions'-metingen uitgefaseerd; eerst de nieuwe 'media view'-meting, dan de oude
+    for metric in ("post_total_media_view_unique", "post_impressions_unique"):
+        try:
+            i = http("GET", f"{API_FB}/{fb['id']}/insights", {"metric": metric, "access_token": ptok})
+            w = (i["data"][0]["values"] or [{}])[0].get("value")
+            if w is not None:
+                uit["reach"] = w
+                break
+        except Exception:
+            pass
     return uit
+
+def youtube_sleutels():
+    """YouTube Shorts (13 dec, Joshua akkoord): werkt zodra de geheimen YT_CLIENT_ID, YT_CLIENT_SECRET en YT_REFRESH_TOKEN bestaan."""
+    k = {n: os.environ.get(n, "").strip() for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")}
+    return k if all(k.values()) else None
+
+def publiceer_youtube(p):
+    """Zet een reel als YouTube Short online (zelfde video, titel = verwijzing + hook, beschrijving = caption)."""
+    k = youtube_sleutels()
+    if not k:
+        raise RuntimeError("YouTube-sleutels ontbreken (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN)")
+    if p["variabelen"].get("formaat") != "video":
+        raise RuntimeError("alleen reels gaan naar YouTube")
+    tok = http("POST", "https://oauth2.googleapis.com/token", {"client_id": k["YT_CLIENT_ID"], "client_secret": k["YT_CLIENT_SECRET"],
+                                                               "refresh_token": k["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"})["access_token"]
+    pad = os.path.join(S.ROOT, p["media"])
+    if not os.path.exists(pad):
+        raise RuntimeError(f"video niet gevonden: {p['media']}")
+    hook = (p.get("hook") or "").split("\n")[0].strip()
+    titel = (f"{p['ref']}: {hook}" if hook else p["ref"])[:95].rstrip() + " #Shorts"
+    meta = {"snippet": {"title": titel, "description": caption(p)[:4900], "categoryId": "22", "defaultLanguage": "nl",
+                        "tags": [h.lstrip("#") for h in p.get("hashtags", [])][:10]},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
+    grootte = os.path.getsize(pad)
+    req = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                                 data=json.dumps(meta).encode(), method="POST",
+                                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
+                                          "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(grootte)})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            plek = r.headers["Location"]
+        with open(pad, "rb") as fh:
+            up = urllib.request.Request(plek, data=fh.read(), method="PUT", headers={"Content-Type": "video/mp4"})
+        with urllib.request.urlopen(up, timeout=300) as r:
+            vid = json.load(r)["id"]
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{e.code}: {e.read().decode(errors='replace')[:400]}")
+    return vid, f"https://youtube.com/shorts/{vid}"
 
 def tijdstip(p, plat="instagram"):
     """Tijdstip per platform: Facebook heeft een eigen, apart geleerd tijdstip (tijdslot_fb)."""
@@ -325,8 +369,16 @@ def cmd_posten():
                             S.cmd_log(f"{p['id']} story mislukt (post zelf staat wel online): {str(e)[:120]}")
                 elif plat == "facebook":
                     mid, link = publiceer_facebook(p, tok)
+                elif plat == "youtube" and youtube_sleutels() and p["variabelen"].get("formaat") == "video":
+                    try:  # een mislukte Short mag de post op Instagram en Facebook nooit tegenhouden
+                        mid, link = publiceer_youtube(p)
+                    except Exception as e:
+                        p.setdefault("gemist", []).append("youtube")
+                        S.cmd_log(f"{p['id']} ({p['ref']}) niet op YouTube gezet: {str(e)[:200]}", "fout", code="youtube", post=p["id"])
+                        S.gezond("youtube", False, str(e)[:160])
+                        continue
                 else:
-                    continue  # YouTube en TikTok volgen na hun keuring
+                    continue  # TikTok volgt na de keuring van de app; YouTube zodra de sleutels er zijn
                 p.setdefault("gepubliceerd", {})[plat] = {"id": mid, "url": link, "t": dt.datetime.now(TZ).isoformat(timespec="minutes")}
                 S.cmd_log(f"{p['id']} online op {plat}: {p['ref']}")
                 S.activiteit("dispatcher", f"Postte {p['ref']} op {plat}")
@@ -404,8 +456,15 @@ def volgers_en_tokens():
     if os.environ.get("FB_PAGE_ID", "").strip():
         try:
             pid, ptok = page_token(tok)
-            r = http("GET", f"{API_FB}/{pid}", {"fields": "followers_count,fan_count", "access_token": ptok})
+            r = http("GET", f"{API_FB}/{pid}", {"fields": "followers_count,fan_count,is_published,link", "access_token": ptok})
             rij["facebook"] = r.get("followers_count") or r.get("fan_count")
+            # 13 dec: Facebook bleef op 0 volgers en 0 weergaven. Is de pagina niet gepubliceerd, dan ziet niemand de posts.
+            if r.get("is_published") is False:
+                S.cmd_log("ACTIE VOOR JOU: je Facebookpagina staat op 'niet gepubliceerd', dus niemand ziet de posts. Ga in Facebook naar de pagina, "
+                          "Instellingen › Privacy › Pagina en tags (of Algemeen › Paginazichtbaarheid) en zet de pagina op Gepubliceerd.", "fout", code="facebook_pagina")
+                S.gezond("facebook_pagina", False, "pagina niet gepubliceerd")
+            else:
+                S.gezond("facebook_pagina", True, f"{rij['facebook'] or 0} volgers")
         except Exception as e:
             S.gezond("facebook_lezen", False, str(e))
     groei = [x for x in S.laad("data/groei.json", []) if x["datum"] != vandaag] + [rij]

@@ -361,7 +361,7 @@ html[data-thema=donker] .kpost .knws{background:#3a2e14;color:#ffd98a}
     </div>
     <div style="overflow:auto"><table id="tabel"><thead><tr>
       <th></th><th data-k="datum">Datum</th><th data-k="ref">Vers</th><th>Variabelen</th><th data-k="status">Status</th>
-      <th class="num" data-k="views">Bereik</th><th class="num" data-k="likes">Likes</th><th class="num" data-k="comments">Reacties</th><th class="num" data-k="saves">Opgeslagen</th><th class="num" data-k="shares">Gedeeld</th><th class="num" data-k="score">Score</th>
+      <th class="num" data-k="views">Bereik</th><th class="num" data-k="likes">Likes</th><th class="num" data-k="comments">Reacties</th><th class="num" data-k="saves">Opgeslagen</th><th class="num" data-k="shares">Gedeeld</th><th class="num" data-k="follows" title="Geschat: de volgersgroei van die dag verdeeld naar bereik">Volgers</th><th class="num" data-k="score">Score</th>
     </tr></thead><tbody></tbody></table></div>
   </section>
   </div>
@@ -375,7 +375,7 @@ html[data-thema=donker] .kpost .knws{background:#3a2e14;color:#ffd98a}
       <div class="bed">
         <div class="blok"><h3>Systeem</h3><div class="seg" id="bPauze"></div><div class="sub" style="margin-top:6px">Pauze zet alles stil. Er gaat niets meer online tot je hervat.</div></div>
         <div class="blok"><h3>Posts per dag</h3><div class="seg" id="bPPD"></div></div>
-        <div class="blok"><h3>Platformen</h3><div class="seg" id="bPlat"></div><div class="sub" style="margin-top:6px">YouTube en TikTok komen er later bij.</div></div>
+        <div class="blok"><h3>Platformen</h3><div class="seg" id="bPlat"></div><div class="sub" style="margin-top:6px">YouTube Shorts werkt zodra de YouTube-sleutels in GitHub staan (zie het logboek). TikTok komt later.</div></div>
         <div class="blok"><h3>Snel leren</h3><div id="bLeer"></div></div>
       </div>
       <h3 class="bkop">✍️ Inhoud</h3>
@@ -474,7 +474,7 @@ function bouw(){
   bouwPlanning();
   bouwBediening();
 }
-function waarde(x,k){if(k==="score"){const v=Object.values(x.score);return v.length?v.reduce((a,b)=>a+b)/v.length:-1}if(["views","likes","saves","comments","shares"].includes(k))return (k==="views"?(x.totaal.views||x.totaal.reach):x.totaal[k])||0;return x[k]}
+function waarde(x,k){if(k==="score"){const v=Object.values(x.score);return v.length?v.reduce((a,b)=>a+b)/v.length:-1}if(["views","likes","saves","comments","shares","follows"].includes(k))return (k==="views"?(x.totaal.views||x.totaal.reach):x.totaal[k])||0;return x[k]}
 function tabel(){
   const fs=fStatus.value,ft=fThema.value,z=fZoek.value.toLowerCase();
   let r=D.posts.filter(x=>(!fs||x.status===fs)&&(!ft||x.variabelen.thema===ft)&&(!z||(x.ref+x.tekst+x.hook).toLowerCase().includes(z)));
@@ -483,13 +483,13 @@ function tabel(){
   document.querySelector("#tabel tbody").innerHTML=r.slice(0,200).map(x=>{
     const sc=Object.values(x.score);const s=sc.length?(sc.reduce((a,b)=>a+b)/sc.length).toFixed(2):"–";
     const img=miniaturen(x);
-    const pp=Object.entries(x.per_platform||{}).map(([k,m])=>`<b>${k}</b>: bereik ${fmt(m.reach??m.views)}, likes ${fmt(m.likes)}, reacties ${fmt(m.comments)}, opgeslagen ${fmt(m.saves)}, gedeeld ${fmt(m.shares)}`).join("<br>");
+    const pp=Object.entries(x.per_platform||{}).map(([k,m])=>`<b>${k}</b>: bereik ${fmt(m.reach??m.views)}, likes ${fmt(m.likes)}, reacties ${fmt(m.comments)}, opgeslagen ${fmt(m.saves)}, gedeeld ${fmt(m.shares)}${m.follows!=null?`, nieuwe volgers ${fmt(m.follows)}${m.follows_geschat?" (geschat)":""}`:""}`).join("<br>");
     return `<tr data-tip="${(x.tekst||"").replace(/"/g,"&quot;")}${x.hook?"<br><br><i>"+x.hook.replace(/"/g,"&quot;")+"</i>":""}${pp?"<br><br>"+pp.replace(/"/g,"&quot;"):""}">
       <td>${img}</td><td style="white-space:nowrap">${x.datum}<div class="sub">${v(x).tijdslot}</div></td>
       <td><b>${x.ref}</b><div class="sub">${v(x).thema.replace("_"," ")}${Object.entries(x.links||{}).map(([k,u])=>u?` · <a href="${u}" target="_blank">${k}</a>`:"").join("")}</div></td>
       <td><span class="tag">${v(x).formaat}</span><span class="tag">${v(x).huisstijl||v(x).palet}</span><span class="tag">hook: ${v(x).hook_stijl}</span></td>
       <td>${STATUS[x.status]||x.status}</td>
-      <td class="num">${fmt(waarde(x,"views"))}</td><td class="num">${fmt(x.totaal.likes)}</td><td class="num">${fmt(x.totaal.comments)}</td><td class="num">${fmt(x.totaal.saves)}</td><td class="num">${fmt(x.totaal.shares)}</td><td class="num"><b>${s}</b></td></tr>`}).join("");
+      <td class="num">${fmt(waarde(x,"views"))}</td><td class="num">${fmt(x.totaal.likes)}</td><td class="num">${fmt(x.totaal.comments)}</td><td class="num">${fmt(x.totaal.saves)}</td><td class="num">${fmt(x.totaal.shares)}</td><td class="num">${fmt(x.totaal.follows)}</td><td class="num"><b>${s}</b></td></tr>`}).join("");
   document.querySelectorAll("#tabel tbody tr").forEach(tr=>{tr.onmousemove=e=>toon(e,tr.dataset.tip);tr.onmouseleave=verberg});
 }
 
@@ -542,6 +542,8 @@ const ACTIES={
   rechten:f=>knop("Verbinding testen",{actie:"test"},"prim"),
   verbinding:f=>knop("Verbinding testen",{actie:"test"},"prim"),
   statistieken:f=>knop("Opnieuw ophalen",{actie:"statistieken_nu"},"prim"),
+  facebook_pagina:f=>knop("Verbinding testen",{actie:"test"},"prim"),
+  youtube:f=>`<button class="btn prim" data-vraagclaude="Een Short kwam niet op YouTube. Zoek uit waarom en los het op.">Vraag Claude om het uit te zoeken</button>`,
 };
 const WEG=(()=>{try{return new Set(JSON.parse(localStorage.getItem("bv_weg")||"[]"))}catch(e){return new Set()}})();
 function wegKlik(id){WEG.add(id);try{localStorage.setItem("bv_weg",JSON.stringify([...WEG].slice(-60)))}catch(e){}bouwAandacht();bouwVandaag()}
@@ -775,7 +777,7 @@ function bouwBediening(){
   document.getElementById("bReels").innerHTML=`<div class="seg"><span class="sub" style="align-self:center;margin-right:6px">Soort reel:</span>
       <button class="btn ${sit?"prim":""}" data-o='{"actie":"reel_formaat","waarde":"situatie"}'>Herkenbare situatie</button>
       <button class="btn ${!sit?"prim":""}" data-o='{"actie":"reel_formaat","waarde":"klassiek"}'>Klassiek</button></div>
-    <div class="seg" style="margin-top:8px"><span class="sub" style="align-self:center;margin-right:6px">Aandeel reels:</span>${[[0.4,"40%"],[0.5,"50%"],[0.6,"60%"],[0.75,"75%"],[null,"Laat het systeem kiezen"]].map(([w,n])=>`<button class="btn ${(ra??null)===w?"prim":""}" data-o='{"actie":"reel_aandeel","waarde":${w}}'>${n}</button>`).join("")}</div>
+    <div class="seg" style="margin-top:8px"><span class="sub" style="align-self:center;margin-right:6px">Aandeel reels:</span>${[[0.4,"40%"],[0.5,"50%"],[0.6,"60%"],[0.75,"75%"],[1,"Alleen reels"],[null,"Laat het systeem kiezen"]].map(([w,n])=>`<button class="btn ${(ra??null)===w?"prim":""}" data-o='{"actie":"reel_aandeel","waarde":${w}}'>${n}</button>`).join("")}</div>
     <div class="sub" style="margin-top:8px">Herkenbare situatie: eerst een echt videobeeld met een herkenbare zin, dan het hele vers op een rustig beeld, daarna de uitleg. Tekst midden en tekst boven worden tegen elkaar getest, net als het soort rustbeeld. Vindt het systeem geen passend beeld, dan wordt het een klassieke reel.</div>`;
   const max=c.max_posts_per_dag||3;
   document.getElementById("bPPD").innerHTML=[...Array(max)].map((_,i)=>`<button class="btn ${c.posts_per_dag===i+1?"prim":""}" data-o='{"actie":"posts_per_dag","waarde":${i+1}}'>${i+1}</button>`).join("");

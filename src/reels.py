@@ -347,10 +347,10 @@ def maak_situatie(post, pad, clips, plaatsing="onder", openingszin=False):
     hook = (post.get("reel_herkenning") or post.get("verhaal_hook") or post.get("hook") or "").strip() if openingszin else ""
     uitleg = (post.get("uitleg") or post.get("reel_uitleg") or "").strip()
     t1 = 3.8 if hook else 0.0
-    lees = max(5.5, min(11.0, len(post["tekst"]) / 13 + 2.0))
+    lees = max(4.5, min(9.5, len(post["tekst"]) / 15 + 1.5))  # 13 dec: korter
     wissel = t1 if hook else (round(lees * 0.45, 2) if a != b else 0.0)
-    t_uit = 4.8 if uitleg else 0.0
-    t_eind = 2.4
+    t_uit = 4.0 if uitleg else 0.0
+    t_eind = 1.4
     duur = round(t1 + lees + t_uit + t_eind, 2)
     tmp = tempfile.mkdtemp()
     band = _band(plaatsing)
@@ -609,12 +609,13 @@ def maak_markeren(post, pad):
         for i, r in enumerate(rh):
             dh.text((B // 2, int(H * 0.40) - len(rh) * 46 + i * 92), r, font=fh, fill=inkt, anchor="ma")
     # tempo: ruim 2 woorden per seconde, extra rust bij leestekens
-    tempo = 0.52
-    starts, tt = [], 0.9
+    # Joshua, 13 dec: korter (gemiddeld 21 s, kijkers bleven 3 s). Iets vlotter, ruim 2,4 woorden per seconde
+    tempo = 0.42
+    starts, tt = [], 0.4
     for w, *_ in woorden:
         starts.append(tt)
         tt += tempo + (0.35 if w.rstrip()[-1:] in ",;:" else 0.55 if w.rstrip()[-1:] in ".!?" else 0) + 0.025 * max(0, len(w) - 6)
-    lees = tt + 1.6
+    lees = tt + 1.0
     # per regel: begin, eind en breedte van de streep (tijd volgt het leestempo)
     lijnen, wi = [], 0
     for i, r in enumerate(rg):
@@ -622,8 +623,8 @@ def maak_markeren(post, pad):
         s0 = starts[wi]; s1 = starts[wi + n_w - 1] + tempo
         lijnen.append((ws_[0][1], ws_[-1][2], ws_[0][3] + g * 0.6, s0, s1)); wi += n_w
     t1 = (1.7 if sterk else 3.4) if hook else 0.0
-    t_uit = max(5.5, len(uitleg) / 14) if uitleg else 0.0
-    t_eind = 2.4
+    t_uit = max(4.0, len(uitleg) / 17) if uitleg else 0.0
+    t_eind = 1.4
     duur = round(t1 + lees + t_uit + t_eind, 2)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{B}x{H}", "-r", str(FPS), "-i", "-"]
     if post.get("muziek_pad"):

@@ -1,1 +1,36 @@
-[]
+[
+ {
+  "t": "2026-12-13T21:04+01:00",
+  "soort": "direct",
+  "tekst": "🚨 *Bibleverse: actie voor jou*\nYouTube Shorts aanzetten (dezelfde reels, extra bereik). 1) Maak een YouTube-kanaal Bibleverse. 2) In Google Cloud Console: nieuw project, zet 'YouTube Data API v3' aan, maak een OAuth-toestemmingsscherm (extern) en een OAuth-client van het type Desktop-app. 3) Draai op je Mac: python3 tools/youtube_sleutel.py CLIENT_ID CLIENT_SECRET en zet de drie regels die het toont als geheimen in GitHub (Settings, Secrets and variables, Actions). 4) Zet YouTube aan in het dashboard bij Bediening, Platformen",
+  "sleutel": "direct:🚨 *Bibleverse: actie voor jou*\nYouTube Shorts aanzetten (dezelfde reels, extra b",
+  "knoppen": [
+   [
+    [
+     "✓ Opgelost",
+     {
+      "actie": "fout_opgelost",
+      "t": "2026-12-13T21:04:46"
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "2026-12-13T21:04+01:00",
+  "soort": "direct",
+  "tekst": "🚨 *Bibleverse: actie voor jou*\nFacebook groeit niet (0 volgers, posts worden nauwelijks bekeken). Nodig vrienden uit om de pagina Bibleversenl te volgen (op de pagina: Uitnodigen) en zet de pagina in je Instagram-bio of profiel als je daar ook bereik wilt. Het systeem controleert vanaf nu elke dag of de pagina gepubliceerd is.",
+  "sleutel": "direct:🚨 *Bibleverse: actie voor jou*\nFacebook groeit niet (0 volgers, posts worden nau",
+  "knoppen": [
+   [
+    [
+     "✓ Opgelost",
+     {
+      "actie": "fout_opgelost",
+      "t": "2026-12-13T21:04:46"
+     }
+    ]
+   ]
+  ]
+ }
+]

@@ -69,7 +69,7 @@ DIMENSIES = {
     "boekgroep": ["psalmen", "spreuken", "wijsheid", "profeten", "evangelien", "brieven"],
     "lengte": ["kort", "middel", "lang"],
     "bron": ["bekend", "ontdekking"],
-    "vraag_onderaan": [True, False],
+    "vraag_onderaan": [True],  # Joshua, 13 dec: vast aan (met vraag 83 bereik, zonder 35; 72 posts)
     "reel_stijl": ["klassiek", "kinetisch", "beeld", "situatie", "markeren"],  # alleen video; 'situatie' is sinds 11 nov de standaard (config reel_formaat)
     "carrousel_stijl": ["standaard", "markeren"],  # alleen carrousel; 'markeren' = meelees-stijl met markeerstreep (Joshua, 12 nov)
     "reel_kleur": ["abrikoos", "mint", "hemel", "roze", "goud"],
@@ -80,9 +80,9 @@ DIMENSIES = {
     "reel_scene": ["natuur", "dichtbij", "onderweg"],  # situatie-reel: soort rustig beeld onder het vers
     "reel_haak": ["geen", "vraag"],  # alleen video: eerst 1,4 s een grote vraag in beeld
     "opening": ["vers", "stopper", "verhaal"],  # carrousel: slide 1 het hele vers, een korte grote 'stopper', of eerst de uitleg als haak ('verhaal eerst')
-    "hashtag_stijl": ["mix", "zoekwoord", "zonder"],  # mix = vaste tags uit de tekstbank; zoekwoord = kernwoord, boek en #bijbelvers
+    "hashtag_stijl": ["mix"],  # Joshua, 13 dec: vast op mix (83 bereik, zoekwoord 53, zonder 57); was een test  # mix = vaste tags uit de tekstbank; zoekwoord = kernwoord, boek en #bijbelvers
     "toon": ["standaard", "noor"],  # tekststem: standaard of de persoonlijke stem (src/noor.py); alleen mogelijk voor verzen met Noor-teksten
-    "tijdslot": ["04:00", "12:15", "17:45", "20:30", "22:00"],  # eerste post van de dag standaard 04:00 (Joshua, 14 nov; was 07:30)
+    "tijdslot": ["04:00", "12:15", "17:45", "20:30"],  # Joshua, 13 dec: 22:00 geschrapt (gemiddeld 31 bereik, de rest 64 tot 105)  # eerste post van de dag standaard 04:00 (Joshua, 14 nov; was 07:30)
 }
 
 OCHTEND_SLOTS = ["04:00", "06:30", "07:30"]  # kandidaten voor de eerste post van de dag; begint op 04:00 (Joshua), terug naar later als het slecht scoort
@@ -359,7 +359,9 @@ def kies_posts(datum, cfg, strat, posts, verzen, mat, n_start, n, gebruikte_slot
         v["hook_op_beeld"] = False  # Joshua wil geen hooktekst op het beeld
         # Aandeel reels (Joshua, 11 nov: ongeveer 60%): bijsturen op de laatste 14 dagen
         doel = cfg.get("reel_aandeel")
-        if doel is not None and not (rk and i == 0):
+        if doel is not None and doel >= 1:  # Joshua, 13 dec: alleen nog reels (carrousels haalden gemiddeld 5 bereik, reels 90)
+            v["formaat"], bron["formaat"] = "video", "alleen reels"
+        elif doel is not None and not (rk and i == 0):
             grens = (dt.date.fromisoformat(datum) - dt.timedelta(days=14)).isoformat()
             rec = [p for p in posts + nieuw if p["datum"] >= grens and p["variabelen"].get("formaat")]
             nu = sum(1 for p in rec if p["variabelen"]["formaat"] == "video") / max(1, len(rec))
@@ -367,6 +369,9 @@ def kies_posts(datum, cfg, strat, posts, verzen, mat, n_start, n, gebruikte_slot
                 v["formaat"], bron["formaat"] = "video", "aandeel reels"
             elif nu > doel + 0.1:
                 v["formaat"], bron["formaat"] = "carrousel", "aandeel reels"
+        # Joshua, 13 dec: reels korter. Lange verzen worden maar voor 12% bekeken (kort en middel 16%), dus geen lange verzen in reels
+        if v["formaat"] == "video" and v.get("lengte") == "lang" and not (rk and i == 0):
+            v["lengte"], bron["lengte"] = kies_optie("lengte", strat, cfg["verkenning"], rnd, ("lang",), ctx)
         # Foto-achtergrond alleen als er beelden zijn en het maximumaandeel niet bereikt is
         if v["achtergrondbron"] == "beeld":
             grens14 = (dt.date.fromisoformat(datum) - dt.timedelta(days=14)).isoformat()
@@ -393,6 +398,10 @@ def kies_posts(datum, cfg, strat, posts, verzen, mat, n_start, n, gebruikte_slot
             rest = [x for x in vrij if x["id"] not in _tb.OCHTEND_VERZEN]
             if rest:
                 vrij = rest
+        if v["formaat"] == "video":  # Joshua, 13 dec: korte reels, dus geen lange verzen (behalve een vast reeksvers)
+            kort = [x for x in vrij if x.get("lengte") != "lang"]
+            if kort:
+                vrij = kort
         if reekspost and reekspost.get("vers") and (bank is None or reekspost["vers"]["id"] in bank):
             vrij = [reekspost["vers"]]  # vaste reeks: dit vers, ook als het eerder gebruikt is
         kandidaten = []
@@ -789,6 +798,27 @@ def cmd_stats(pad):
     bewaar("data/posts.json", list(posts.values()))
     print(n, "metingen opgeslagen")
 
+def volgers_schatting(posts):
+    """Geschatte nieuwe Instagram-volgers per post (13 dec). Instagram geeft 'follows' alleen voor gewone posts, niet
+    voor reels, dus bij reels bleef dit altijd leeg. Daarom: de volgersgroei tussen twee dagtellingen (data/groei.json)
+    wordt verdeeld over de posts van die periode, naar verhouding van hun bereik. Een schatting, geen exacte meting."""
+    groei = sorted((x for x in laad("data/groei.json", []) if x.get("instagram") is not None), key=lambda x: x["datum"])
+    uit = {}
+    for a, b in zip(groei, groei[1:]):
+        delta = (b["instagram"] or 0) - (a["instagram"] or 0)
+        if delta <= 0:
+            continue
+        rijen = []
+        for p in posts:
+            if not (a["datum"] <= p["datum"] < b["datum"]) or not (p.get("gepubliceerd") or {}).get("instagram"):
+                continue
+            m = beste_meting(p.get("stats", {}).get("instagram", {}))
+            rijen.append((p["id"], (m.get("reach") or m.get("views") or 0) if m else 0))
+        tot = sum(r for _, r in rijen)
+        for pid, r in rijen:
+            uit[pid] = round(delta * (r / tot if tot else 1 / len(rijen)), 2)
+    return uit
+
 def interactie(s):
     g = lambda k: s.get(k) or 0
     return g("likes") + 3 * g("comments") + 4 * g("shares") + 4 * g("saves") + 8 * g("follows")
@@ -804,12 +834,15 @@ def _score_detail(posts):
     Het cijfer van 7 dagen, anders 24 uur, anders het eerste uur. Het eerste uur wordt apart vergeleken (met andere
     eerste-uurcijfers) en telt voor de helft mee, zodat het systeem sneller leert zonder te overdrijven."""
     per = {}
+    vs = volgers_schatting(posts)
     for p in posts:
         for plat, mom in p.get("stats", {}).items():
             m = next((k for k in MOMENTEN if mom.get(k)), None)
             if not m:
                 continue
             s = mom[m]
+            if plat == "instagram" and not s.get("follows") and vs.get(p["id"]) and m != "1u":
+                s = {**s, "follows": vs[p["id"]]}  # geschatte volgers tellen mee in de score (8 punten per volger)
             bereik = s.get("reach") or s.get("views") or 0
             if bereik < 20:
                 # Weinig bereik (30 nov): eerder werd zo'n post helemaal overgeslagen, waardoor bijna alle carrousels
@@ -1202,15 +1235,19 @@ def cmd_dashboard():
     for p, plat, s in post_scores(posts):
         sc.setdefault(p["id"], {})[plat] = round(s, 2)
     lijst = []
+    vs = volgers_schatting(posts)
     for p in sorted(posts, key=lambda x: x["id"], reverse=True)[:300]:
         tot = {}
         per = {}
         for plat, mom in p.get("stats", {}).items():
             s = beste_meting(mom)
             per[plat] = {k: s.get(k) for k in ("views", "reach", "likes", "comments", "shares", "saves", "follows")}
+            if plat == "instagram" and not per[plat].get("follows") and p["id"] in vs:
+                per[plat]["follows"] = vs[p["id"]]; per[plat]["follows_geschat"] = True
             per[plat]["t"] = s.get("t")
             for k in ("views", "reach", "likes", "comments", "shares", "saves"):
                 tot[k] = tot.get(k, 0) + (s.get(k) or 0)
+            tot["follows"] = round(tot.get("follows", 0) + (per[plat].get("follows") or 0), 1)
         lijst.append({"id": p["id"], "datum": p["datum"], "ref": p["ref"], "tekst": p["tekst"], "hook": p.get("hook", ""),
                       "status": p["status"], "variabelen": p["variabelen"], "vers_id": p.get("vers_id"), "goedgekeurd": p.get("goedgekeurd"), "reeks": p.get("reeks"), "reeks_label": p.get("reeks_label"), "reserve_ref": (p.get("reserve") or {}).get("ref") if (p.get("reserve") or {}).get("caption") else None,
                       "caption": p.get("caption", ""), "uitleg": p.get("uitleg", ""), "media": p.get("media"), "media_url": p.get("media_url"), "media_urls": p.get("media_urls"), "thumb": p.get("thumb"),

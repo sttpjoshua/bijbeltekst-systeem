@@ -94,6 +94,9 @@ jobs:
           GH_PAT: ${{ secrets.GH_PAT }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_TOKEN: ${{ secrets.FB_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           OPDRACHT: ${{ inputs.opdracht }}
         run: |
           if [ "${{ steps.t.outputs.taak }}" = "bediening" ]; then
