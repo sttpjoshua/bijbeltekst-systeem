@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-13T12:01",
+ "gegenereerd": "2026-12-13T12:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2150,8 +2150,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-13-2.mp4"
    ],
    "thumb": "thumbs/2026-12-13-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1971932263774317"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2182,11 +2186,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-13T12:16+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-13T12:16+01:00"
   },
   {
    "id": "2026-12-13-1",
@@ -36882,11 +36888,6 @@
   {
    "t": "2026-12-11T06:32:30",
    "soort": "info",
-   "tekst": "2026-12-11-1 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-11T06:32:30",
-   "soort": "info",
    "tekst": "2026-12-11-1 online op instagram: Lukas 1:37"
   },
   {
@@ -37178,6 +37179,11 @@
    "t": "2026-12-13T07:45:57",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-13T12:16:04",
+   "soort": "info",
+   "tekst": "2026-12-13-2 online op facebook: Efeze 3:17-18"
   }
  ],
  "recente_fouten": [],
@@ -37356,9 +37362,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-13T06:32",
+   "ok": "2026-12-13T12:16",
    "laatst_ok": true,
-   "detail": "Jesaja 49:15 geplaatst"
+   "detail": "Efeze 3:17-18 geplaatst"
   },
   "statistieken": {
    "ok": "2026-12-12T20:37",
