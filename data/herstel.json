@@ -76,5 +76,17 @@
   "probleem": "2026-12-01-4: beeld staat nog niet online",
   "actie": "wacht een kwartier en probeert het dan opnieuw",
   "ok": true
+ },
+ {
+  "t": "2026-12-14T06:30",
+  "probleem": "2026-12-14-1 op instagram mislukt (500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_)",
+  "actie": "poging 1 van 3; probeert het over een kwartier opnieuw",
+  "ok": true
+ },
+ {
+  "t": "2026-12-14T06:31",
+  "probleem": "2026-12-14-1 op facebook mislukt (422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch med)",
+  "actie": "poging 2 van 3; probeert het over een kwartier opnieuw",
+  "ok": true
  }
 ]
