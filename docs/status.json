@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:02:11",
+ "updated": "2026-12-14T11:17:21",
  "agents": {
   "verskiezer": {
    "t": "2026-12-14T04:52:56",
@@ -17,9 +17,9 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-14T06:45:51",
-   "task": "Post op facebook mislukt",
-   "state": "error"
+   "t": "2026-12-14T11:17:21",
+   "task": "Postte Zacharia 9:9 op facebook",
+   "state": "done"
   },
   "controller": {
    "t": "2026-12-13T21:04:46",
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 0,
-  "posts_total": 181,
+  "posts_today": 1,
+  "posts_total": 182,
   "reach_7d": 2261,
   "best_time": "20:30",
-  "next_post": "2026-12-14T06:30:00"
+  "next_post": "2026-12-14T12:15:00"
  },
  "learned": "De meelees-reel met sterke opening (eerst het kernwoord groot) bleef ook deze week achter: 52 tegen 117 gemiddeld bereik (6 tegen 18 reels). Over alle weken is het verschil kleiner en nog niet zeker; hij blijft een gewone test.",
  "platforms": {
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "11:17",
+   "msg": "2026-12-14-1 online op facebook: Zacharia 9:9"
+  },
+  {
+   "t": "11:17",
+   "msg": "2026-12-14-1 online op instagram: Zacharia 9:9"
+  },
+  {
+   "t": "11:17",
+   "msg": "2026-12-14-1 ook als story geplaatst"
+  },
   {
    "t": "11:02",
    "msg": "Weekanalyse 14 dec: 35 posts (7 t/m 13 dec), Instagram-bereik 2961 (week ervoor 2539, +17%), volgers van 18 na"
@@ -91,30 +103,18 @@
   {
    "t": "22:03",
    "msg": "2026-12-13-3 online op instagram: Galaten 5:13"
-  },
-  {
-   "t": "22:03",
-   "msg": "2026-12-13-3 ook als story geplaatst"
-  },
-  {
-   "t": "22:02",
-   "msg": "2026-12-13-5 online op facebook: Efeze 4:2"
-  },
-  {
-   "t": "21:45",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "lampen": [
   {
    "naam": "Instagram",
-   "kleur": "rood",
-   "tekst": "mislukt"
+   "kleur": "groen",
+   "tekst": "ok"
   },
   {
    "naam": "Facebook",
-   "kleur": "rood",
-   "tekst": "mislukt"
+   "kleur": "groen",
+   "tekst": "ok"
   },
   {
    "naam": "Dagelijkse taak",

@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-14T11:02",
+ "gegenereerd": "2026-12-14T11:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2152,7 +2152,7 @@
    "ref": "Zacharia 9:9",
    "tekst": "Verheug u zeer, gij dochter Sions! juich, gij dochter Jeruzalems! Ziet, uw Koning zal u komen, rechtvaardig, en Hij is een Heiland; arm, en rijdende op een ezel, en op een veulen, een jong der ezelinnen.",
    "hook": "Advent, dag 16. Goedemorgen. Een vers voor het begin van je dag.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "dankbaarheid",
@@ -2199,8 +2199,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-14-1.mp4"
    ],
    "thumb": "thumbs/2026-12-14-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg7N6u5vZG1/",
+    "facebook": "https://www.facebook.com/1167566112339263"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2231,11 +2237,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-14T11:17+01:00",
+    "facebook": "2026-12-14T11:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-14T11:17+01:00"
   },
   {
    "id": "2026-12-13-5",
@@ -38139,21 +38148,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-12T12:15:50",
-   "soort": "info",
-   "tekst": "2026-12-12-1 online op facebook: Jesaja 25:9"
-  },
-  {
-   "t": "2026-12-12T12:16:58",
-   "soort": "info",
-   "tekst": "2026-12-12-5 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-12T12:16:58",
-   "soort": "info",
-   "tekst": "2026-12-12-5 online op instagram: Jesaja 49:13"
-  },
-  {
    "t": "2026-12-12T12:17:08",
    "soort": "info",
    "tekst": "2026-12-12-3 online op facebook: 1 Petrus 2:10"
@@ -38443,6 +38437,21 @@
    "t": "2026-12-14T11:02:11",
    "soort": "info",
    "tekst": "Weekanalyse 14 dec: 35 posts (7 t/m 13 dec), Instagram-bereik 2961 (week ervoor 2539, +17%), volgers van 18 naar 33. Experiment 'stijl' zonder bewezen winnaar (schaduw groen 108 gemiddeld bij 9 reels, post-it 94 bij 6); nu experiment 'reelstijl' (t/m 19 dec). Beste post: Jesaja 40:31 (bereik 234). 80 kandidaatverzen gekeurd: 27 goed, 53 af."
+  },
+  {
+   "t": "2026-12-14T11:17:13",
+   "soort": "info",
+   "tekst": "2026-12-14-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-14T11:17:13",
+   "soort": "info",
+   "tekst": "2026-12-14-1 online op instagram: Zacharia 9:9"
+  },
+  {
+   "t": "2026-12-14T11:17:21",
+   "soort": "info",
+   "tekst": "2026-12-14-1 online op facebook: Zacharia 9:9"
   }
  ],
  "recente_fouten": [
@@ -38598,9 +38607,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-13T22:03",
-   "laatst_ok": false,
-   "detail": "500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A_GlBNNc4x8D3CDSetiZI2y\"}}",
+   "ok": "2026-12-14T11:17",
+   "laatst_ok": true,
+   "detail": "Zacharia 9:9 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -38627,15 +38636,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-14T10:01",
+   "ok": "2026-12-14T11:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-13T22:02",
-   "laatst_ok": false,
-   "detail": "422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 403 Restricted by robots.txt\"}",
+   "ok": "2026-12-14T11:17",
+   "laatst_ok": true,
+   "detail": "Zacharia 9:9 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -38910,7 +38919,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
+   "posts": 31,
    "reach": 2515,
    "views": 2942,
    "likes": 38,
@@ -44258,8 +44267,8 @@
      },
      {
       "optie": "markeren",
-      "online": 3,
-      "gepland": 9,
+      "online": 4,
+      "gepland": 8,
       "n": 68,
       "gem": 1.71,
       "oordeel": "waarschijnlijk beter"
@@ -44326,19 +44335,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-14-1",
-    "ref": "Zacharia 9:9",
-    "datum": "2026-12-14",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-14-4",
     "ref": "Psalm 103:11",
