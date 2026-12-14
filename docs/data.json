@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-14T13:15",
+ "gegenereerd": "2026-12-14T13:31",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1886,7 +1886,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "facebook": {}
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "facebook": "2026-12-14T12:17+01:00"
@@ -2006,7 +2016,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "instagram": {}
+    "instagram": {
+     "1u": {
+      "views": 6,
+      "reach": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "instagram": "2026-12-14T12:17+01:00"
@@ -38256,11 +38276,6 @@
   {
    "t": "2026-12-12T17:47:31",
    "soort": "info",
-   "tekst": "2026-12-12-4 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-12T17:47:31",
-   "soort": "info",
    "tekst": "2026-12-12-4 online op instagram: 1 Johannes 4:19"
   },
   {
@@ -38556,6 +38571,11 @@
   },
   {
    "t": "2026-12-14T12:31:01",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-14T13:31:02",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
