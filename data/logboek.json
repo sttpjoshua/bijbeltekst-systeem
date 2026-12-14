@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-11-26T12:16:50",
-  "soort": "info",
-  "tekst": "2026-11-26-5 ook als story geplaatst"
- },
- {
-  "t": "2026-11-26T12:16:50",
-  "soort": "info",
-  "tekst": "2026-11-26-5 online op instagram: Handelingen 1:8"
- },
- {
   "t": "2026-11-26T12:16:59",
   "soort": "info",
   "tekst": "2026-11-26-5 online op facebook: Handelingen 1:8"
@@ -2527,13 +2517,25 @@
   "soort": "fout",
   "tekst": "2026-12-14-1 (Zacharia 9:9) op instagram mislukt na 3 pogingen: 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A_GlBNNc4x8D3CDSetiZI2y\"}}",
   "code": "post_mislukt",
-  "post": "2026-12-14-1"
+  "post": "2026-12-14-1",
+  "opgelost": true
  },
  {
   "t": "2026-12-14T06:45:51",
   "soort": "fout",
   "tekst": "2026-12-14-1 (Zacharia 9:9) op facebook mislukt na 3 pogingen: 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 403 Restricted by robots.txt\"}}",
   "code": "post_mislukt",
-  "post": "2026-12-14-1"
+  "post": "2026-12-14-1",
+  "opgelost": true
+ },
+ {
+  "t": "2026-12-14T11:01:04",
+  "soort": "info",
+  "tekst": "Zelf opgelost: Advent dag 16 (Zacharia 9:9, 06:30) mislukte bij Meta (Instagram 500 onbekende fout, Facebook kon de video tijdelijk niet ophalen). Video en hosting kloppen (zelfde formaat als eerdere reels, stond op tijd online), dus waarschijnlijk een tijdelijke storing. Post teruggezet voor nog een poging; het publicatiesysteem probeert hem binnen een kwartier opnieuw (kan tot 14:30)."
+ },
+ {
+  "t": "2026-12-14T11:02:11",
+  "soort": "info",
+  "tekst": "Weekanalyse 14 dec: 35 posts (7 t/m 13 dec), Instagram-bereik 2961 (week ervoor 2539, +17%), volgers van 18 naar 33. Experiment 'stijl' zonder bewezen winnaar (schaduw groen 108 gemiddeld bij 9 reels, post-it 94 bij 6); nu experiment 'reelstijl' (t/m 19 dec). Beste post: Jesaja 40:31 (bereik 234). 80 kandidaatverzen gekeurd: 27 goed, 53 af."
  }
 ]

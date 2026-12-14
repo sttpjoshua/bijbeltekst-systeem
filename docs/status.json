@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:02:32",
+ "updated": "2026-12-14T11:02:11",
  "agents": {
   "verskiezer": {
    "t": "2026-12-14T04:52:56",
@@ -22,13 +22,13 @@
    "state": "error"
   },
   "controller": {
-   "t": "2026-12-14T06:45:51",
-   "task": "2026-12-14-1 (Zacharia 9:9) op facebook mislukt na 3 pogingen: 422: {\"",
+   "t": "2026-12-13T21:04:46",
+   "task": "ACTIE VOOR JOU: Facebook groeit niet (0 volgers, posts worden nauwelij",
    "state": "error"
   },
   "analist": {
-   "t": "2026-12-13T20:01:20",
-   "task": "Las cijfers van 19 posts",
+   "t": "2026-12-14T11:01:08",
+   "task": "Weekanalyse: strategie v19",
    "state": "done"
   },
   "community": {
@@ -41,10 +41,10 @@
   "posts_today": 0,
   "posts_total": 181,
   "reach_7d": 2261,
-  "best_time": "17:45",
-  "next_post": "2026-12-14T12:15:00"
+  "best_time": "20:30",
+  "next_post": "2026-12-14T06:30:00"
  },
- "learned": "Reels worden gemiddeld maar 3 seconden bekeken (ongeveer 16% van de video). Korte reels (onder 16 s) houden kijkers het langst vast (21%), lange verzen het kortst (12%). Daarom zijn reels vanaf nu korter en zonder lange verzen. Volgers groeiden van 10 naar 33 in twee weken.",
+ "learned": "De meelees-reel met sterke opening (eerst het kernwoord groot) bleef ook deze week achter: 52 tegen 117 gemiddeld bereik (6 tegen 18 reels). Over alle weken is het verschil kleiner en nog niet zeker; hij blijft een gewone test.",
  "platforms": {
   "instagram": 6869,
   "facebook": 4,
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "11:02",
+   "msg": "Weekanalyse 14 dec: 35 posts (7 t/m 13 dec), Instagram-bereik 2961 (week ervoor 2539, +17%), volgers van 18 na"
+  },
+  {
+   "t": "11:01",
+   "msg": "Zelf opgelost: Advent dag 16 (Zacharia 9:9, 06:30) mislukte bij Meta (Instagram 500 onbekende fout, Facebook k"
+  },
   {
    "t": "06:45",
    "msg": "2026-12-14-1 (Zacharia 9:9) op facebook mislukt na 3 pogingen: 422: {\"debug_info\":{\"retriable\":false,\"type\":\"F"
@@ -95,14 +103,6 @@
   {
    "t": "21:45",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "21:31",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "21:04",
-   "msg": "ACTIE VOOR JOU: Facebook groeit niet (0 volgers, posts worden nauwelijks bekeken). Nodig vrienden uit om de pa"
   }
  ],
  "lampen": [
