@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-14T12:17",
+ "gegenereerd": "2026-12-14T12:31",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2219,8 +2219,37 @@
     "instagram": "https://www.instagram.com/reel/Dg7N6u5vZG1/",
     "facebook": "https://www.facebook.com/1167566112339263"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 9,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 9,
+     "reach": 5,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2248,7 +2277,30 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 9,
+      "reach": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-14T11:17+01:00",
     "facebook": "2026-12-14T11:17+01:00"
@@ -38160,11 +38212,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-12T14:34:15",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 13 en 14 dec gecontroleerd (zelfstandig gemaakt), 4 reserveverzen voor 14 dec ingevuld"
-  },
-  {
    "t": "2026-12-12T17:47:31",
    "soort": "info",
    "tekst": "2026-12-12-4 ook als story geplaatst"
@@ -38464,6 +38511,11 @@
    "t": "2026-12-14T12:17:11",
    "soort": "info",
    "tekst": "2026-12-14-5 online op facebook: Psalm 118:5"
+  },
+  {
+   "t": "2026-12-14T12:31:01",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [
@@ -38932,8 +38984,8 @@
  "weken": {
   "deze": {
    "posts": 31,
-   "reach": 2515,
-   "views": 2942,
+   "reach": 2520,
+   "views": 2951,
    "likes": 38,
    "comments": 0,
    "saves": 10,
