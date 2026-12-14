@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-14T20:15",
+ "gegenereerd": "2026-12-14T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2090,7 +2090,7 @@
    "ref": "1 Korinthe 16:14",
    "tekst": "Dat al uw dingen in de liefde geschieden.",
    "hook": "Hoeveel van wat jij doet, doe je met liefde?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "liefde",
@@ -2139,8 +2139,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-14-3.mp4"
    ],
    "thumb": "thumbs/2026-12-14-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg8NcdDv5j0/",
+    "facebook": "https://www.facebook.com/1583496063616880"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2171,11 +2177,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-14T20:32+01:00",
+    "facebook": "2026-12-14T20:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-14T20:32+01:00"
   },
   {
    "id": "2026-12-14-2",
@@ -2183,7 +2192,7 @@
    "ref": "1 Korinthe 13:4",
    "tekst": "De liefde is lankmoedig, zij is goedertieren; de liefde is niet afgunstig; de liefde handelt niet lichtvaardiglijk, zij is niet opgeblazen.",
    "hook": "Met wie heb jij vandaag geduld nodig?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "liefde",
@@ -2231,10 +2240,12 @@
    ],
    "thumb": "thumbs/2026-12-14-2.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/Dg8DVv1BwlD/"
+    "instagram": "https://www.instagram.com/reel/Dg8DVv1BwlD/",
+    "facebook": "https://www.facebook.com/1121129657645104"
    },
    "totaal": {
     "views": 12,
@@ -2298,7 +2309,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-14T19:04+01:00"
+    "instagram": "2026-12-14T19:04+01:00",
+    "facebook": "2026-12-14T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -38359,26 +38371,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-13T05:42:36",
-   "soort": "info",
-   "tekst": "Experiment deze week: reelstijl"
-  },
-  {
-   "t": "2026-12-13T05:44:18",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-15 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-13T06:32:22",
-   "soort": "info",
-   "tekst": "2026-12-13-4 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-13T06:32:22",
-   "soort": "info",
-   "tekst": "2026-12-13-4 online op instagram: Jesaja 40:31"
-  },
-  {
    "t": "2026-12-13T06:32:30",
    "soort": "info",
    "tekst": "2026-12-13-1 online op facebook: Jesaja 49:15"
@@ -38663,6 +38655,26 @@
    "t": "2026-12-14T20:15:50",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-14T20:31:09",
+   "soort": "info",
+   "tekst": "2026-12-14-2 online op facebook: 1 Korinthe 13:4"
+  },
+  {
+   "t": "2026-12-14T20:32:21",
+   "soort": "info",
+   "tekst": "2026-12-14-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-14T20:32:21",
+   "soort": "info",
+   "tekst": "2026-12-14-3 online op instagram: 1 Korinthe 16:14"
+  },
+  {
+   "t": "2026-12-14T20:32:27",
+   "soort": "info",
+   "tekst": "2026-12-14-3 online op facebook: 1 Korinthe 16:14"
   }
  ],
  "recente_fouten": [
@@ -38818,9 +38830,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-14T19:04",
+   "ok": "2026-12-14T20:32",
    "laatst_ok": true,
-   "detail": "1 Korinthe 13:4 geplaatst",
+   "detail": "1 Korinthe 16:14 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -38853,9 +38865,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-14T19:02",
+   "ok": "2026-12-14T20:32",
    "laatst_ok": true,
-   "detail": "Psalm 103:11 geplaatst",
+   "detail": "1 Korinthe 16:14 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -39130,9 +39142,9 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
-   "reach": 2817,
-   "views": 3219,
+   "posts": 35,
+   "reach": 2824,
+   "views": 3231,
    "likes": 39,
    "comments": 0,
    "saves": 11,
@@ -44478,8 +44490,8 @@
      },
      {
       "optie": "markeren",
-      "online": 5,
-      "gepland": 7,
+      "online": 7,
+      "gepland": 5,
       "n": 68,
       "gem": 1.71,
       "oordeel": "waarschijnlijk beter"
@@ -44546,19 +44558,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-14-3",
-    "ref": "1 Korinthe 16:14",
-    "datum": "2026-12-14",
-    "tijdslot": "20:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-15-1",
     "ref": "Johannes 1:9",
