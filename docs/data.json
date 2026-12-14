@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-14T06:31",
+ "gegenereerd": "2026-12-14T06:45",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2160,7 +2160,7 @@
    "ref": "Zacharia 9:9",
    "tekst": "Verheug u zeer, gij dochter Sions! juich, gij dochter Jeruzalems! Ziet, uw Koning zal u komen, rechtvaardig, en Hij is een Heiland; arm, en rijdende op een ezel, en op een veulen, een jong der ezelinnen.",
    "hook": "Advent, dag 16. Goedemorgen. Een vers voor het begin van je dag.",
-   "status": "gerenderd",
+   "status": "fout",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "dankbaarheid",
@@ -38030,16 +38030,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-12T06:32:23",
-   "soort": "info",
-   "tekst": "2026-12-12-1 online op instagram: Jesaja 25:9"
-  },
-  {
-   "t": "2026-12-12T06:32:37",
-   "soort": "info",
-   "tekst": "2026-12-12-4 online op facebook: 1 Johannes 4:19"
-  },
-  {
    "t": "2026-12-12T07:00:16",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-14 (teksten uit de tekstbank)."
@@ -38328,6 +38318,20 @@
    "t": "2026-12-14T06:31:06",
    "soort": "info",
    "tekst": "Zelfherstel: 2026-12-14-1 op facebook mislukt (422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch med) → poging 2 van 3; probeert het over een kwartier opnieuw"
+  },
+  {
+   "t": "2026-12-14T06:45:45",
+   "soort": "fout",
+   "tekst": "2026-12-14-1 (Zacharia 9:9) op instagram mislukt na 3 pogingen: 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A_GlBNNc4x8D3CDSetiZI2y\"}}",
+   "code": "post_mislukt",
+   "post": "2026-12-14-1"
+  },
+  {
+   "t": "2026-12-14T06:45:51",
+   "soort": "fout",
+   "tekst": "2026-12-14-1 (Zacharia 9:9) op facebook mislukt na 3 pogingen: 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 403 Restricted by robots.txt\"}}",
+   "code": "post_mislukt",
+   "post": "2026-12-14-1"
   }
  ],
  "recente_fouten": [
@@ -38340,6 +38344,20 @@
    "t": "2026-12-13T21:04:46",
    "soort": "fout",
    "tekst": "ACTIE VOOR JOU: Facebook groeit niet (0 volgers, posts worden nauwelijks bekeken). Nodig vrienden uit om de pagina Bibleversenl te volgen (op de pagina: Uitnodigen) en zet de pagina in je Instagram-bio of profiel als je daar ook bereik wilt. Het systeem controleert vanaf nu elke dag of de pagina gepubliceerd is."
+  },
+  {
+   "t": "2026-12-14T06:45:45",
+   "soort": "fout",
+   "tekst": "2026-12-14-1 (Zacharia 9:9) op instagram mislukt na 3 pogingen: 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A_GlBNNc4x8D3CDSetiZI2y\"}}",
+   "code": "post_mislukt",
+   "post": "2026-12-14-1"
+  },
+  {
+   "t": "2026-12-14T06:45:51",
+   "soort": "fout",
+   "tekst": "2026-12-14-1 (Zacharia 9:9) op facebook mislukt na 3 pogingen: 422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 403 Restricted by robots.txt\"}}",
+   "code": "post_mislukt",
+   "post": "2026-12-14-1"
   }
  ],
  "versen_totaal": 300,
@@ -38484,8 +38502,9 @@
  "gezondheid": {
   "instagram": {
    "ok": "2026-12-13T22:03",
-   "laatst_ok": true,
-   "detail": "Galaten 5:13 geplaatst"
+   "laatst_ok": false,
+   "detail": "500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A_GlBNNc4x8D3CDSetiZI2y\"}}",
+   "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
    "ok": "2026-12-13T20:02",
@@ -38518,8 +38537,9 @@
   },
   "facebook": {
    "ok": "2026-12-13T22:02",
-   "laatst_ok": true,
-   "detail": "Efeze 4:2 geplaatst"
+   "laatst_ok": false,
+   "detail": "422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 403 Restricted by robots.txt\"}",
+   "fout": "2026-12-14T06:45"
   },
   "statistieken": {
    "ok": "2026-12-13T20:02",
