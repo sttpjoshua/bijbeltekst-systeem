@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-15T07:30",
+ "gegenereerd": "2026-12-15T07:45",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1744,8 +1744,27 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/Dg9SHruMFUo/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 11,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 11,
+     "reach": 2,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -1773,7 +1792,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 11,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-15T06:32+01:00"
    },
@@ -38795,11 +38826,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-13T20:01:20",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 19 posts"
-  },
-  {
    "t": "2026-12-13T20:02:59",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
@@ -39099,6 +39125,11 @@
    "t": "2026-12-15T06:32:24",
    "soort": "info",
    "tekst": "2026-12-15-1 online op instagram: Johannes 1:9"
+  },
+  {
+   "t": "2026-12-15T07:45:50",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
