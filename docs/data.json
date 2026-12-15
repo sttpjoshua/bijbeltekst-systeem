@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-15T12:01",
+ "gegenereerd": "2026-12-15T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1925,8 +1925,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-15-4.mp4"
    ],
    "thumb": "thumbs/2026-12-15-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg95pBghVn6/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1957,11 +1961,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-15T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-15T12:17+01:00"
   },
   {
    "id": "2026-12-15-3",
@@ -2153,7 +2159,7 @@
    "ref": "Johannes 1:9",
    "tekst": "Dit was het waarachtige Licht, Hetwelk verlicht een iegelijk mens, komende in de wereld.",
    "hook": "Advent, dag 17. Vandaag is een nieuwe kans. Lees dit eerst.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "papier_blauw",
     "thema": "hoop",
@@ -2203,10 +2209,12 @@
    ],
    "thumb": "thumbs/2026-12-15-1.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/Dg9SHruMFUo/"
+    "instagram": "https://www.instagram.com/reel/Dg9SHruMFUo/",
+    "facebook": "https://www.facebook.com/1172578678826183"
    },
    "totaal": {
     "views": 27,
@@ -2270,7 +2278,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-15T06:32+01:00"
+    "instagram": "2026-12-15T06:32+01:00",
+    "facebook": "2026-12-15T12:16+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -39290,21 +39299,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-13T20:08:06",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-13T20:30:55",
-   "soort": "info",
-   "tekst": "2026-12-13-4 online op facebook: Jesaja 40:31"
-  },
-  {
-   "t": "2026-12-13T20:33:34",
-   "soort": "info",
-   "tekst": "2026-12-13-1 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-13T20:33:34",
    "soort": "info",
    "tekst": "2026-12-13-1 online op instagram: Jesaja 49:15"
@@ -39594,6 +39588,21 @@
    "t": "2026-12-15T09:05:09",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-17 (teksten uit de tekstbank)."
+  },
+  {
+   "t": "2026-12-15T12:16:05",
+   "soort": "info",
+   "tekst": "2026-12-15-1 online op facebook: Johannes 1:9"
+  },
+  {
+   "t": "2026-12-15T12:17:46",
+   "soort": "info",
+   "tekst": "2026-12-15-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-15T12:17:46",
+   "soort": "info",
+   "tekst": "2026-12-15-4 online op instagram: Filippenzen 4:4"
   }
  ],
  "recente_fouten": [
@@ -39749,9 +39758,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-15T06:32",
+   "ok": "2026-12-15T12:17",
    "laatst_ok": true,
-   "detail": "Johannes 1:9 geplaatst",
+   "detail": "Filippenzen 4:4 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -39784,9 +39793,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-14T20:32",
+   "ok": "2026-12-15T12:16",
    "laatst_ok": true,
-   "detail": "1 Korinthe 16:14 geplaatst",
+   "detail": "Johannes 1:9 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -40072,9 +40081,9 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
-   "reach": 2901,
-   "views": 3299,
+   "posts": 31,
+   "reach": 2925,
+   "views": 3326,
    "likes": 45,
    "comments": 0,
    "saves": 14,
@@ -45420,8 +45429,8 @@
      },
      {
       "optie": "markeren",
-      "online": 7,
-      "gepland": 6,
+      "online": 8,
+      "gepland": 5,
       "n": 70,
       "gem": 1.73,
       "oordeel": "waarschijnlijk beter"
