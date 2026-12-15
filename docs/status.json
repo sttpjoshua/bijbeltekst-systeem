@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:32:11",
+ "updated": "2026-12-15T22:02:14",
  "agents": {
   "verskiezer": {
    "t": "2026-12-15T09:03:28",
@@ -22,9 +22,9 @@
    "state": "done"
   },
   "controller": {
-   "t": "2026-12-13T21:04:46",
-   "task": "ACTIE VOOR JOU: Facebook groeit niet (0 volgers, posts worden nauwelij",
-   "state": "error"
+   "t": "2026-12-15T09:05:09",
+   "task": "Posts klaargezet uit de tekstbank",
+   "state": "done"
   },
   "analist": {
    "t": "2026-12-14T21:50:32",
@@ -56,6 +56,10 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "21:45",
+   "msg": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
   {
    "t": "20:32",
    "msg": "2026-12-15-5 online op facebook: 1 Johannes 3:1"
@@ -99,10 +103,6 @@
   {
    "t": "17:47",
    "msg": "2026-12-15-3 online op instagram: Psalm 9:3"
-  },
-  {
-   "t": "17:47",
-   "msg": "2026-12-15-3 ook als story geplaatst"
   }
  ],
  "lampen": [
