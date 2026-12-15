@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-15T20:15",
+ "gegenereerd": "2026-12-15T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1785,7 +1785,7 @@
    "ref": "1 Johannes 3:1",
    "tekst": "Ziet, hoe grote liefde ons de Vader gegeven heeft, namelijk dat wij kinderen Gods genaamd zouden worden. Daarom kent ons de wereld niet, omdat zij Hem niet kent.",
    "hook": "Weet jij dat je Gods kind bent?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "liefde",
@@ -1832,8 +1832,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-15-5.mp4"
    ],
    "thumb": "thumbs/2026-12-15-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg-yOZLhTnU/",
+    "facebook": "https://www.facebook.com/1192334583138965"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1864,11 +1870,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-15T20:32+01:00",
+    "facebook": "2026-12-15T20:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-15T20:32+01:00"
   },
   {
    "id": "2026-12-15-4",
@@ -2183,7 +2192,7 @@
    "ref": "Openbaring 21:5",
    "tekst": "En Die op den troon zat, zeide: Ziet, Ik maak alle dingen nieuw. En Hij zeide tot mij: Schrijf, want deze woorden zijn waarachtig en getrouw.",
    "hook": "Wat zou jij graag opnieuw willen beginnen?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "hoop",
@@ -2232,10 +2241,12 @@
    ],
    "thumb": "thumbs/2026-12-15-2.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/Dg-oLqbiLDk/"
+    "instagram": "https://www.instagram.com/reel/Dg-oLqbiLDk/",
+    "facebook": "https://www.facebook.com/2260220094856873"
    },
    "totaal": {
     "views": 14,
@@ -2299,7 +2310,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-15T19:04+01:00"
+    "instagram": "2026-12-15T19:04+01:00",
+    "facebook": "2026-12-15T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -39473,26 +39485,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-13T23:15:48",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-14T04:54:13",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-16 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-14T06:30:55",
-   "soort": "info",
-   "tekst": "Zelfherstel: 2026-12-14-1 op instagram mislukt (500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_) → poging 1 van 3; probeert het over een kwartier opnieuw"
-  },
-  {
-   "t": "2026-12-14T06:31:06",
-   "soort": "info",
-   "tekst": "Zelfherstel: 2026-12-14-1 op facebook mislukt (422: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch med) → poging 2 van 3; probeert het over een kwartier opnieuw"
-  },
-  {
    "t": "2026-12-14T06:45:45",
    "soort": "fout",
    "tekst": "2026-12-14-1 (Zacharia 9:9) op instagram mislukt na 3 pogingen: 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A_GlBNNc4x8D3CDSetiZI2y\"}}",
@@ -39777,6 +39769,26 @@
    "t": "2026-12-15T20:15:44",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-15T20:31:02",
+   "soort": "info",
+   "tekst": "2026-12-15-2 online op facebook: Openbaring 21:5"
+  },
+  {
+   "t": "2026-12-15T20:32:01",
+   "soort": "info",
+   "tekst": "2026-12-15-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-15T20:32:01",
+   "soort": "info",
+   "tekst": "2026-12-15-5 online op instagram: 1 Johannes 3:1"
+  },
+  {
+   "t": "2026-12-15T20:32:11",
+   "soort": "info",
+   "tekst": "2026-12-15-5 online op facebook: 1 Johannes 3:1"
   }
  ],
  "recente_fouten": [
@@ -39932,9 +39944,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-15T19:04",
+   "ok": "2026-12-15T20:32",
    "laatst_ok": true,
-   "detail": "Openbaring 21:5 geplaatst",
+   "detail": "1 Johannes 3:1 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -39967,9 +39979,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-15T19:03",
+   "ok": "2026-12-15T20:32",
    "laatst_ok": true,
-   "detail": "Psalm 9:3 geplaatst",
+   "detail": "1 Johannes 3:1 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -40255,10 +40267,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
-   "reach": 3148,
-   "views": 3596,
-   "likes": 51,
+   "posts": 35,
+   "reach": 3155,
+   "views": 3610,
+   "likes": 52,
    "comments": 0,
    "saves": 14,
    "shares": 4
@@ -45595,16 +45607,16 @@
      },
      {
       "optie": "situatie",
-      "online": 5,
-      "gepland": 7,
+      "online": 6,
+      "gepland": 6,
       "n": 44,
       "gem": 1.52,
       "oordeel": "waarschijnlijk beter"
      },
      {
       "optie": "markeren",
-      "online": 8,
-      "gepland": 5,
+      "online": 9,
+      "gepland": 4,
       "n": 70,
       "gem": 1.73,
       "oordeel": "waarschijnlijk beter"
