@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-15T18:30",
+ "gegenereerd": "2026-12-15T18:45",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1952,6 +1952,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-15T16:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -1990,6 +2000,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -39360,11 +39381,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-13T21:04:46",
-   "soort": "fout",
-   "tekst": "ACTIE VOOR JOU: Facebook groeit niet (0 volgers, posts worden nauwelijks bekeken). Nodig vrienden uit om de pagina Bibleversenl te volgen (op de pagina: Uitnodigen) en zet de pagina in je Instagram-bio of profiel als je daar ook bereik wilt. Het systeem controleert vanaf nu elke dag of de pagina gepubliceerd is."
-  },
-  {
    "t": "2026-12-13T21:31:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -39664,6 +39680,11 @@
    "t": "2026-12-15T17:47:08",
    "soort": "info",
    "tekst": "2026-12-15-3 online op instagram: Psalm 9:3"
+  },
+  {
+   "t": "2026-12-15T18:45:42",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [
