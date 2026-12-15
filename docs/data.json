@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-15T17:30",
+ "gegenereerd": "2026-12-15T17:47",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1876,7 +1876,7 @@
    "ref": "Filippenzen 4:4",
    "tekst": "Verblijdt u in den Heere te allen tijd; wederom zeg ik: Verblijdt u.",
    "hook": "Waar word jij blij van?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "dankbaarheid",
@@ -1926,10 +1926,12 @@
    ],
    "thumb": "thumbs/2026-12-15-4.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/Dg95pBghVn6/"
+    "instagram": "https://www.instagram.com/reel/Dg95pBghVn6/",
+    "facebook": "https://www.facebook.com/2579751559180298"
    },
    "totaal": {
     "views": 41,
@@ -1993,7 +1995,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-15T12:17+01:00"
+    "instagram": "2026-12-15T12:17+01:00",
+    "facebook": "2026-12-15T17:45+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2054,8 +2057,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-15-3.mp4"
    ],
    "thumb": "thumbs/2026-12-15-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg-fVFaACfw/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2086,11 +2093,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-15T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-15T17:47+01:00"
   },
   {
    "id": "2026-12-15-2",
@@ -39351,21 +39360,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-13T20:33:42",
-   "soort": "info",
-   "tekst": "2026-12-13-3 online op facebook: Galaten 5:13"
-  },
-  {
-   "t": "2026-12-13T21:04:46",
-   "soort": "info",
-   "tekst": "Groei (Joshua akkoord): alleen nog reels, reels korter (geen lange verzen meer, vlotter tempo), tijdslot 22:00 geschrapt, hashtags vast op mix en vraag onderaan vast aan. Nieuw: geschatte nieuwe volgers per post (kolom Volgers), betere Facebook-meting en YouTube Shorts klaar. De posts van 22:00 op 14 en 15 dec staan nu om 12:15; 7 meelees-reels voor 14 en 15 dec zijn korter opnieuw gemaakt."
-  },
-  {
-   "t": "2026-12-13T21:04:46",
-   "soort": "fout",
-   "tekst": "ACTIE VOOR JOU: YouTube Shorts aanzetten (dezelfde reels, extra bereik). 1) Maak een YouTube-kanaal Bibleverse. 2) In Google Cloud Console: nieuw project, zet 'YouTube Data API v3' aan, maak een OAuth-toestemmingsscherm (extern) en een OAuth-client van het type Desktop-app. 3) Draai op je Mac: python3 tools/youtube_sleutel.py CLIENT_ID CLIENT_SECRET en zet de drie regels die het toont als geheimen in GitHub (Settings, Secrets and variables, Actions). 4) Zet YouTube aan in het dashboard bij Bediening, Platformen. 5) Vraag bij Google de audit aan (YouTube API Services Audit and Quota Extension Form); tot die keuring komen Shorts op privé."
-  },
-  {
    "t": "2026-12-13T21:04:46",
    "soort": "fout",
    "tekst": "ACTIE VOOR JOU: Facebook groeit niet (0 volgers, posts worden nauwelijks bekeken). Nodig vrienden uit om de pagina Bibleversenl te volgen (op de pagina: Uitnodigen) en zet de pagina in je Instagram-bio of profiel als je daar ook bereik wilt. Het systeem controleert vanaf nu elke dag of de pagina gepubliceerd is."
@@ -39655,6 +39649,21 @@
    "t": "2026-12-15T13:31:05",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-15T17:45:55",
+   "soort": "info",
+   "tekst": "2026-12-15-4 online op facebook: Filippenzen 4:4"
+  },
+  {
+   "t": "2026-12-15T17:47:08",
+   "soort": "info",
+   "tekst": "2026-12-15-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-15T17:47:08",
+   "soort": "info",
+   "tekst": "2026-12-15-3 online op instagram: Psalm 9:3"
   }
  ],
  "recente_fouten": [
@@ -39810,9 +39819,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-15T12:17",
+   "ok": "2026-12-15T17:47",
    "laatst_ok": true,
-   "detail": "Filippenzen 4:4 geplaatst",
+   "detail": "Psalm 9:3 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -39845,9 +39854,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-15T12:16",
+   "ok": "2026-12-15T17:45",
    "laatst_ok": true,
-   "detail": "Johannes 1:9 geplaatst",
+   "detail": "Filippenzen 4:4 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -40133,10 +40142,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 31,
-   "reach": 3025,
-   "views": 3445,
-   "likes": 49,
+   "posts": 32,
+   "reach": 3060,
+   "views": 3486,
+   "likes": 50,
    "comments": 0,
    "saves": 14,
    "shares": 4
@@ -45473,8 +45482,8 @@
      },
      {
       "optie": "situatie",
-      "online": 3,
-      "gepland": 9,
+      "online": 4,
+      "gepland": 8,
       "n": 44,
       "gem": 1.52,
       "oordeel": "waarschijnlijk beter"
