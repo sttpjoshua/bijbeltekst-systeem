@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:02:46",
+ "updated": "2026-12-15T06:32:25",
  "agents": {
   "verskiezer": {
    "t": "2026-12-14T14:34:40",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-14T20:32:27",
-   "task": "Postte 1 Korinthe 16:14 op facebook",
+   "t": "2026-12-15T06:32:24",
+   "task": "Postte Johannes 1:9 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,9 +38,9 @@
   }
  },
  "stats": {
-  "posts_today": 5,
+  "posts_today": 0,
   "posts_total": 186,
-  "reach_7d": 3129,
+  "reach_7d": 2680,
   "best_time": "20:30",
   "next_post": "2026-12-15T06:30:00"
  },
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:32",
+   "msg": "2026-12-15-1 online op instagram: Johannes 1:9"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-15-1 ook als story geplaatst"
+  },
   {
    "t": "21:50",
    "msg": "Wekelijks leren: strategie bijgewerkt met de cijfers van afgelopen week"
@@ -95,14 +103,6 @@
   {
    "t": "20:32",
    "msg": "2026-12-14-3 online op facebook: 1 Korinthe 16:14"
-  },
-  {
-   "t": "20:32",
-   "msg": "2026-12-14-3 online op instagram: 1 Korinthe 16:14"
-  },
-  {
-   "t": "20:32",
-   "msg": "2026-12-14-3 ook als story geplaatst"
   }
  ],
  "lampen": [
@@ -123,8 +123,8 @@
   },
   {
    "naam": "Avondcontrole",
-   "kleur": "groen",
-   "tekst": "ok"
+   "kleur": "oranje",
+   "tekst": "te lang stil"
   },
   {
    "naam": "Statistieken",
@@ -146,7 +146,7 @@
   "ig": 36,
   "fb": 0,
   "totaal": 36,
-  "week": 13,
+  "week": 12,
   "reeks": [
    9,
    10,
