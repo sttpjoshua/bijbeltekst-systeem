@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-16T20:01",
+ "gegenereerd": "2026-12-16T20:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2255,9 +2255,9 @@
     "instagram": "https://www.instagram.com/reel/DhBNEZzzhO_/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 22,
+    "reach": 16,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -2273,6 +2273,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-16T19:01+01:00"
+    },
+    "instagram": {
+     "views": 22,
+     "reach": 16,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2311,6 +2321,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 22,
+      "reach": 16,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -40602,11 +40623,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-14T19:04:11",
-   "soort": "info",
-   "tekst": "2026-12-14-2 online op instagram: 1 Korinthe 13:4"
-  },
-  {
    "t": "2026-12-14T20:15:50",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -40900,6 +40916,11 @@
    "t": "2026-12-16T19:06:14",
    "soort": "info",
    "tekst": "2026-12-16-2 online op instagram: 1 Korinthe 3:16"
+  },
+  {
+   "t": "2026-12-16T20:15:47",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -41374,9 +41395,9 @@
  "weken": {
   "deze": {
    "posts": 33,
-   "reach": 3610,
-   "views": 4047,
-   "likes": 68,
+   "reach": 3626,
+   "views": 4069,
+   "likes": 70,
    "comments": 0,
    "saves": 14,
    "shares": 4
