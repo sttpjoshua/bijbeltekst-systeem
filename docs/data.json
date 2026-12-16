@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-16T17:30",
+ "gegenereerd": "2026-12-16T17:47",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1987,8 +1987,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-16-4.mp4"
    ],
    "thumb": "thumbs/2026-12-16-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhBEIsTqHz6/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2019,11 +2023,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-16T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-16T17:47+01:00"
   },
   {
    "id": "2026-12-16-3",
@@ -2209,8 +2215,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-16-2.mp4"
    ],
    "thumb": "thumbs/2026-12-16-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1719009873151678"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2241,11 +2251,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-16T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-16T17:47+01:00"
   },
   {
    "id": "2026-12-16-1",
@@ -40525,21 +40537,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-14T14:47:08",
-   "soort": "info",
-   "tekst": "Muziek alsnog toegevoegd aan 1 video('s)"
-  },
-  {
-   "t": "2026-12-14T17:47:00",
-   "soort": "info",
-   "tekst": "2026-12-14-5 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-14T17:47:00",
-   "soort": "info",
-   "tekst": "2026-12-14-5 online op instagram: Psalm 118:5"
-  },
-  {
    "t": "2026-12-14T19:02:45",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -40823,6 +40820,21 @@
    "t": "2026-12-16T16:21:41",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 14 posts"
+  },
+  {
+   "t": "2026-12-16T17:47:26",
+   "soort": "info",
+   "tekst": "2026-12-16-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-16T17:47:26",
+   "soort": "info",
+   "tekst": "2026-12-16-4 online op instagram: Klaagliederen 3:22"
+  },
+  {
+   "t": "2026-12-16T17:47:36",
+   "soort": "info",
+   "tekst": "2026-12-16-2 online op facebook: 1 Korinthe 3:16"
   }
  ],
  "recente_fouten": [],
@@ -40967,9 +40979,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-16T12:16",
+   "ok": "2026-12-16T17:47",
    "laatst_ok": true,
-   "detail": "Psalm 148:3 geplaatst",
+   "detail": "Klaagliederen 3:22 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -41002,9 +41014,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-16T12:15",
+   "ok": "2026-12-16T17:47",
    "laatst_ok": true,
-   "detail": "Jesaja 52:7 geplaatst",
+   "detail": "1 Korinthe 3:16 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -47261,19 +47273,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-16-2",
-    "ref": "1 Korinthe 3:16",
-    "datum": "2026-12-16",
-    "tijdslot": "19:00",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-17-3",
     "ref": "Psalm 146:5",
