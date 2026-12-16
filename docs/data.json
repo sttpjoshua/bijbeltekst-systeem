@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-16T12:01",
+ "gegenereerd": "2026-12-16T12:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1787,7 +1787,7 @@
    "ref": "Psalm 148:3",
    "tekst": "Looft Hem, zon en maan! Looft Hem, alle gij lichtende sterren!",
    "hook": "Wanneer keek jij voor het laatst naar de sterren?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "dankbaarheid",
@@ -1836,10 +1836,12 @@
    ],
    "thumb": "thumbs/2026-12-16-5.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/969949566049031"
+    "facebook": "https://www.facebook.com/969949566049031",
+    "instagram": "https://www.instagram.com/reel/DhAeWlTBqJ-/"
    },
    "totaal": {
     "views": 0,
@@ -1903,7 +1905,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-16T06:32+01:00"
+    "facebook": "2026-12-16T06:32+01:00",
+    "instagram": "2026-12-16T12:16+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2229,7 +2232,7 @@
    "ref": "Jesaja 52:7",
    "tekst": "Hoe liefelijk zijn op de bergen de voeten desgenen, die het goede boodschapt, die den vrede doet horen; desgenen, die goede boodschap brengt van het goede, die heil doet horen; desgenen, die tot Sion zegt: Uw God is Koning.",
    "hook": "Advent, dag 18. Goedemorgen. Dit vers voor onderweg.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "papier_blauw",
     "thema": "vrede_rust",
@@ -2279,10 +2282,12 @@
    ],
    "thumb": "thumbs/2026-12-16-1.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/Dg_22aWB2wc/"
+    "instagram": "https://www.instagram.com/reel/Dg_22aWB2wc/",
+    "facebook": "https://www.facebook.com/1653934952329880"
    },
    "totaal": {
     "views": 46,
@@ -2346,7 +2351,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-16T06:31+01:00"
+    "instagram": "2026-12-16T06:31+01:00",
+    "facebook": "2026-12-16T12:15+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -40343,21 +40349,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-14T12:17:01",
-   "soort": "info",
-   "tekst": "2026-12-14-4 online op instagram: Psalm 103:11"
-  },
-  {
-   "t": "2026-12-14T12:17:11",
-   "soort": "info",
-   "tekst": "2026-12-14-5 online op facebook: Psalm 118:5"
-  },
-  {
-   "t": "2026-12-14T12:31:01",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-12-14T13:31:02",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -40641,6 +40632,21 @@
    "t": "2026-12-16T07:45:44",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-16T12:15:52",
+   "soort": "info",
+   "tekst": "2026-12-16-1 online op facebook: Jesaja 52:7"
+  },
+  {
+   "t": "2026-12-16T12:16:58",
+   "soort": "info",
+   "tekst": "2026-12-16-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-16T12:16:58",
+   "soort": "info",
+   "tekst": "2026-12-16-5 online op instagram: Psalm 148:3"
   }
  ],
  "recente_fouten": [],
@@ -40785,9 +40791,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-16T06:31",
+   "ok": "2026-12-16T12:16",
    "laatst_ok": true,
-   "detail": "Jesaja 52:7 geplaatst",
+   "detail": "Psalm 148:3 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -40820,9 +40826,9 @@
    "fout": "2026-12-03T22:01"
   },
   "facebook": {
-   "ok": "2026-12-16T06:32",
+   "ok": "2026-12-16T12:15",
    "laatst_ok": true,
-   "detail": "Psalm 147:7 geplaatst",
+   "detail": "Jesaja 52:7 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -41114,9 +41120,9 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
-   "reach": 3453,
-   "views": 3870,
+   "posts": 32,
+   "reach": 3495,
+   "views": 3916,
    "likes": 63,
    "comments": 0,
    "saves": 14,
@@ -46462,8 +46468,8 @@
      },
      {
       "optie": "markeren",
-      "online": 9,
-      "gepland": 7,
+      "online": 11,
+      "gepland": 5,
       "n": 74,
       "gem": 1.73,
       "oordeel": "waarschijnlijk beter"
