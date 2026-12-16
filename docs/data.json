@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-16T20:15",
+ "gegenereerd": "2026-12-16T20:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1940,7 +1940,7 @@
    "ref": "Klaagliederen 3:22",
    "tekst": "Het zijn de goedertierenheden des HEEREN, dat wij niet vernield zijn, dat Zijn barmhartigheden geen einde hebben.",
    "hook": "Wat houdt jou overeind als het tegenzit?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "dankbaarheid",
@@ -1988,10 +1988,12 @@
    ],
    "thumb": "thumbs/2026-12-16-4.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhBEIsTqHz6/"
+    "instagram": "https://www.instagram.com/reel/DhBEIsTqHz6/",
+    "facebook": "https://www.facebook.com/1641421287257412"
    },
    "totaal": {
     "views": 27,
@@ -2055,7 +2057,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-16T17:47+01:00"
+    "instagram": "2026-12-16T17:47+01:00",
+    "facebook": "2026-12-16T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2068,7 +2071,7 @@
    "ref": "Psalm 147:7",
    "tekst": "Zingt den HEERE bij beurte met dankzegging; psalmzingt onzen God op de harp.",
    "hook": "Welk lied zing jij als je dankbaar bent?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "dankbaarheid",
@@ -2117,10 +2120,12 @@
    ],
    "thumb": "thumbs/2026-12-16-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/2448144982389896"
+    "facebook": "https://www.facebook.com/2448144982389896",
+    "instagram": "https://www.instagram.com/reel/DhBXBPosFr1/"
    },
    "totaal": {
     "views": 0,
@@ -2184,7 +2189,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-16T06:32+01:00"
+    "facebook": "2026-12-16T06:32+01:00",
+    "instagram": "2026-12-16T20:33+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -40623,21 +40629,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-14T20:15:50",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-14T20:31:09",
-   "soort": "info",
-   "tekst": "2026-12-14-2 online op facebook: 1 Korinthe 13:4"
-  },
-  {
-   "t": "2026-12-14T20:32:21",
-   "soort": "info",
-   "tekst": "2026-12-14-3 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-14T20:32:21",
    "soort": "info",
    "tekst": "2026-12-14-3 online op instagram: 1 Korinthe 16:14"
@@ -40921,6 +40912,21 @@
    "t": "2026-12-16T20:15:47",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-16T20:31:02",
+   "soort": "info",
+   "tekst": "2026-12-16-4 online op facebook: Klaagliederen 3:22"
+  },
+  {
+   "t": "2026-12-16T20:33:09",
+   "soort": "info",
+   "tekst": "2026-12-16-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-16T20:33:09",
+   "soort": "info",
+   "tekst": "2026-12-16-3 online op instagram: Psalm 147:7"
   }
  ],
  "recente_fouten": [],
@@ -41065,9 +41071,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-16T19:06",
+   "ok": "2026-12-16T20:33",
    "laatst_ok": true,
-   "detail": "1 Korinthe 3:16 geplaatst",
+   "detail": "Psalm 147:7 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -41100,9 +41106,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-16T17:47",
+   "ok": "2026-12-16T20:31",
    "laatst_ok": true,
-   "detail": "1 Korinthe 3:16 geplaatst",
+   "detail": "Klaagliederen 3:22 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -41123,8 +41129,8 @@
   "whatsapp": {
    "fout": "2026-12-09T18:59",
    "laatst_ok": true,
-   "detail": "2 bericht(en) verstuurd",
-   "ok": "2026-12-16T07:30"
+   "detail": "1 bericht(en) verstuurd",
+   "ok": "2026-12-16T20:15"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -41394,10 +41400,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
-   "reach": 3626,
-   "views": 4069,
-   "likes": 70,
+   "posts": 35,
+   "reach": 3639,
+   "views": 4096,
+   "likes": 73,
    "comments": 0,
    "saves": 14,
    "shares": 4
@@ -47283,8 +47289,8 @@
      },
      {
       "optie": "situatie",
-      "online": 6,
-      "gepland": 8,
+      "online": 8,
+      "gepland": 6,
       "n": 48,
       "gem": 1.53,
       "oordeel": "waarschijnlijk beter"
