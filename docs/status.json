@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:02:14",
+ "updated": "2026-12-16T01:21:33",
  "agents": {
   "verskiezer": {
    "t": "2026-12-15T09:03:28",
@@ -27,8 +27,8 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-14T21:50:32",
-   "task": "Weekanalyse: strategie v20",
+   "t": "2026-12-16T01:19:49",
+   "task": "Las cijfers van 21 posts",
    "state": "done"
   },
   "community": {
@@ -38,15 +38,15 @@
   }
  },
  "stats": {
-  "posts_today": 5,
+  "posts_today": 0,
   "posts_total": 191,
-  "reach_7d": 2680,
+  "reach_7d": 2964,
   "best_time": "20:30",
   "next_post": "2026-12-16T06:30:00"
  },
  "learned": "De meelees-reel met sterke opening (eerst het kernwoord groot) bleef ook deze week achter: 52 tegen 117 gemiddeld bereik (6 tegen 18 reels). Over alle weken is het verschil kleiner en nog niet zeker; hij blijft een gewone test.",
  "platforms": {
-  "instagram": 7740,
+  "instagram": 8292,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "01:21",
+   "msg": "Opgeruimd: media van 10 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "01:19",
+   "msg": "Statistieken opgehaald voor 21 posts"
+  },
   {
    "t": "21:45",
    "msg": "Eerste-uurcijfers van 3 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "19:02",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "18:45",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "17:47",
-   "msg": "2026-12-15-3 online op instagram: Psalm 9:3"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 36,
+  "ig": 42,
   "fb": 0,
-  "totaal": 36,
-  "week": 12,
+  "totaal": 42,
+  "week": 17,
   "reeks": [
-   9,
    10,
    10,
    11,
@@ -161,14 +160,15 @@
    27,
    30,
    33,
-   36
+   36,
+   42
   ]
  },
  "top_post": {
   "ref": "Jesaja 40:31",
   "thumb": "thumbs/2026-12-13-4.jpg",
-  "bereik": 246,
-  "score": 2.39,
+  "bereik": 247,
+  "score": 2.31,
   "formaat": "video"
  },
  "snel_leren": null
