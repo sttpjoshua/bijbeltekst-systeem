@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-16T14:30",
+ "gegenereerd": "2026-12-16T14:38",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -899,7 +899,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Petrus 5:6",
    "caption": "Wat houdt jou overeind?\n\n\"Bezwijkt mijn vlees en mijn hart, zo is God de Rotssteen mijns harten, en mijn Deel in eeuwigheid.\"\nPsalm 73:26\n\nAls alles wegvalt, blijft God.\n\nWat blijft er voor jou als alles wegvalt?",
    "uitleg": "Ook als mijn lichaam en hart het opgeven, is God de rots van mijn hart.",
    "media": "docs/media/2026-12/2026-12-18-5.mp4",
@@ -991,7 +991,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 18:31",
    "caption": "Wil jij liever gelijk of vrede?\n\n\"Zo dan laat ons najagen, hetgeen tot den vrede, en hetgeen tot de stichting onder elkander dient.\"\nRomeinen 14:19\n\nJaag op vrede, niet op gelijk.\n\nHoe bouw jij anderen op?",
    "uitleg": "Laten we zoeken naar wat vrede brengt en elkaar opbouwt.",
    "media": "docs/media/2026-12/2026-12-18-4.mp4",
@@ -1084,7 +1084,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 20:14",
    "caption": "Voel jij je nu dichtbij of ver weg?\n\n\"Ik schep de vrucht der lippen, vrede, vrede dengenen, die verre zijn, en dengenen, die nabij zijn, zegt de HEERE, en Ik zal hen genezen.\"\nJesaja 57:19\n\nVrede voor ver en dichtbij.\n\nVoel jij je nu dichtbij God of ver weg?",
    "uitleg": "Vrede voor wie ver weg is en voor wie dichtbij is. God zegt: Ik zal hen genezen.",
    "media": "docs/media/2026-12/2026-12-18-3.mp4",
@@ -1177,7 +1177,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 96:1",
    "caption": "Waar ga jij naartoe als het stormt?\n\n\"Ik zal tot den HEERE zeggen: Mijn Toevlucht en mijn Burg! mijn God, op Welken ik vertrouw!\"\nPsalm 91:2\n\nGod is mijn veilige plek.\n\nWaar voel jij je echt veilig?",
    "uitleg": "Ik zeg tegen God: U bent mijn schuilplaats en mijn burcht. Op U vertrouw ik.",
    "media": "docs/media/2026-12/2026-12-18-2.mp4",
@@ -1456,7 +1456,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Kronieken 16:34",
    "caption": "Welke trend is volgens jou niet nieuw?\n\n\"Hetgeen er geweest is, hetzelve zal er zijn, en hetgeen er gedaan is, hetzelve zal er gedaan worden; zodat er niets nieuws is onder de zon.\"\nPrediker 1:9\n\nWat jij meemaakt, is niet nieuw. Je bent niet alleen.\n\nWelke trend zag jij al eens terugkomen?",
    "uitleg": "Wat er geweest is, komt terug. Er is niets nieuws onder de zon.",
    "media": "docs/media/2026-12/2026-12-17-4.mp4",
@@ -1549,7 +1549,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Mattheüs 5:9",
    "caption": "Wie is jouw hulp?\n\n\"Welgelukzalig is hij, die den God Jakobs tot zijn Hulp heeft, wiens verwachting op den HEERE, zijn God is.\"\nPsalm 146:5\n\nGelukkig ben je als je hoop op God rust.\n\nOp wie of wat rust jouw hoop?",
    "uitleg": "Gelukkig is wie God als hulp heeft en zijn hoop op Hem zet.",
    "media": "docs/media/2026-12/2026-12-17-3.mp4",
@@ -1641,7 +1641,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Jakobus 1:5",
    "caption": "Wat is de beste raad die jij ooit kreeg?\n\n\"Zodanig is de kennis der wijsheid voor uw ziel; als gij ze vindt, zo zal er beloning wezen, en uw verwachting zal niet afgesneden worden.\"\nSpreuken 24:14\n\nJe hoop wordt niet afgesneden.\n\nWat is de wijste raad die je ooit kreeg?",
    "uitleg": "Wijsheid is goed voor je ziel. Wie haar vindt, heeft een toekomst vol hoop.",
    "media": "docs/media/2026-12/2026-12-17-2.mp4",
@@ -1734,7 +1734,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Jesaja 12:2",
    "caption": "Wat maakt jouw huis een thuis?\n\n\"Door wijsheid wordt een huis gebouwd, en door verstandigheid bevestigd.\"\nSpreuken 24:3\n\nWijsheid bouwt een thuis.\n\nWat maakt een huis voor jou een thuis?",
    "uitleg": "Met wijsheid bouw je een huis. Met verstand staat het stevig.",
    "media": "docs/media/2026-12/2026-12-17-1.mp4",
@@ -40391,21 +40391,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-14T14:34:40",
-   "soort": "info",
-   "tekst": "Zelf opgelost (Claude, dagelijkse run): Hooglied 8:7 (15 dec 19:00) was een lang vers in een reel van 23 s, gemaakt voor de regel van 13 dec (geen lange verzen in reels). Vervangen door het reservevers Openbaring 21:5 en opnieuw gemaakt."
-  },
-  {
-   "t": "2026-12-14T14:35:02",
-   "soort": "info",
-   "tekst": "2026-12-15-2: foto niet gevonden, kleurverloop gebruikt"
-  },
-  {
-   "t": "2026-12-14T14:36:10",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet beschikbaar in deze run (add_repo ontbreekt); systeem gebruikt kleurverloop, Actions vult muziek aan"
-  },
-  {
    "t": "2026-12-14T14:36:10",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 15 en 16 dec gecontroleerd (zelfstandig gemaakt). Hooglied 8:7 (lang vers) vervangen door Openbaring 21:5, Psalm 148:3 van 22:00 naar 12:15, 5 reserveverzen ingevuld. Let op: 'reserve' kiest bij een tweede ronde soms hetzelfde vers voor twee posts (16 dec: Filippenzen 4:13), met de hand opgelost. Tekstbank 30 dagen."
@@ -40689,6 +40674,21 @@
    "t": "2026-12-16T13:30:54",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-16T14:33:13",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gecloned (add_repo ontbreekt in deze sessie); GitHub Actions vult muziek aan"
+  },
+  {
+   "t": "2026-12-16T14:38:40",
+   "soort": "info",
+   "tekst": "Zelf opgelost: reserveverzen kozen soms een vers dat al reserve was op een andere dag of uitgesloten was (topper-regel hief de uitsluiting op); uitsluiting geldt nu altijd"
+  },
+  {
+   "t": "2026-12-16T14:38:40",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 17 en 18 dec gecontroleerd (zelfstandig gemaakt, alle gerenderd), reserveverzen klaargezet, tekstbank aangevuld met 61 verzen (nu 41 dagen voorraad)"
   }
  ],
  "recente_fouten": [],
@@ -40884,9 +40884,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-14T14:36",
+   "ok": "2026-12-16T14:38",
    "laatst_ok": true,
-   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
+   "detail": "10 posts voor 17 en 18 dec klaargezet"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",
@@ -42151,9 +42151,9 @@
   "doel": 6
  },
  "tekstbank": {
-  "verzen": 343,
-  "vrij": 144,
-  "dagen": 28,
+  "verzen": 404,
+  "vrij": 205,
+  "dagen": 41,
   "zelfstandig": true
  },
  "tekstbank_lijst": [
@@ -42302,6 +42302,15 @@
    "n": 0
   },
   {
+   "id": "Ecclesiastes-7-19-19",
+   "ref": "Prediker 7:19",
+   "kw": "versterkt",
+   "herkenning": "Voor iedereen die zich klein voelt tussen belangrijke mensen.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Ecclesiastes-7-8-8",
    "ref": "Prediker 7:8",
    "kw": "lankmoedige",
@@ -42315,6 +42324,15 @@
    "ref": "Prediker 9:10",
    "kw": "macht",
    "herkenning": "Voor iedereen die vandaag geen zin heeft in zijn werk.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Ecclesiastes-9-7-7",
+   "ref": "Prediker 9:7",
+   "kw": "vreugde",
+   "herkenning": "Voor iedereen die zich schuldig voelt als hij even geniet.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -42372,6 +42390,15 @@
    "uit": false,
    "laatst": "2026-12-13",
    "n": 1
+  },
+  {
+   "id": "Ephesians-4-3-3",
+   "ref": "Efeze 4:3",
+   "kw": "vredes",
+   "herkenning": "Voor iedereen die het moeilijk heeft in een groep of gemeente.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Ephesians-5-2-2",
@@ -42500,6 +42527,15 @@
    "n": 0
   },
   {
+   "id": "Hebrews-13-15-15",
+   "ref": "Hebreeën 13:15",
+   "kw": "lofs",
+   "herkenning": "Voor iedereen die denkt dat hij God niets te bieden heeft.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Hebrews-13-6-6",
    "ref": "Hebreeën 13:6",
    "kw": "Helper",
@@ -42543,6 +42579,15 @@
    "uit": false,
    "laatst": "2026-11-28",
    "n": 1
+  },
+  {
+   "id": "II_Corinthians-1-3-3",
+   "ref": "2 Korinthe 1:3",
+   "kw": "vertroosting",
+   "herkenning": "Voor iedereen die verdriet heeft waar geen woorden voor zijn.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "II_Corinthians-1-4-4",
@@ -42621,6 +42666,15 @@
    "ref": "2 Thessalonicenzen 3:16",
    "kw": "vrede",
    "herkenning": "Voor iedereen die een onrustige week heeft.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "II_Timothy-2-1-1",
+   "ref": "2 Timotheüs 2:1",
+   "kw": "gesterkt",
+   "herkenning": "Voor iedereen die het gevoel heeft altijd sterk te moeten zijn.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -42707,6 +42761,15 @@
    "n": 1
   },
   {
+   "id": "I_Corinthians-6-19-19",
+   "ref": "1 Korinthe 6:19",
+   "kw": "tempel",
+   "herkenning": "Voor iedereen die niet zo blij is met zijn lichaam.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "I_John-3-1-1",
    "ref": "1 Johannes 3:1",
    "kw": "liefde",
@@ -42741,6 +42804,15 @@
    "uit": false,
    "laatst": "2026-12-10",
    "n": 1
+  },
+  {
+   "id": "I_John-4-11-11",
+   "ref": "1 Johannes 4:11",
+   "kw": "lief",
+   "herkenning": "Voor iedereen die het moeilijk vindt om van een bepaald iemand te houden.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "I_John-4-12-12",
@@ -42786,6 +42858,15 @@
    "uit": false,
    "laatst": "2026-12-11",
    "n": 1
+  },
+  {
+   "id": "I_John-4-9-9",
+   "ref": "1 Johannes 4:9",
+   "kw": "liefde",
+   "herkenning": "Voor iedereen die zich afvraagt of God echt om hem geeft.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "I_Peter-1-3-3",
@@ -42860,6 +42941,15 @@
    "n": 0
   },
   {
+   "id": "I_Thessalonians-5-18-18",
+   "ref": "1 Thessalonicenzen 5:18",
+   "kw": "alles",
+   "herkenning": "Voor iedereen bij wie het nu even tegenzit.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Isaiah-11-1-1",
    "ref": "Jesaja 11:1",
    "kw": "Scheut",
@@ -42927,6 +43017,24 @@
    "ref": "Jesaja 30:18",
    "kw": "genadig",
    "herkenning": "Voor iedereen die denkt dat hij God moet verdienen.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Isaiah-32-18-18",
+   "ref": "Jesaja 32:18",
+   "kw": "stille",
+   "herkenning": "Voor iedereen die verlangt naar rust in huis.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Isaiah-40-1-1",
+   "ref": "Jesaja 40:1",
+   "kw": "Troost",
+   "herkenning": "Voor iedereen die een zware periode achter de rug heeft.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -43238,6 +43346,15 @@
    "n": 0
   },
   {
+   "id": "Job-12-12-12",
+   "ref": "Job 12:12",
+   "kw": "wijsheid",
+   "herkenning": "Voor iedereen die een opa, oma of oudere vriend heeft.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Job-12-13-13",
    "ref": "Job 12:13",
    "kw": "wijsheid",
@@ -43308,6 +43425,15 @@
    "uit": false,
    "laatst": "2026-11-29",
    "n": 1
+  },
+  {
+   "id": "John-15-11-11",
+   "ref": "Johannes 15:11",
+   "kw": "blijdschap",
+   "herkenning": "Voor iedereen die denkt dat geloof vooral serieus moet zijn.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "John-15-12-12",
@@ -43452,6 +43578,15 @@
    "uit": false,
    "laatst": "2026-12-07",
    "n": 1
+  },
+  {
+   "id": "Lamentations-5-21-21",
+   "ref": "Klaagliederen 5:21",
+   "kw": "vernieuw",
+   "herkenning": "Voor iedereen die terugverlangt naar betere tijden.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Luke-1-37-37",
@@ -43697,6 +43832,15 @@
    "n": 1
   },
   {
+   "id": "Micah-7-19-19",
+   "ref": "Micha 7:19",
+   "kw": "zee",
+   "herkenning": "Voor iedereen die zichzelf niet kan vergeven.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Micah-7-7-7",
    "ref": "Micha 7:7",
    "kw": "horen",
@@ -43740,6 +43884,15 @@
    "uit": false,
    "laatst": "2026-11-19",
    "n": 1
+  },
+  {
+   "id": "Philippians-1-3-3",
+   "ref": "Filippenzen 1:3",
+   "kw": "dank",
+   "herkenning": "Voor iedereen die vrienden heeft die al jaren blijven.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Philippians-1-6-6",
@@ -43823,6 +43976,15 @@
    "n": 1
   },
   {
+   "id": "Proverbs-10-19-19",
+   "ref": "Spreuken 10:19",
+   "kw": "lippen",
+   "herkenning": "Voor iedereen die weleens iets zei waar hij later spijt van had.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Proverbs-10-26-26",
    "ref": "Spreuken 10:26",
    "kw": "luie",
@@ -43868,6 +44030,15 @@
    "n": 0
   },
   {
+   "id": "Proverbs-13-16-16",
+   "ref": "Spreuken 13:16",
+   "kw": "dwaasheid",
+   "herkenning": "Voor iedereen die weleens te snel op 'verzenden' drukte.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Proverbs-13-20-20",
    "ref": "Spreuken 13:20",
    "kw": "wijzen",
@@ -43904,10 +44075,28 @@
    "n": 1
   },
   {
+   "id": "Proverbs-15-16-16",
+   "ref": "Spreuken 15:16",
+   "kw": "onrust",
+   "herkenning": "Voor iedereen die het druk heeft met meer willen.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Proverbs-15-22-22",
    "ref": "Spreuken 15:22",
    "kw": "raad",
    "herkenning": "Voor iedereen die altijd alles zelf wil uitzoeken.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Proverbs-16-16-16",
+   "ref": "Spreuken 16:16",
+   "kw": "goud",
+   "herkenning": "Voor iedereen die vaak over geld piekert.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -43974,6 +44163,15 @@
    "uit": false,
    "laatst": "2026-11-13",
    "n": 1
+  },
+  {
+   "id": "Proverbs-18-15-15",
+   "ref": "Spreuken 18:15",
+   "kw": "oor",
+   "herkenning": "Voor iedereen die van leren houdt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Proverbs-18-2-2",
@@ -44057,6 +44255,15 @@
    "n": 0
   },
   {
+   "id": "Proverbs-20-5-5",
+   "ref": "Spreuken 20:5",
+   "kw": "wateren",
+   "herkenning": "Voor iedereen die altijd 'goed' zegt als iemand vraagt hoe het gaat.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Proverbs-21-23-23",
    "ref": "Spreuken 21:23",
    "kw": "tong",
@@ -44115,6 +44322,15 @@
    "ref": "Spreuken 24:33-34",
    "kw": "sluimerens",
    "herkenning": "Voor iedereen die vanochtend nog even bleef liggen.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Proverbs-24-5-5",
+   "ref": "Spreuken 24:5",
+   "kw": "sterk",
+   "herkenning": "Voor iedereen die denkt dat hij niet sterk genoeg is.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -44228,6 +44444,24 @@
    "n": 0
   },
   {
+   "id": "Proverbs-3-3-3",
+   "ref": "Spreuken 3:3",
+   "kw": "trouw",
+   "herkenning": "Voor iedereen die trouw belangrijk vindt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Proverbs-3-5-5",
+   "ref": "Spreuken 3:5",
+   "kw": "Vertrouw",
+   "herkenning": "Voor iedereen die alles wil begrijpen voor hij durft te vertrouwen.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Proverbs-3-5-6",
    "ref": "Spreuken 3:5-6",
    "kw": "paden",
@@ -44250,6 +44484,15 @@
    "ref": "Spreuken 30:5",
    "kw": "Schild",
    "herkenning": "Voor iedereen die niet meer weet wat hij kan geloven.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Proverbs-4-11-11",
+   "ref": "Spreuken 4:11",
+   "kw": "sporen",
+   "herkenning": "Voor iedereen die niet goed weet welke kant hij op moet.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -44280,6 +44523,15 @@
    "uit": false,
    "laatst": "2026-11-09",
    "n": 1
+  },
+  {
+   "id": "Proverbs-9-10-10",
+   "ref": "Spreuken 9:10",
+   "kw": "beginsel",
+   "herkenning": "Voor iedereen die een lastige beslissing voor zich heeft.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-10-17-17",
@@ -44327,10 +44579,37 @@
    "n": 1
   },
   {
+   "id": "Psalms-103-5-5",
+   "ref": "Psalm 103:5",
+   "kw": "arends",
+   "herkenning": "Voor iedereen die al een tijd op zijn reserves loopt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Psalms-103-8-8",
+   "ref": "Psalm 103:8",
+   "kw": "Barmhartig",
+   "herkenning": "Voor iedereen die denkt dat God snel boos is.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-104-24-24",
    "ref": "Psalm 104:24",
    "kw": "wijsheid",
    "herkenning": "Voor iedereen die vandaag alleen maar binnen zit.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Psalms-104-33-33",
+   "ref": "Psalm 104:33",
+   "kw": "zingen",
+   "herkenning": "Voor iedereen die zingt als niemand meekijkt.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -44345,6 +44624,15 @@
    "n": 0
   },
   {
+   "id": "Psalms-107-29-29",
+   "ref": "Psalm 107:29",
+   "kw": "storm",
+   "herkenning": "Voor iedereen bij wie het van binnen stormt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-112-7-7",
    "ref": "Psalm 112:7",
    "kw": "vast",
@@ -44354,10 +44642,28 @@
    "n": 1
   },
   {
+   "id": "Psalms-116-5-5",
+   "ref": "Psalm 116:5",
+   "kw": "genadig",
+   "herkenning": "Voor iedereen die streng is voor zichzelf.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-116-7-7",
    "ref": "Psalm 116:7",
    "kw": "rust",
    "herkenning": "Voor iedereen die niet kan ophouden met piekeren.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Psalms-118-1-1",
+   "ref": "Psalm 118:1",
+   "kw": "goed",
+   "herkenning": "Voor iedereen die vandaag een simpele herinnering nodig heeft.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -44399,6 +44705,15 @@
    "n": 0
   },
   {
+   "id": "Psalms-118-8-8",
+   "ref": "Psalm 118:8",
+   "kw": "toevlucht",
+   "herkenning": "Voor iedereen die teleurgesteld is door iemand.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-119-105-105",
    "ref": "Psalm 119:105",
    "kw": "lamp",
@@ -44406,6 +44721,15 @@
    "uit": false,
    "laatst": "2026-12-02",
    "n": 1
+  },
+  {
+   "id": "Psalms-119-151-151",
+   "ref": "Psalm 119:151",
+   "kw": "nabij",
+   "herkenning": "Voor iedereen die zich vandaag omringd voelt door druk.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-119-165-165",
@@ -44426,6 +44750,15 @@
    "n": 1
   },
   {
+   "id": "Psalms-120-1-1",
+   "ref": "Psalm 120:1",
+   "kw": "verhoord",
+   "herkenning": "Voor iedereen die nu in de knel zit.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-121-1-2",
    "ref": "Psalm 121:1-2",
    "kw": "hulp",
@@ -44439,6 +44772,15 @@
    "ref": "Psalm 125:1",
    "kw": "wankelt",
    "herkenning": "Voor iedereen die vandaag onzeker is.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Psalms-126-3-3",
+   "ref": "Psalm 126:3",
+   "kw": "grote",
+   "herkenning": "Voor iedereen die terugkijkt op een jaar met ups en downs.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -44525,6 +44867,15 @@
    "n": 1
   },
   {
+   "id": "Psalms-139-6-6",
+   "ref": "Psalm 139:6",
+   "kw": "wonderbaar",
+   "herkenning": "Voor iedereen die niet alles hoeft te snappen om te geloven.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-143-8-8",
    "ref": "Psalm 143:8",
    "kw": "morgenstond",
@@ -44541,6 +44892,15 @@
    "uit": false,
    "laatst": "2026-11-27",
    "n": 1
+  },
+  {
+   "id": "Psalms-145-9-9",
+   "ref": "Psalm 145:9",
+   "kw": "goed",
+   "herkenning": "Voor iedereen die denkt dat Gods goedheid niet voor hem is.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-146-5-5",
@@ -44624,6 +44984,15 @@
    "n": 0
   },
   {
+   "id": "Psalms-18-33-33",
+   "ref": "Psalm 18:33",
+   "kw": "kracht",
+   "herkenning": "Voor iedereen die opziet tegen de dag.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-20-8-8",
    "ref": "Psalm 20:8",
    "kw": "Naam",
@@ -44678,6 +45047,24 @@
    "n": 0
   },
   {
+   "id": "Psalms-27-10-10",
+   "ref": "Psalm 27:10",
+   "kw": "aannemen",
+   "herkenning": "Voor iedereen die zich door iemand in de steek gelaten voelt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Psalms-27-13-13",
+   "ref": "Psalm 27:13",
+   "kw": "goede",
+   "herkenning": "Voor iedereen die het bijna had opgegeven.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-27-14-14",
    "ref": "Psalm 27:14",
    "kw": "Wacht",
@@ -44705,6 +45092,15 @@
    "n": 1
   },
   {
+   "id": "Psalms-3-4-4",
+   "ref": "Psalm 3:4",
+   "kw": "hoofd",
+   "herkenning": "Voor iedereen die zich vandaag verslagen voelt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-30-3-3",
    "ref": "Psalm 30:3",
    "kw": "geroepen",
@@ -44723,6 +45119,15 @@
    "n": 1
   },
   {
+   "id": "Psalms-31-15-15",
+   "ref": "Psalm 31:15",
+   "kw": "vertrouw",
+   "herkenning": "Voor iedereen die het moeilijk heeft en toch wil blijven geloven.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-31-15-16",
    "ref": "Psalm 31:15-16",
    "kw": "tijden",
@@ -44730,6 +45135,15 @@
    "uit": false,
    "laatst": "2026-11-24",
    "n": 1
+  },
+  {
+   "id": "Psalms-32-8-8",
+   "ref": "Psalm 32:8",
+   "kw": "oog",
+   "herkenning": "Voor iedereen die op een kruispunt in zijn leven staat.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-33-20-20",
@@ -44750,6 +45164,15 @@
    "n": 0
   },
   {
+   "id": "Psalms-34-14-14",
+   "ref": "Psalm 34:14",
+   "kw": "tong",
+   "herkenning": "Voor iedereen die in een koffiehoek werkt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-34-19-19",
    "ref": "Psalm 34:19",
    "kw": "nabij",
@@ -44763,6 +45186,24 @@
    "ref": "Psalm 34:2",
    "kw": "tijd",
    "herkenning": "Voor iedereen die vandaag weinig zin heeft om te danken.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Psalms-34-9-9",
+   "ref": "Psalm 34:9",
+   "kw": "Smaakt",
+   "herkenning": "Voor iedereen die vooral over God gehoord heeft.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Psalms-36-6-6",
+   "ref": "Psalm 36:6",
+   "kw": "wolken",
+   "herkenning": "Voor iedereen die zich vandaag klein voelt.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -44795,6 +45236,15 @@
    "n": 1
   },
   {
+   "id": "Psalms-38-16-16",
+   "ref": "Psalm 38:16",
+   "kw": "hoop",
+   "herkenning": "Voor iedereen over wie geroddeld wordt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-39-8-8",
    "ref": "Psalm 39:8",
    "kw": "hoop",
@@ -44802,6 +45252,15 @@
    "uit": false,
    "laatst": "2026-11-30",
    "n": 1
+  },
+  {
+   "id": "Psalms-40-2-2",
+   "ref": "Psalm 40:2",
+   "kw": "verwacht",
+   "herkenning": "Voor iedereen die al heel lang wacht op antwoord.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-42-6-6",
@@ -44840,6 +45299,15 @@
    "n": 1
   },
   {
+   "id": "Psalms-51-12-12",
+   "ref": "Psalm 51:12",
+   "kw": "hart",
+   "herkenning": "Voor iedereen die spijt heeft van iets.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-51-3-3",
    "ref": "Psalm 51:3",
    "kw": "genadig",
@@ -44867,6 +45335,24 @@
    "n": 1
   },
   {
+   "id": "Psalms-56-5-5",
+   "ref": "Psalm 56:5",
+   "kw": "vrezen",
+   "herkenning": "Voor iedereen die opziet tegen een gesprek of een persoon.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Psalms-56-9-9",
+   "ref": "Psalm 56:9",
+   "kw": "tranen",
+   "herkenning": "Voor iedereen die vaak in stilte huilt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-62-2-2",
    "ref": "Psalm 62:2",
    "kw": "stil",
@@ -44883,6 +45369,15 @@
    "uit": false,
    "laatst": "2026-11-14",
    "n": 1
+  },
+  {
+   "id": "Psalms-62-9-9",
+   "ref": "Psalm 62:9",
+   "kw": "hart",
+   "herkenning": "Voor iedereen die zijn gevoelens altijd binnenhoudt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-69-17-17",
@@ -44921,6 +45416,15 @@
    "n": 0
   },
   {
+   "id": "Psalms-84-6-6",
+   "ref": "Psalm 84:6",
+   "kw": "sterkte",
+   "herkenning": "Voor iedereen die onderweg is en moe wordt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-85-9-9",
    "ref": "Psalm 85:9",
    "kw": "vrede",
@@ -44946,6 +45450,15 @@
    "uit": false,
    "laatst": "2026-12-01",
    "n": 1
+  },
+  {
+   "id": "Psalms-86-7-7",
+   "ref": "Psalm 86:7",
+   "kw": "verhoort",
+   "herkenning": "Voor iedereen die het vandaag benauwd heeft.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-9-11-11",
@@ -44975,6 +45488,15 @@
    "n": 1
   },
   {
+   "id": "Psalms-90-1-1",
+   "ref": "Psalm 90:1",
+   "kw": "Toevlucht",
+   "herkenning": "Voor iedereen die opgroeide met een gelovige oma of opa.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
    "id": "Psalms-90-12-12",
    "ref": "Psalm 90:12",
    "kw": "dagen",
@@ -44982,6 +45504,15 @@
    "uit": false,
    "laatst": "2026-12-02",
    "n": 1
+  },
+  {
+   "id": "Psalms-90-14-14",
+   "ref": "Psalm 90:14",
+   "kw": "morgenstond",
+   "herkenning": "Voor iedereen die 's ochtends meteen naar zijn telefoon grijpt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-91-1-2",
@@ -45000,6 +45531,15 @@
    "uit": false,
    "laatst": "2026-12-18",
    "n": 1
+  },
+  {
+   "id": "Psalms-91-4-4",
+   "ref": "Psalm 91:4",
+   "kw": "vleugelen",
+   "herkenning": "Voor iedereen die zich vandaag onbeschermd voelt.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
   },
   {
    "id": "Psalms-92-2-2",
@@ -45195,6 +45735,15 @@
    "ref": "Romeinen 8:37",
    "kw": "overwinnaars",
    "herkenning": "Voor iedereen die het gevoel heeft dat hij verliest.",
+   "uit": false,
+   "laatst": null,
+   "n": 0
+  },
+  {
+   "id": "Romans-8-39-39",
+   "ref": "Romeinen 8:39",
+   "kw": "scheiden",
+   "herkenning": "Voor iedereen die bang is dat hij te ver is afgedwaald.",
    "uit": false,
    "laatst": null,
    "n": 0
@@ -45815,7 +46364,7 @@
     "fouten": []
    }
   ],
-  "zonder_tekst": 322,
+  "zonder_tekst": 261,
   "mac": {
    "t": "2026-12-16T12:37+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",

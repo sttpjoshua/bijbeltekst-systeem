@@ -338,6 +338,7 @@ def kies_posts(datum, cfg, strat, posts, verzen, mat, n_start, n, gebruikte_slot
     top = toppers(posts)
     recent -= {p["vers_id"] for p in posts if p["vers_id"] in top and p["datum"] < grens30
                and not any(q["vers_id"] == p["vers_id"] and q["datum"] >= grens30 for q in posts)}
+    recent |= set(cfg.get("verzen_uitsluiten", []))  # uitgesloten (en al gekozen reserve) blijft uitgesloten, ook als het een topper is
     gebruikte_slots = set(gebruikte_slots)
     rk = reeks_voor(datum, posts) if reeks else None
     if rk and (any(p.get("reeks") and p["datum"] == datum for p in posts) or rk["tijdslot"] in gebruikte_slots):
