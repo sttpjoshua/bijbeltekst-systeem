@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-17T14:30",
+ "gegenereerd": "2026-12-17T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -900,7 +900,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 118:1",
    "caption": "Wat blijft er als al het andere verandert?\n\n\"Looft den God des hemels; want Zijn goedertierenheid is in der eeuwigheid.\"\nPsalm 136:26\n\nNa alles wat gebeurt, blijft Gods liefde.\n\nWaar zie jij Gods liefde die blijft?",
    "uitleg": "Dank de God van de hemel, want Zijn liefde blijft eeuwig.",
    "media": "docs/media/2026-12/2026-12-19-5.mp4",
@@ -993,7 +993,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Hebreeën 13:15",
    "caption": "Hoe laat jij liefde zien?\n\n\"Hierin is de liefde Gods jegens ons geopenbaard, dat God Zijn eniggeboren Zoon gezonden heeft in de wereld, opdat wij zouden leven door Hem.\"\n1 Johannes 4:9\n\nGods liefde werd zichtbaar in Jezus.\n\nWaar zie jij Gods liefde het duidelijkst?",
    "uitleg": "Zo liet God Zijn liefde zien: Hij stuurde Zijn Zoon, zodat wij zouden leven.",
    "media": "docs/media/2026-12/2026-12-19-4.mp4",
@@ -1086,7 +1086,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 90:14",
    "caption": "Kun jij ook dankbaar zijn bij de gewone dingen?\n\n\"En al wat gij doet met woorden of met werken, doet het alles in de Naam van de Heere Jezus, dankende God en de Vader door Hem.\"\nKolossenzen 3:17\n\nAlles mag met een dankbaar hart.\n\nBij welke gewone klus kun jij vandaag dankbaar zijn?",
    "uitleg": "Wat je ook zegt of doet, doe het met Jezus en met een dankbaar hart.",
    "media": "docs/media/2026-12/2026-12-19-3.mp4",
@@ -1179,7 +1179,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Johannes 4:11",
    "caption": "Wat maakt jou van binnen echt blij?\n\n\"Deze dingen heb Ik tot u gesproken, opdat Mijn blijdschap in u blijve, en uw blijdschap vervuld worde.\"\nJohannes 15:11\n\nJezus deelt Zijn blijdschap met jou.\n\nWat maakt jou echt blij?",
    "uitleg": "Jezus vertelt dit zodat Zijn blijdschap in jou is, helemaal vol.",
    "media": "docs/media/2026-12/2026-12-19-2.mp4",
@@ -41417,16 +41417,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-15T06:32:24",
-   "soort": "info",
-   "tekst": "2026-12-15-1 online op instagram: Johannes 1:9"
-  },
-  {
-   "t": "2026-12-15T07:45:50",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-15T09:05:09",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-17 (teksten uit de tekstbank)."
@@ -41715,6 +41705,16 @@
    "t": "2026-12-17T13:31:12",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-17T14:33:34",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); GitHub Actions vult muziek aan"
+  },
+  {
+   "t": "2026-12-17T14:34:18",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 18 en 19 dec gecontroleerd (zelfstandig gemaakt, alle gerenderd), reserveverzen voor 19 dec ingevuld, tekstbank 40 dagen, geen fouten in 24 uur"
   }
  ],
  "recente_fouten": [],
@@ -41910,9 +41910,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-16T14:38",
+   "ok": "2026-12-17T14:34",
    "laatst_ok": true,
-   "detail": "10 posts voor 17 en 18 dec klaargezet"
+   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",
