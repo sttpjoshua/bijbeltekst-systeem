@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-17T12:02",
+ "gegenereerd": "2026-12-17T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1965,8 +1965,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-17-4.mp4"
    ],
    "thumb": "thumbs/2026-12-17-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhDDKxKO_Yd/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1997,11 +2001,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-17T12:16+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-17T12:16+01:00"
   },
   {
    "id": "2026-12-17-3",
@@ -2058,8 +2064,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-17-3.mp4"
    ],
    "thumb": "thumbs/2026-12-17-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1171378725864609"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2090,11 +2100,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-17T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-17T12:17+01:00"
   },
   {
    "id": "2026-12-17-2",
@@ -41343,21 +41355,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-14T21:48:37",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 21 posts"
-  },
-  {
-   "t": "2026-12-14T21:50:32",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "2026-12-14T21:50:32",
-   "soort": "info",
-   "tekst": "Wekelijks leren: strategie bijgewerkt met de cijfers van afgelopen week"
-  },
-  {
    "t": "2026-12-15T06:32:24",
    "soort": "info",
    "tekst": "2026-12-15-1 ook als story geplaatst"
@@ -41641,6 +41638,21 @@
    "t": "2026-12-17T11:58:35",
    "soort": "info",
    "tekst": "Opgeruimd: media van 8 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-17T12:16:59",
+   "soort": "info",
+   "tekst": "2026-12-17-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-17T12:16:59",
+   "soort": "info",
+   "tekst": "2026-12-17-4 online op instagram: Prediker 1:9"
+  },
+  {
+   "t": "2026-12-17T12:17:08",
+   "soort": "info",
+   "tekst": "2026-12-17-3 online op facebook: Psalm 146:5"
   }
  ],
  "recente_fouten": [],
@@ -41785,9 +41797,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-17T06:32",
+   "ok": "2026-12-17T12:16",
    "laatst_ok": true,
-   "detail": "Psalm 130:5 geplaatst",
+   "detail": "Prediker 1:9 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -41820,9 +41832,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-17T06:33",
+   "ok": "2026-12-17T12:17",
    "laatst_ok": true,
-   "detail": "Spreuken 24:14 geplaatst",
+   "detail": "Psalm 146:5 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -48085,19 +48097,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-17-3",
-    "ref": "Psalm 146:5",
-    "datum": "2026-12-17",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-18-3",
     "ref": "Jesaja 57:19",
