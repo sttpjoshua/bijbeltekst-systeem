@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:46:13",
+ "updated": "2026-12-17T11:58:36",
  "agents": {
   "verskiezer": {
    "t": "2026-12-17T09:03:07",
@@ -27,7 +27,7 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-16T16:21:41",
+   "t": "2026-12-17T11:56:46",
    "task": "Las cijfers van 14 posts",
    "state": "done"
   },
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 0,
   "posts_total": 196,
-  "reach_7d": 3261,
+  "reach_7d": 3645,
   "best_time": "20:30",
   "next_post": "2026-12-17T06:30:00"
  },
  "learned": "De meelees-reel met sterke opening (eerst het kernwoord groot) bleef ook deze week achter: 52 tegen 117 gemiddeld bereik (6 tegen 18 reels). Over alle weken is het verschil kleiner en nog niet zeker; hij blijft een gewone test.",
  "platforms": {
-  "instagram": 8784,
+  "instagram": 9184,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "11:58",
+   "msg": "Opgeruimd: media van 8 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "11:56",
+   "msg": "Statistieken opgehaald voor 14 posts"
+  },
   {
    "t": "09:04",
    "msg": "Zelfstandig 5 posts klaargezet voor 2026-12-19 (teksten uit de tekstbank)."
@@ -95,14 +103,6 @@
   {
    "t": "20:15",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "19:06",
-   "msg": "2026-12-16-2 online op instagram: 1 Korinthe 3:16"
-  },
-  {
-   "t": "19:06",
-   "msg": "2026-12-16-2 ook als story geplaatst"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 42,
+  "ig": 47,
   "fb": 0,
-  "totaal": 42,
-  "week": 16,
+  "totaal": 47,
+  "week": 21,
   "reeks": [
-   10,
    10,
    11,
    15,
@@ -161,14 +160,15 @@
    30,
    33,
    36,
-   42
+   42,
+   47
   ]
  },
  "top_post": {
   "ref": "Jesaja 40:31",
   "thumb": "thumbs/2026-12-13-4.jpg",
   "bereik": 247,
-  "score": 2.26,
+  "score": 2.21,
   "formaat": "video"
  },
  "snel_leren": null
