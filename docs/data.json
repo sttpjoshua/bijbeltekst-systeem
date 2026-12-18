@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-18T12:01",
+ "gegenereerd": "2026-12-18T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1782,7 +1782,7 @@
    "ref": "Psalm 73:26",
    "tekst": "Bezwijkt mijn vlees en mijn hart, zo is God de Rotssteen mijns harten, en mijn Deel in eeuwigheid.",
    "hook": "Wat houdt jou overeind?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "troost",
@@ -1831,10 +1831,12 @@
    ],
    "thumb": "thumbs/2026-12-18-5.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/3129282734087590"
+    "facebook": "https://www.facebook.com/3129282734087590",
+    "instagram": "https://www.instagram.com/reel/DhFn_FEgZNH/"
    },
    "totaal": {
     "views": 0,
@@ -1898,7 +1900,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-18T06:32+01:00"
+    "facebook": "2026-12-18T06:32+01:00",
+    "instagram": "2026-12-18T12:17+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -42325,16 +42328,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-16T01:21:32",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 10 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "2026-12-16T06:31:50",
-   "soort": "info",
-   "tekst": "2026-12-16-1 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-16T06:31:50",
    "soort": "info",
    "tekst": "2026-12-16-1 online op instagram: Jesaja 52:7"
@@ -42623,6 +42616,16 @@
    "t": "2026-12-18T11:32:45",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-18T12:17:21",
+   "soort": "info",
+   "tekst": "2026-12-18-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-18T12:17:21",
+   "soort": "info",
+   "tekst": "2026-12-18-5 online op instagram: Psalm 73:26"
   }
  ],
  "recente_fouten": [],
@@ -42767,9 +42770,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-18T06:32",
+   "ok": "2026-12-18T12:17",
    "laatst_ok": true,
-   "detail": "Lukas 1:46-47 geplaatst",
+   "detail": "Psalm 73:26 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -43108,7 +43111,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
+   "posts": 31,
    "reach": 3884,
    "views": 4386,
    "likes": 92,
@@ -48997,8 +49000,8 @@
      },
      {
       "optie": "situatie",
-      "online": 12,
-      "gepland": 9,
+      "online": 13,
+      "gepland": 8,
       "n": 54,
       "gem": 1.59,
       "oordeel": "waarschijnlijk beter"
