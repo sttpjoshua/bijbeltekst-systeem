@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-18T14:31",
+ "gegenereerd": "2026-12-18T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -898,7 +898,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 145:9",
    "caption": "Twijfel jij weleens of God nog van je houdt?\n\n\"Noch hoogte, noch diepte, noch enig ander schepsel ons zal kunnen scheiden van de liefde Gods, welke is in Christus Jezus, onzen Heere.\"\nRomeinen 8:39\n\nNiets scheidt je van Gods liefde.\n\nWat maakt jou soms onzeker over Gods liefde?",
    "uitleg": "Niets, hoog of diep of wat dan ook, kan ons scheiden van Gods liefde in Jezus.",
    "media": "docs/media/2026-12/2026-12-20-5.mp4",
@@ -991,7 +991,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Filippenzen 1:3",
    "caption": "Waar begint jouw ochtend mee?\n\n\"Verzadig ons in den morgenstond met Uw goedertierenheid, zo zullen wij juichen, en verblijd zijn in al onze dagen.\"\nPsalm 90:14\n\nBegin je dag met Gods liefde.\n\nWaarmee begin jij meestal je dag?",
    "uitleg": "Vul ons elke ochtend met Uw liefde, dan zijn we blij, alle dagen.",
    "media": "docs/media/2026-12/2026-12-20-4.mp4",
@@ -1084,7 +1084,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 126:3",
    "caption": "Waar ben jij vandaag dankbaar voor, ondanks alles?\n\n\"Dankt God in alles; want dit is de wil van God in Christus Jezus over u.\"\n1 Thessalonicenzen 5:18\n\nOok op een zware dag is er iets om dankbaar voor te zijn.\n\nWaar kun jij vandaag dankbaar voor zijn, ondanks alles?",
    "uitleg": "Dank God in alle omstandigheden. Dat is wat Hij voor je wil.",
    "media": "docs/media/2026-12/2026-12-20-3.mp4",
@@ -1175,7 +1175,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 104:33",
    "caption": "Wat is jouw lievelingsmaaltijd?\n\n\"Ga dan heen, eet uw brood met vreugde, en drink uw wijn van goeder harte; want God heeft alrede een behagen aan uw werken.\"\nPrediker 9:7\n\nGenieten mag. Het is een gave van God.\n\nWanneer heb jij voor het laatst echt genoten van een maaltijd?",
    "uitleg": "Eet je brood met plezier en geniet. God vindt het goed.",
    "media": "docs/media/2026-12/2026-12-20-2.mp4",
@@ -1545,7 +1545,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": "Psalm 90:14",
+   "reserve_ref": "Psalm 10:17",
    "caption": "Kun jij ook dankbaar zijn bij de gewone dingen?\n\n\"En al wat gij doet met woorden of met werken, doet het alles in de Naam van de Heere Jezus, dankende God en de Vader door Hem.\"\nKolossenzen 3:17\n\nAlles mag met een dankbaar hart.\n\nBij welke gewone klus kun jij vandaag dankbaar zijn?",
    "uitleg": "Wat je ook zegt of doet, doe het met Jezus en met een dankbaar hart.",
    "media": "docs/media/2026-12/2026-12-19-3.mp4",
@@ -42351,16 +42351,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-16T06:32:00",
-   "soort": "info",
-   "tekst": "2026-12-16-5 online op facebook: Psalm 148:3"
-  },
-  {
-   "t": "2026-12-16T06:32:09",
-   "soort": "info",
-   "tekst": "2026-12-16-3 online op facebook: Psalm 147:7"
-  },
-  {
    "t": "2026-12-16T07:02:41",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-18 (teksten uit de tekstbank)."
@@ -42649,6 +42639,16 @@
    "t": "2026-12-18T13:31:04",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-18T14:34:09",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); GitHub Actions vult muziek aan"
+  },
+  {
+   "t": "2026-12-18T14:34:09",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 19 en 20 dec gecontroleerd (zelfstandig gemaakt, alle gerenderd), reserveverzen voor 20 dec ingevuld, dubbel reservevers bij 19 dec vervangen, tekstbank 39 dagen"
   }
  ],
  "recente_fouten": [],
@@ -42844,9 +42844,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-17T14:34",
+   "ok": "2026-12-18T14:34",
    "laatst_ok": true,
-   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
+   "detail": "10 posts voor 19 en 20 dec klaargezet"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",
