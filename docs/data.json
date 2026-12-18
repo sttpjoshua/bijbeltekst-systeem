@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-18T19:04",
+ "gegenereerd": "2026-12-18T20:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1937,7 +1937,7 @@
    "ref": "Romeinen 14:19",
    "tekst": "Zo dan laat ons najagen, hetgeen tot den vrede, en hetgeen tot de stichting onder elkander dient.",
    "hook": "Wil jij liever gelijk of vrede?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "vrede_rust",
@@ -1985,8 +1985,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-18-4.mp4"
    ],
    "thumb": "thumbs/2026-12-18-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhGgoqDhxqg/",
+    "facebook": "https://www.facebook.com/1146460051491789"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2017,11 +2023,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-18T20:32+01:00",
+    "facebook": "2026-12-18T20:33+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-18T20:32+01:00"
   },
   {
    "id": "2026-12-18-3",
@@ -2105,6 +2114,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-18T19:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2143,6 +2162,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -2220,9 +2250,9 @@
     "instagram": "https://www.instagram.com/reel/DhGWkf-uq_K/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 16,
+    "reach": 11,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -2238,6 +2268,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-18T19:01+01:00"
+    },
+    "instagram": {
+     "views": 16,
+     "reach": 11,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2276,6 +2316,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 16,
+      "reach": 11,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -2371,6 +2422,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-18T19:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {
@@ -2411,6 +2472,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -42397,26 +42469,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-16T14:33:13",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gecloned (add_repo ontbreekt in deze sessie); GitHub Actions vult muziek aan"
-  },
-  {
-   "t": "2026-12-16T14:38:40",
-   "soort": "info",
-   "tekst": "Zelf opgelost: reserveverzen kozen soms een vers dat al reserve was op een andere dag of uitgesloten was (topper-regel hief de uitsluiting op); uitsluiting geldt nu altijd"
-  },
-  {
-   "t": "2026-12-16T14:38:40",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 17 en 18 dec gecontroleerd (zelfstandig gemaakt, alle gerenderd), reserveverzen klaargezet, tekstbank aangevuld met 61 verzen (nu 41 dagen voorraad)"
-  },
-  {
-   "t": "2026-12-16T16:21:41",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 14 posts"
-  },
-  {
    "t": "2026-12-16T17:47:26",
    "soort": "info",
    "tekst": "2026-12-16-4 ook als story geplaatst"
@@ -42695,6 +42747,26 @@
    "t": "2026-12-18T19:04:27",
    "soort": "info",
    "tekst": "2026-12-18-2 online op instagram: Psalm 91:2"
+  },
+  {
+   "t": "2026-12-18T20:11:54",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-18T20:32:56",
+   "soort": "info",
+   "tekst": "2026-12-18-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-18T20:32:56",
+   "soort": "info",
+   "tekst": "2026-12-18-4 online op instagram: Romeinen 14:19"
+  },
+  {
+   "t": "2026-12-18T20:33:05",
+   "soort": "info",
+   "tekst": "2026-12-18-4 online op facebook: Romeinen 14:19"
   }
  ],
  "recente_fouten": [],
@@ -42839,9 +42911,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-18T19:04",
+   "ok": "2026-12-18T20:32",
    "laatst_ok": true,
-   "detail": "Psalm 91:2 geplaatst",
+   "detail": "Romeinen 14:19 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -42868,15 +42940,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-18T19:01",
+   "ok": "2026-12-18T20:11",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-18T19:03",
+   "ok": "2026-12-18T20:33",
    "laatst_ok": true,
-   "detail": "Jesaja 57:19 geplaatst",
+   "detail": "Romeinen 14:19 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -42898,7 +42970,7 @@
    "fout": "2026-12-09T18:59",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-18T13:03"
+   "ok": "2026-12-18T19:04"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -43180,10 +43252,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 34,
-   "reach": 4110,
-   "views": 4660,
-   "likes": 98,
+   "posts": 35,
+   "reach": 4121,
+   "views": 4676,
+   "likes": 99,
    "comments": 0,
    "saves": 13,
    "shares": 4
@@ -49077,8 +49149,8 @@
      },
      {
       "optie": "markeren",
-      "online": 15,
-      "gepland": 4,
+      "online": 16,
+      "gepland": 3,
       "n": 79,
       "gem": 1.67,
       "oordeel": "waarschijnlijk beter"
@@ -49145,19 +49217,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-18-4",
-    "ref": "Romeinen 14:19",
-    "datum": "2026-12-18",
-    "tijdslot": "20:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-19-1",
     "ref": "Mattheüs 1:21",
