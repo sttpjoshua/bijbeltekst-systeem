@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-19T12:01",
+ "gegenereerd": "2026-12-19T12:18",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1922,8 +1922,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-19-4.mp4"
    ],
    "thumb": "thumbs/2026-12-19-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhIM3E8hwEj/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1954,11 +1958,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-19T12:18+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-19T12:18+01:00"
   },
   {
    "id": "2026-12-19-3",
@@ -2152,7 +2158,7 @@
    "ref": "Mattheüs 1:21",
    "tekst": "En zij zal een Zoon baren, en gij zult Zijn naam heten JEZUS; want Hij zal Zijn volk zalig maken van hun zonden.",
    "hook": "Advent, dag 21. Goedemorgen. Neem dit mee in je dag.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "perzik",
     "thema": "hoop",
@@ -2200,10 +2206,12 @@
    ],
    "thumb": "thumbs/2026-12-19-1.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhHlRF2xaED/"
+    "instagram": "https://www.instagram.com/reel/DhHlRF2xaED/",
+    "facebook": "https://www.facebook.com/1025777333924900"
    },
    "totaal": {
     "views": 83,
@@ -2267,7 +2275,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-19T06:32+01:00"
+    "instagram": "2026-12-19T06:32+01:00",
+    "facebook": "2026-12-19T12:16+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -43205,21 +43214,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-16T20:31:02",
-   "soort": "info",
-   "tekst": "2026-12-16-4 online op facebook: Klaagliederen 3:22"
-  },
-  {
-   "t": "2026-12-16T20:33:09",
-   "soort": "info",
-   "tekst": "2026-12-16-3 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-16T20:33:09",
-   "soort": "info",
-   "tekst": "2026-12-16-3 online op instagram: Psalm 147:7"
-  },
-  {
    "t": "2026-12-16T21:46:17",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -43503,6 +43497,21 @@
    "t": "2026-12-19T11:01:47",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-19T12:16:20",
+   "soort": "info",
+   "tekst": "2026-12-19-1 online op facebook: Mattheüs 1:21"
+  },
+  {
+   "t": "2026-12-19T12:18:23",
+   "soort": "info",
+   "tekst": "2026-12-19-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-19T12:18:23",
+   "soort": "info",
+   "tekst": "2026-12-19-4 online op instagram: 1 Johannes 4:9"
   }
  ],
  "recente_fouten": [],
@@ -43647,9 +43656,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-19T06:32",
+   "ok": "2026-12-19T12:18",
    "laatst_ok": true,
-   "detail": "Mattheüs 1:21 geplaatst",
+   "detail": "1 Johannes 4:9 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -43682,9 +43691,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-18T20:33",
+   "ok": "2026-12-19T12:16",
    "laatst_ok": true,
-   "detail": "Romeinen 14:19 geplaatst",
+   "detail": "Mattheüs 1:21 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -43994,10 +44003,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
-   "reach": 3890,
-   "views": 4422,
-   "likes": 96,
+   "posts": 31,
+   "reach": 3964,
+   "views": 4505,
+   "likes": 98,
    "comments": 0,
    "saves": 12,
    "shares": 4
@@ -49891,8 +49900,8 @@
      },
      {
       "optie": "markeren",
-      "online": 16,
-      "gepland": 7,
+      "online": 17,
+      "gepland": 6,
       "n": 81,
       "gem": 1.57,
       "oordeel": "waarschijnlijk beter"
