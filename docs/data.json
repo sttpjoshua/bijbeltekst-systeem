@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-19T07:31",
+ "gegenereerd": "2026-12-19T07:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1744,8 +1744,27 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DhHlRF2xaED/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 16,
+    "reach": 10,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 16,
+     "reach": 10,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -1773,7 +1792,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 16,
+      "reach": 10,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-19T06:32+01:00"
    },
@@ -42529,11 +42560,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-16T19:04:04",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-12-16T19:06:14",
    "soort": "info",
    "tekst": "2026-12-16-2 ook als story geplaatst"
@@ -42827,6 +42853,11 @@
    "t": "2026-12-19T06:32:04",
    "soort": "info",
    "tekst": "2026-12-19-1 online op instagram: Mattheüs 1:21"
+  },
+  {
+   "t": "2026-12-19T07:46:05",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
