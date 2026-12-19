@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-19T17:31",
+ "gegenereerd": "2026-12-19T17:47",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1829,8 +1829,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-19-5.mp4"
    ],
    "thumb": "thumbs/2026-12-19-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhIyiCEychA/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1861,11 +1865,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-19T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-19T17:47+01:00"
   },
   {
    "id": "2026-12-19-4",
@@ -1873,7 +1879,7 @@
    "ref": "1 Johannes 4:9",
    "tekst": "Hierin is de liefde Gods jegens ons geopenbaard, dat God Zijn eniggeboren Zoon gezonden heeft in de wereld, opdat wij zouden leven door Hem.",
    "hook": "Hoe laat jij liefde zien?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "liefde",
@@ -1923,10 +1929,12 @@
    ],
    "thumb": "thumbs/2026-12-19-4.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhIM3E8hwEj/"
+    "instagram": "https://www.instagram.com/reel/DhIM3E8hwEj/",
+    "facebook": "https://www.facebook.com/2416668849070357"
    },
    "totaal": {
     "views": 52,
@@ -1990,7 +1998,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-19T12:18+01:00"
+    "instagram": "2026-12-19T12:18+01:00",
+    "facebook": "2026-12-19T17:46+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2052,8 +2061,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-19-3.mp4"
    ],
    "thumb": "thumbs/2026-12-19-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/3080462915622806"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2084,11 +2097,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-19T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-19T17:47+01:00"
   },
   {
    "id": "2026-12-19-2",
@@ -43266,26 +43281,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-17T06:33:02",
-   "soort": "info",
-   "tekst": "2026-12-17-2 online op facebook: Spreuken 24:14"
-  },
-  {
-   "t": "2026-12-17T07:45:46",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-17T09:04:42",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-19 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-17T11:56:46",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 14 posts"
-  },
-  {
    "t": "2026-12-17T11:58:35",
    "soort": "info",
    "tekst": "Opgeruimd: media van 8 oude posts verwijderd (voorvertoning bewaard)"
@@ -43564,6 +43559,26 @@
    "t": "2026-12-19T14:34:25",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 20 en 21 dec gecontroleerd (zelfstandig gemaakt, alle gerenderd), reserveverzen voor 21 dec ingevuld, tekstbank 39 dagen, geen fouten afgelopen 24 uur"
+  },
+  {
+   "t": "2026-12-19T17:46:06",
+   "soort": "info",
+   "tekst": "2026-12-19-4 online op facebook: 1 Johannes 4:9"
+  },
+  {
+   "t": "2026-12-19T17:47:48",
+   "soort": "info",
+   "tekst": "2026-12-19-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-19T17:47:48",
+   "soort": "info",
+   "tekst": "2026-12-19-5 online op instagram: Psalm 136:26"
+  },
+  {
+   "t": "2026-12-19T17:47:55",
+   "soort": "info",
+   "tekst": "2026-12-19-3 online op facebook: Kolossenzen 3:17"
   }
  ],
  "recente_fouten": [],
@@ -43708,9 +43723,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-19T12:18",
+   "ok": "2026-12-19T17:47",
    "laatst_ok": true,
-   "detail": "1 Johannes 4:9 geplaatst",
+   "detail": "Psalm 136:26 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -43743,9 +43758,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-19T12:16",
+   "ok": "2026-12-19T17:47",
    "laatst_ok": true,
-   "detail": "Mattheüs 1:21 geplaatst",
+   "detail": "Kolossenzen 3:17 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -44055,10 +44070,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 31,
-   "reach": 4022,
-   "views": 4563,
-   "likes": 98,
+   "posts": 32,
+   "reach": 4060,
+   "views": 4615,
+   "likes": 99,
    "comments": 0,
    "saves": 12,
    "shares": 4
@@ -49944,8 +49959,8 @@
      },
      {
       "optie": "situatie",
-      "online": 14,
-      "gepland": 8,
+      "online": 15,
+      "gepland": 7,
       "n": 56,
       "gem": 1.57,
       "oordeel": "waarschijnlijk beter"
