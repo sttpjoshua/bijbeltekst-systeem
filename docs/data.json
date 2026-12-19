@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-19T20:15",
+ "gegenereerd": "2026-12-19T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1780,7 +1780,7 @@
    "ref": "Psalm 136:26",
    "tekst": "Looft den God des hemels; want Zijn goedertierenheid is in der eeuwigheid.",
    "hook": "Wat blijft er als al het andere verandert?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "dankbaarheid",
@@ -1830,10 +1830,12 @@
    ],
    "thumb": "thumbs/2026-12-19-5.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhIyiCEychA/"
+    "instagram": "https://www.instagram.com/reel/DhIyiCEychA/",
+    "facebook": "https://www.facebook.com/2174632973149614"
    },
    "totaal": {
     "views": 62,
@@ -1899,7 +1901,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-19T17:47+01:00"
+    "instagram": "2026-12-19T17:47+01:00",
+    "facebook": "2026-12-19T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2066,7 +2069,7 @@
    "ref": "Kolossenzen 3:17",
    "tekst": "En al wat gij doet met woorden of met werken, doet het alles in de Naam van de Heere Jezus, dankende God en de Vader door Hem.",
    "hook": "Kun jij ook dankbaar zijn bij de gewone dingen?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "dankbaarheid",
@@ -2116,10 +2119,12 @@
    ],
    "thumb": "thumbs/2026-12-19-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/3080462915622806"
+    "facebook": "https://www.facebook.com/3080462915622806",
+    "instagram": "https://www.instagram.com/reel/DhJFcHDswn-/"
    },
    "totaal": {
     "views": 0,
@@ -2183,7 +2188,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-19T17:47+01:00"
+    "facebook": "2026-12-19T17:47+01:00",
+    "instagram": "2026-12-19T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2196,7 +2202,7 @@
    "ref": "Johannes 15:11",
    "tekst": "Deze dingen heb Ik tot u gesproken, opdat Mijn blijdschap in u blijve, en uw blijdschap vervuld worde.",
    "hook": "Wat maakt jou van binnen echt blij?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "dankbaarheid",
@@ -2246,10 +2252,12 @@
    ],
    "thumb": "thumbs/2026-12-19-2.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhI7ezNupwm/"
+    "instagram": "https://www.instagram.com/reel/DhI7ezNupwm/",
+    "facebook": "https://www.facebook.com/1504605468524151"
    },
    "totaal": {
     "views": 30,
@@ -2315,7 +2323,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-19T19:06+01:00"
+    "instagram": "2026-12-19T19:06+01:00",
+    "facebook": "2026-12-19T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -43405,26 +43414,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-17T13:31:12",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-17T14:33:34",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); GitHub Actions vult muziek aan"
-  },
-  {
-   "t": "2026-12-17T14:34:18",
-   "soort": "info",
-   "tekst": "Dagelijkse run: 10 posts voor 18 en 19 dec gecontroleerd (zelfstandig gemaakt, alle gerenderd), reserveverzen voor 19 dec ingevuld, tekstbank 40 dagen, geen fouten in 24 uur"
-  },
-  {
-   "t": "2026-12-17T17:47:07",
-   "soort": "info",
-   "tekst": "2026-12-17-3 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-17T17:47:07",
    "soort": "info",
    "tekst": "2026-12-17-3 online op instagram: Psalm 146:5"
@@ -43703,6 +43692,26 @@
    "t": "2026-12-19T20:15:50",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-19T20:31:15",
+   "soort": "info",
+   "tekst": "2026-12-19-5 online op facebook: Psalm 136:26"
+  },
+  {
+   "t": "2026-12-19T20:31:21",
+   "soort": "info",
+   "tekst": "2026-12-19-2 online op facebook: Johannes 15:11"
+  },
+  {
+   "t": "2026-12-19T20:32:34",
+   "soort": "info",
+   "tekst": "2026-12-19-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-19T20:32:34",
+   "soort": "info",
+   "tekst": "2026-12-19-3 online op instagram: Kolossenzen 3:17"
   }
  ],
  "recente_fouten": [],
@@ -43847,9 +43856,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-19T19:06",
+   "ok": "2026-12-19T20:32",
    "laatst_ok": true,
-   "detail": "Johannes 15:11 geplaatst",
+   "detail": "Kolossenzen 3:17 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -43882,9 +43891,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-19T17:47",
+   "ok": "2026-12-19T20:31",
    "laatst_ok": true,
-   "detail": "Kolossenzen 3:17 geplaatst",
+   "detail": "Johannes 15:11 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -44194,10 +44203,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 32,
-   "reach": 4090,
-   "views": 4650,
-   "likes": 100,
+   "posts": 35,
+   "reach": 4150,
+   "views": 4742,
+   "likes": 105,
    "comments": 0,
    "saves": 12,
    "shares": 4
@@ -50083,16 +50092,16 @@
      },
      {
       "optie": "situatie",
-      "online": 15,
-      "gepland": 7,
+      "online": 17,
+      "gepland": 5,
       "n": 57,
       "gem": 1.56,
       "oordeel": "waarschijnlijk beter"
      },
      {
       "optie": "markeren",
-      "online": 17,
-      "gepland": 6,
+      "online": 18,
+      "gepland": 5,
       "n": 82,
       "gem": 1.57,
       "oordeel": "waarschijnlijk beter"
