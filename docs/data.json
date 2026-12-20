@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-20T14:31",
+ "gegenereerd": "2026-12-20T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -900,7 +900,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 62:9",
    "caption": "Waar zag jij vandaag iets goeds?\n\n\"De HEERE is aan allen goed, en Zijn barmhartigheden zijn over al Zijn werken.\"\nPsalm 145:9\n\nGod is goed voor iedereen.\n\nWaar zie jij Gods goedheid om je heen?",
    "uitleg": "God is goed voor iedereen. Zijn liefde is over alles wat Hij maakte.",
    "media": "docs/media/2026-12/2026-12-22-5.mp4",
@@ -993,7 +993,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 103:8",
    "caption": "Aan wie denk jij vandaag met een glimlach?\n\n\"Ik dank mijn God, zo dikwijls als ik uwer gedenk.\"\nFilippenzen 1:3\n\nMensen zijn een cadeau van God.\n\nVoor wie ben jij God dankbaar?",
    "uitleg": "Elke keer als ik aan jullie denk, dank ik God.",
    "media": "docs/media/2026-12/2026-12-22-4.mp4",
@@ -1084,7 +1084,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 20:5",
    "caption": "Welk lied raakt jou altijd weer?\n\n\"Ik zal den HEERE zingen in mijn leven; ik zal mijn God psalmzingen, terwijl ik nog ben.\"\nPsalm 104:33\n\nDank is een levenshouding.\n\nWelk lied zing jij het liefst voor God?",
    "uitleg": "Zolang ik leef, zing ik voor God.",
    "media": "docs/media/2026-12/2026-12-22-3.mp4",
@@ -1176,7 +1176,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 91:4",
    "caption": "Waar zou jouw lied vandaag over gaan?\n\n\"Zingt den HEERE een nieuw lied; zingt de HEERE, gij ganse aarde!\"\nPsalm 96:1\n\nElke dag een nieuw lied.\n\nWaar zou jouw nieuwe lied over gaan?",
    "uitleg": "Zing een nieuw lied voor God, de hele aarde!",
    "media": "docs/media/2026-12/2026-12-22-2.mp4",
@@ -44236,16 +44236,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-18T06:32:19",
-   "soort": "info",
-   "tekst": "2026-12-18-5 online op facebook: Psalm 73:26"
-  },
-  {
-   "t": "2026-12-18T06:32:28",
-   "soort": "info",
-   "tekst": "2026-12-18-2 online op facebook: Psalm 91:2"
-  },
-  {
    "t": "2026-12-18T07:46:09",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
@@ -44534,6 +44524,16 @@
    "t": "2026-12-20T13:30:59",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-20T14:34:11",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); niet nodig, posts waren al door het systeem gemaakt"
+  },
+  {
+   "t": "2026-12-20T14:34:11",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 5 posts voor 21 dec en 5 voor 22 dec gecontroleerd, reserveverzen 22 dec ingevuld"
   }
  ],
  "recente_fouten": [],
@@ -44729,9 +44729,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-19T14:34",
+   "ok": "2026-12-20T14:34",
    "laatst_ok": true,
-   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
+   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet (automatisch gemaakt, gecontroleerd)"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",
