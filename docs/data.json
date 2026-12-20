@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-20T20:01",
+ "gegenereerd": "2026-12-20T20:05",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2252,8 +2252,37 @@
     "instagram": "https://www.instagram.com/reel/DhLgMpEB4YY/",
     "facebook": "https://www.facebook.com/1647898836483589"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 24,
+    "reach": 14,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 24,
+     "reach": 14,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2281,7 +2310,30 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 24,
+      "reach": 14,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-20T19:04+01:00",
     "facebook": "2026-12-20T19:04+01:00"
@@ -44332,11 +44384,6 @@
   {
    "t": "2026-12-18T17:48:26",
    "soort": "info",
-   "tekst": "2026-12-18-3 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-18T17:48:26",
-   "soort": "info",
    "tekst": "2026-12-18-3 online op instagram: Jesaja 57:19"
   },
   {
@@ -44628,6 +44675,11 @@
    "t": "2026-12-20T19:04:55",
    "soort": "info",
    "tekst": "2026-12-20-2 online op facebook: Prediker 9:7"
+  },
+  {
+   "t": "2026-12-20T20:05:08",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -44801,7 +44853,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-20T20:01",
+   "ok": "2026-12-20T20:05",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
@@ -45126,8 +45178,8 @@
  "weken": {
   "deze": {
    "posts": 33,
-   "reach": 3824,
-   "views": 4352,
+   "reach": 3838,
+   "views": 4376,
    "likes": 110,
    "comments": 0,
    "saves": 12,
