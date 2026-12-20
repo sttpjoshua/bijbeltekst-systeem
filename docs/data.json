@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-20T12:01",
+ "gegenereerd": "2026-12-20T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1830,8 +1830,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-20-5.mp4"
    ],
    "thumb": "thumbs/2026-12-20-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhKxiDjirXd/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1862,11 +1866,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-20T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-20T12:17+01:00"
   },
   {
    "id": "2026-12-20-4",
@@ -44197,16 +44203,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-17T21:45:51",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-18T06:32:07",
-   "soort": "info",
-   "tekst": "2026-12-18-1 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-18T06:32:07",
    "soort": "info",
    "tekst": "2026-12-18-1 online op instagram: Lukas 1:46-47"
@@ -44495,6 +44491,16 @@
    "t": "2026-12-20T11:08:06",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-20T12:17:11",
+   "soort": "info",
+   "tekst": "2026-12-20-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-20T12:17:11",
+   "soort": "info",
+   "tekst": "2026-12-20-5 online op instagram: Romeinen 8:39"
   }
  ],
  "recente_fouten": [],
@@ -44639,9 +44645,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-20T06:32",
+   "ok": "2026-12-20T12:17",
    "laatst_ok": true,
-   "detail": "Lukas 1:68 geplaatst",
+   "detail": "Romeinen 8:39 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
