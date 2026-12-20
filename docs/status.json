@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:02:28",
+ "updated": "2026-12-20T06:32:20",
  "agents": {
   "verskiezer": {
    "t": "2026-12-19T09:03:45",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-19T20:32:34",
-   "task": "Postte Kolossenzen 3:17 op instagram",
+   "t": "2026-12-20T06:32:19",
+   "task": "Postte 1 Thessalonicenzen 5:18 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,9 +38,9 @@
   }
  },
  "stats": {
-  "posts_today": 5,
+  "posts_today": 0,
   "posts_total": 211,
-  "reach_7d": 4095,
+  "reach_7d": 3498,
   "best_time": "20:30",
   "next_post": "2026-12-20T06:30:00"
  },
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:32",
+   "msg": "2026-12-20-3 online op facebook: 1 Thessalonicenzen 5:18"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-20-1 online op instagram: Lukas 1:68"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-20-1 ook als story geplaatst"
+  },
   {
    "t": "21:46",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -91,18 +103,6 @@
   {
    "t": "19:06",
    "msg": "2026-12-19-2 ook als story geplaatst"
-  },
-  {
-   "t": "18:49",
-   "msg": "Eerste-uurcijfers van 3 posts vastgelegd"
-  },
-  {
-   "t": "17:47",
-   "msg": "2026-12-19-3 online op facebook: Kolossenzen 3:17"
-  },
-  {
-   "t": "17:47",
-   "msg": "2026-12-19-5 online op instagram: Psalm 136:26"
   }
  ],
  "lampen": [
@@ -146,7 +146,7 @@
   "ig": 49,
   "fb": 0,
   "totaal": 49,
-  "week": 19,
+  "week": 16,
   "reeks": [
    15,
    18,

@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-19T22:02",
+ "gegenereerd": "2026-12-20T06:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1554,8 +1554,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-20-3.mp4"
    ],
    "thumb": "thumbs/2026-12-20-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/2194071357866195"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1586,11 +1590,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-20T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-20T06:32+01:00"
   },
   {
    "id": "2026-12-20-2",
@@ -1736,8 +1742,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-20-1.mp4"
    ],
    "thumb": "thumbs/2026-12-20-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhKKEIWBNJH/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1768,11 +1778,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-20T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-20T06:32+01:00"
   },
   {
    "id": "2026-12-19-5",
@@ -43477,21 +43489,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-17T19:03:12",
-   "soort": "info",
-   "tekst": "2026-12-17-5 online op facebook: Psalm 130:5"
-  },
-  {
-   "t": "2026-12-17T19:05:02",
-   "soort": "info",
-   "tekst": "2026-12-17-1 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-17T19:05:02",
-   "soort": "info",
-   "tekst": "2026-12-17-1 online op instagram: Spreuken 24:3"
-  },
-  {
    "t": "2026-12-17T20:15:52",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -43775,6 +43772,21 @@
    "t": "2026-12-19T21:46:03",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-20T06:32:09",
+   "soort": "info",
+   "tekst": "2026-12-20-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-20T06:32:09",
+   "soort": "info",
+   "tekst": "2026-12-20-1 online op instagram: Lukas 1:68"
+  },
+  {
+   "t": "2026-12-20T06:32:19",
+   "soort": "info",
+   "tekst": "2026-12-20-3 online op facebook: 1 Thessalonicenzen 5:18"
   }
  ],
  "recente_fouten": [],
@@ -43919,9 +43931,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-19T20:32",
+   "ok": "2026-12-20T06:32",
    "laatst_ok": true,
-   "detail": "Kolossenzen 3:17 geplaatst",
+   "detail": "Lukas 1:68 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -43948,15 +43960,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-19T22:01",
+   "ok": "2026-12-19T23:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-19T20:31",
+   "ok": "2026-12-20T06:32",
    "laatst_ok": true,
-   "detail": "Johannes 15:11 geplaatst",
+   "detail": "1 Thessalonicenzen 5:18 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -43978,7 +43990,7 @@
    "fout": "2026-12-09T18:59",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-19T21:31"
+   "ok": "2026-12-19T22:02"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -44266,22 +44278,22 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 4303,
-   "views": 4912,
-   "likes": 106,
+   "posts": 30,
+   "reach": 3445,
+   "views": 3931,
+   "likes": 97,
    "comments": 0,
-   "saves": 12,
-   "shares": 4
+   "saves": 11,
+   "shares": 1
   },
   "vorige": {
    "posts": 35,
-   "reach": 3047,
-   "views": 3501,
-   "likes": 65,
+   "reach": 3250,
+   "views": 3737,
+   "likes": 54,
    "comments": 0,
    "saves": 10,
-   "shares": 2
+   "shares": 4
   }
  },
  "inzichten_data": [
@@ -49470,7 +49482,7 @@
   ],
   "zonder_tekst": 261,
   "mac": {
-   "t": "2026-12-19T18:35+00:00",
+   "t": "2026-12-20T02:29+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -50119,103 +50131,14 @@
   "uitschieter": true
  },
  "experimenten": {
-  "actief": true,
+  "actief": false,
   "van": "2026-12-13",
   "tot": "2026-12-19",
   "strikt": true,
   "snel": false,
   "snel_tot": null,
-  "onderdelen": [
-   {
-    "dimensie": "reel_stijl",
-    "opties": [
-     {
-      "optie": "klassiek",
-      "online": 0,
-      "gepland": 0,
-      "n": 0,
-      "gem": null,
-      "oordeel": "weinig data"
-     },
-     {
-      "optie": "kinetisch",
-      "online": 0,
-      "gepland": 0,
-      "n": 0,
-      "gem": null,
-      "oordeel": "weinig data"
-     },
-     {
-      "optie": "beeld",
-      "online": 0,
-      "gepland": 0,
-      "n": 0,
-      "gem": null,
-      "oordeel": "weinig data"
-     },
-     {
-      "optie": "situatie",
-      "online": 17,
-      "gepland": 5,
-      "n": 57,
-      "gem": 1.56,
-      "oordeel": "waarschijnlijk beter"
-     },
-     {
-      "optie": "markeren",
-      "online": 18,
-      "gepland": 5,
-      "n": 82,
-      "gem": 1.57,
-      "oordeel": "waarschijnlijk beter"
-     }
-    ]
-   }
-  ],
-  "vast": [
-   {
-    "dimensie": "achtergrondbron",
-    "optie": "beeld",
-    "n": 66,
-    "voorkeur": true
-   },
-   {
-    "dimensie": "hashtag_stijl",
-    "optie": "mix",
-    "n": 98,
-    "voorkeur": true
-   },
-   {
-    "dimensie": "hook_stijl",
-    "optie": "vraag",
-    "n": 88,
-    "voorkeur": true
-   },
-   {
-    "dimensie": "opening",
-    "optie": "stopper",
-    "n": 11,
-    "voorkeur": true
-   },
-   {
-    "dimensie": "reel_haak",
-    "optie": "geen",
-    "n": 139,
-    "voorkeur": true
-   },
-   {
-    "dimensie": "uitleg_op_beeld",
-    "optie": true,
-    "n": 103,
-    "voorkeur": true
-   },
-   {
-    "dimensie": "vraag_onderaan",
-    "optie": true,
-    "n": 137,
-    "voorkeur": true
-   }
-  ],
+  "onderdelen": [],
+  "vast": [],
   "tests": [
    {
     "naam": "meelees-stijl",
