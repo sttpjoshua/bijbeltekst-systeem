@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-20T17:30",
+ "gegenereerd": "2026-12-20T17:48",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1913,7 +1913,7 @@
    "ref": "Psalm 90:14",
    "tekst": "Verzadig ons in den morgenstond met Uw goedertierenheid, zo zullen wij juichen, en verblijd zijn in al onze dagen.",
    "hook": "Waar begint jouw ochtend mee?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "dankbaarheid",
@@ -1962,8 +1962,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-20-4.mp4"
    ],
    "thumb": "thumbs/2026-12-20-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhLXUQOqTdo/",
+    "facebook": "https://www.facebook.com/1849760956256339"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1994,11 +2000,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-20T17:47+01:00",
+    "facebook": "2026-12-20T17:48+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-20T17:47+01:00"
   },
   {
    "id": "2026-12-20-3",
@@ -2227,7 +2236,7 @@
    "ref": "Lukas 1:68",
    "tekst": "Geloofd zij de Heere, de God Israels, want Hij heeft bezocht, en verlossing te weeg gebracht Zijn volke.",
    "hook": "Advent, dag 22. De dag is nog jong. Begin hier.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "zonsopgang",
     "thema": "dankbaarheid",
@@ -2275,10 +2284,12 @@
    ],
    "thumb": "thumbs/2026-12-20-1.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhKKEIWBNJH/"
+    "instagram": "https://www.instagram.com/reel/DhKKEIWBNJH/",
+    "facebook": "https://www.facebook.com/1158301596950152"
    },
    "totaal": {
     "views": 152,
@@ -2342,7 +2353,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-20T06:32+01:00"
+    "instagram": "2026-12-20T06:32+01:00",
+    "facebook": "2026-12-20T17:45+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -44236,26 +44248,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-18T07:46:09",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-18T09:04:14",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-20 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-18T11:31:02",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 18 posts"
-  },
-  {
-   "t": "2026-12-18T11:32:45",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
    "t": "2026-12-18T12:17:21",
    "soort": "info",
    "tekst": "2026-12-18-5 ook als story geplaatst"
@@ -44534,6 +44526,26 @@
    "t": "2026-12-20T14:34:11",
    "soort": "info",
    "tekst": "Dagelijkse run: 5 posts voor 21 dec en 5 voor 22 dec gecontroleerd, reserveverzen 22 dec ingevuld"
+  },
+  {
+   "t": "2026-12-20T17:45:59",
+   "soort": "info",
+   "tekst": "2026-12-20-1 online op facebook: Lukas 1:68"
+  },
+  {
+   "t": "2026-12-20T17:47:53",
+   "soort": "info",
+   "tekst": "2026-12-20-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-20T17:47:53",
+   "soort": "info",
+   "tekst": "2026-12-20-4 online op instagram: Psalm 90:14"
+  },
+  {
+   "t": "2026-12-20T17:48:02",
+   "soort": "info",
+   "tekst": "2026-12-20-4 online op facebook: Psalm 90:14"
   }
  ],
  "recente_fouten": [],
@@ -44678,9 +44690,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-20T12:17",
+   "ok": "2026-12-20T17:47",
    "laatst_ok": true,
-   "detail": "Romeinen 8:39 geplaatst",
+   "detail": "Psalm 90:14 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -44713,9 +44725,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-20T06:32",
+   "ok": "2026-12-20T17:48",
    "laatst_ok": true,
-   "detail": "1 Thessalonicenzen 5:18 geplaatst",
+   "detail": "Psalm 90:14 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -45031,12 +45043,12 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
-   "reach": 3667,
-   "views": 4173,
-   "likes": 103,
+   "posts": 32,
+   "reach": 3807,
+   "views": 4325,
+   "likes": 109,
    "comments": 0,
-   "saves": 11,
+   "saves": 12,
    "shares": 1
   },
   "vorige": {
@@ -50920,8 +50932,8 @@
      },
      {
       "optie": "zonsopgang",
-      "online": 0,
-      "gepland": 1,
+      "online": 1,
+      "gepland": 0,
       "n": 10,
       "gem": 0.42,
       "oordeel": "waarschijnlijk slechter"
@@ -51016,8 +51028,8 @@
      },
      {
       "optie": "schaduw_groen",
-      "online": 0,
-      "gepland": 5,
+      "online": 1,
+      "gepland": 4,
       "n": 27,
       "gem": 1.82,
       "oordeel": "waarschijnlijk beter"
@@ -51092,19 +51104,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-20-4",
-    "ref": "Psalm 90:14",
-    "datum": "2026-12-20",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-21-1",
     "ref": "Jesaja 30:18",
