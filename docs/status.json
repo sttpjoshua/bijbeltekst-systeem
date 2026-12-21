@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:31:27",
+ "updated": "2026-12-21T17:47:15",
  "agents": {
   "verskiezer": {
    "t": "2026-12-21T09:03:10",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-21T12:17:40",
-   "task": "Postte Psalm 92:5 op instagram",
+   "t": "2026-12-21T17:47:15",
+   "task": "Postte Psalm 118:1 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 1,
-  "posts_total": 217,
+  "posts_today": 3,
+  "posts_total": 219,
   "reach_7d": 3919,
   "best_time": "19:00",
-  "next_post": "2026-12-21T12:15:00"
+  "next_post": "2026-12-21T19:00:00"
  },
  "learned": "De kortere reels (sinds 13 dec, nu gemiddeld 16 s) worden ongeveer even lang bekeken (3,1 s), maar daarmee wel een groter deel van de video (ongeveer 20% tegen 16%). Een voorzichtig goed teken, nog niet zeker na een week.",
  "platforms": {
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "17:47",
+   "msg": "2026-12-21-3 online op instagram: Psalm 118:1"
+  },
+  {
+   "t": "17:47",
+   "msg": "2026-12-21-3 ook als story geplaatst"
+  },
+  {
+   "t": "17:46",
+   "msg": "2026-12-21-4 online op facebook: Psalm 92:5"
+  },
   {
    "t": "14:34",
    "msg": "Dagelijkse run: 5 posts voor 22 dec en 5 voor 23 dec gecontroleerd, reserveverzen 23 dec ingevuld (en 22-4 ver"
@@ -91,18 +103,6 @@
   {
    "t": "12:16",
    "msg": "2026-12-21-1 online op facebook: Jesaja 30:18"
-  },
-  {
-   "t": "12:08",
-   "msg": "Statistieken lezen werkt"
-  },
-  {
-   "t": "12:08",
-   "msg": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
-  },
-  {
-   "t": "12:08",
-   "msg": "Token heeft alle rechten, ook voor statistieken"
   }
  ],
  "lampen": [
