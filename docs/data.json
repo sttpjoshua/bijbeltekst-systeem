@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-21T20:16",
+ "gegenereerd": "2026-12-21T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2258,7 +2258,7 @@
    "ref": "Psalm 126:3",
    "tekst": "De HEERE heeft grote dingen bij ons gedaan; dies zijn wij verblijd.",
    "hook": "Wat is het mooiste dat jij de laatste tijd meemaakte?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "dankbaarheid",
@@ -2308,10 +2308,12 @@
    ],
    "thumb": "thumbs/2026-12-21-2.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1951496549163992"
+    "facebook": "https://www.facebook.com/1951496549163992",
+    "instagram": "https://www.instagram.com/reel/DhOO_lIA1W4/"
    },
    "totaal": {
     "views": 0,
@@ -2375,7 +2377,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-21T19:04+01:00"
+    "facebook": "2026-12-21T19:04+01:00",
+    "instagram": "2026-12-21T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -45687,16 +45690,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-19T20:32:34",
-   "soort": "info",
-   "tekst": "2026-12-19-3 online op instagram: Kolossenzen 3:17"
-  },
-  {
-   "t": "2026-12-19T21:31:11",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-12-19T21:46:03",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -45985,6 +45978,16 @@
    "t": "2026-12-21T20:16:08",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-21T20:32:09",
+   "soort": "info",
+   "tekst": "2026-12-21-2 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-21T20:32:09",
+   "soort": "info",
+   "tekst": "2026-12-21-2 online op instagram: Psalm 126:3"
   }
  ],
  "recente_fouten": [],
@@ -46129,9 +46132,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-21T19:04",
+   "ok": "2026-12-21T20:32",
    "laatst_ok": true,
-   "detail": "Filippenzen 4:6-7 geplaatst",
+   "detail": "Psalm 126:3 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -46188,7 +46191,7 @@
    "fout": "2026-12-09T18:59",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-21T13:03"
+   "ok": "2026-12-21T20:16"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -46488,7 +46491,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 34,
+   "posts": 35,
    "reach": 4219,
    "views": 4820,
    "likes": 133,
@@ -52460,8 +52463,8 @@
      },
      {
       "optie": "schaduw_groen",
-      "online": 2,
-      "gepland": 4,
+      "online": 3,
+      "gepland": 3,
       "n": 29,
       "gem": 1.79,
       "oordeel": "waarschijnlijk beter"
