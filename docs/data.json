@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-21T14:31",
+ "gegenereerd": "2026-12-21T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -911,7 +911,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "2 Timotheüs 2:1",
    "caption": "Wat geef jij God vandaag?\n\n\"Laat ons dan door Hem altijd Gode opofferen een offerande des lofs, dat is, de vrucht der lippen, die Zijn Naam belijden.\"\nHebreeën 13:15\n\nJe dank is een cadeau voor God.\n\nWat zou jij God vandaag willen zeggen?",
    "uitleg": "Dank God altijd, door Jezus. Je woorden van lof zijn een cadeau voor Hem.",
    "media": "docs/media/2026-12/2026-12-23-5.mp4",
@@ -1004,7 +1004,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 118:8",
    "caption": "Hoe denk jij dat God over jou denkt?\n\n\"Barmhartig en genadig is de HEERE, lankmoedig en groot van goedertierenheid.\"\nPsalm 103:8\n\nGod is geduldig en vol liefde.\n\nWelk beeld van God heb jij?",
    "uitleg": "God is liefdevol en genadig. Hij wordt niet snel boos en is vol liefde.",
    "media": "docs/media/2026-12/2026-12-23-4.mp4",
@@ -1097,7 +1097,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 38:16",
    "caption": "Wat is het mooiste geschenk dat je ooit kreeg?\n\n\"Doch Gode zij dank voor Zijn onuitsprekelijke gave.\"\n2 Korinthe 9:15\n\nDank God voor Zijn grote gave.\n\nWat is voor jou een gave van God?",
    "uitleg": "Dank God voor Zijn geschenk dat te groot is voor woorden.",
    "media": "docs/media/2026-12/2026-12-23-3.mp4",
@@ -1189,7 +1189,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 18:33",
    "caption": "Wanneer keek jij voor het laatst echt naar de lucht?\n\n\"O HEERE! Uw goedertierenheid is tot in de hemelen; Uw waarheid tot de bovenste wolken toe.\"\nPsalm 36:6\n\nGods liefde reikt tot de hemel.\n\nHoe groot is Gods liefde voor jou?",
    "uitleg": "Heer, Uw liefde reikt tot in de hemel, Uw trouw tot aan de wolken.",
    "media": "docs/media/2026-12/2026-12-23-2.mp4",
@@ -1466,7 +1466,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": "Psalm 103:8",
+   "reserve_ref": "Psalm 51:12",
    "caption": "Aan wie denk jij vandaag met een glimlach?\n\n\"Ik dank mijn God, zo dikwijls als ik uwer gedenk.\"\nFilippenzen 1:3\n\nMensen zijn een cadeau van God.\n\nVoor wie ben jij God dankbaar?",
    "uitleg": "Elke keer als ik aan jullie denk, dank ik God.",
    "media": "docs/media/2026-12/2026-12-22-4.mp4",
@@ -45574,16 +45574,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-19T17:46:06",
-   "soort": "info",
-   "tekst": "2026-12-19-4 online op facebook: 1 Johannes 4:9"
-  },
-  {
-   "t": "2026-12-19T17:47:48",
-   "soort": "info",
-   "tekst": "2026-12-19-5 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-19T17:47:48",
    "soort": "info",
    "tekst": "2026-12-19-5 online op instagram: Psalm 136:26"
@@ -45872,6 +45862,16 @@
    "t": "2026-12-21T13:31:02",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-21T14:34:19",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekloond (geen toegang in deze sessie); niet nodig, posts waren al door het systeem gemaakt"
+  },
+  {
+   "t": "2026-12-21T14:34:19",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 5 posts voor 22 dec en 5 voor 23 dec gecontroleerd, reserveverzen 23 dec ingevuld (en 22-4 vervangen: zelfde vers als post 23-4)"
   }
  ],
  "recente_fouten": [],
@@ -46067,9 +46067,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-20T14:34",
+   "ok": "2026-12-21T14:34",
    "laatst_ok": true,
-   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet (automatisch gemaakt, gecontroleerd)"
+   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",
