@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-21T12:31",
+ "gegenereerd": "2026-12-21T12:49",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -38,147 +38,147 @@
   ]
  },
  "strategie": {
-  "versie": 21,
+  "versie": 22,
   "bijgewerkt": "2026-12-21",
   "gewichten": {
    "huisstijl": {
-    "avond": 0.829,
-    "zand": 0.722,
-    "salie": 1.149,
-    "zonsopgang": 0.586,
-    "hemelsblauw": 0.928,
-    "paars": 0.663,
-    "roze": 0.809,
-    "bosgroen": 1.6,
-    "mint": 0.802,
-    "perzik": 1.065,
-    "papier_rood": 0.987,
-    "papier_groen": 0.977,
-    "papier_blauw": 1.441,
-    "schaduw_rood": 1.135,
-    "schaduw_groen": 1.691,
+    "avond": 0.813,
+    "zand": 0.702,
+    "salie": 1.121,
+    "zonsopgang": 0.666,
+    "hemelsblauw": 0.911,
+    "paars": 0.656,
+    "roze": 0.795,
+    "bosgroen": 1.714,
+    "mint": 0.787,
+    "perzik": 1.011,
+    "papier_rood": 0.958,
+    "papier_groen": 0.957,
+    "papier_blauw": 1.407,
+    "schaduw_rood": 1.04,
+    "schaduw_groen": 1.688,
     "schaduw_blauw": 1.3,
-    "postit": 1.54
+    "postit": 1.567
    },
    "thema": {
-    "troost": 1.047,
-    "moed": 0.89,
-    "liefde": 1.248,
-    "hoop": 1.097,
+    "troost": 1.033,
+    "moed": 0.884,
+    "liefde": 1.253,
+    "hoop": 1.09,
     "vertrouwen": 1.111,
-    "wijsheid": 0.904,
-    "humor_herkenbaar": 0.844,
-    "dankbaarheid": 1.231,
-    "identiteit": 0.973,
-    "vrede_rust": 0.894
+    "wijsheid": 0.903,
+    "humor_herkenbaar": 0.845,
+    "dankbaarheid": 1.238,
+    "identiteit": 0.976,
+    "vrede_rust": 0.891
    },
    "hook_stijl": {
-    "vraag": 1.544,
-    "herkenning": 0.95,
-    "uitdaging": 0.927,
-    "rustig": 0.873,
-    "geen": 0.63
+    "vraag": 1.533,
+    "herkenning": 0.922,
+    "uitdaging": 0.866,
+    "rustig": 0.839,
+    "geen": 0.619
    },
    "formaat": {
-    "video": 1.463,
-    "carrousel": 0.38
+    "video": 1.442,
+    "carrousel": 0.378
    },
    "uitleg_op_beeld": {
-    "True": 1.166,
-    "False": 0.957
+    "True": 1.168,
+    "False": 0.952
    },
    "achtergrondbron": {
-    "verloop": 1.077,
-    "beeld": 1.276
+    "verloop": 1.06,
+    "beeld": 1.272
    },
    "boekgroep": {
-    "psalmen": 1.169,
-    "spreuken": 0.935,
-    "wijsheid": 0.804,
-    "profeten": 1.0,
-    "evangelien": 1.156,
-    "brieven": 1.052
+    "psalmen": 1.167,
+    "spreuken": 0.937,
+    "wijsheid": 0.795,
+    "profeten": 0.993,
+    "evangelien": 1.152,
+    "brieven": 1.059
    },
    "lengte": {
-    "kort": 1.168,
-    "middel": 1.019,
-    "lang": 1.037
+    "kort": 1.163,
+    "middel": 1.025,
+    "lang": 1.027
    },
    "bron": {
-    "bekend": 1.062,
-    "ontdekking": 1.102
+    "bekend": 1.058,
+    "ontdekking": 1.127
    },
    "vraag_onderaan": {
-    "True": 1.122,
+    "True": 1.121,
     "False": 0.97
    },
    "reel_stijl": {
     "klassiek": 1.0,
     "kinetisch": 1.0,
     "beeld": 1.0,
-    "situatie": 1.446,
-    "markeren": 1.491
+    "situatie": 1.447,
+    "markeren": 1.454
    },
    "carrousel_stijl": {
-    "standaard": 0.494,
+    "standaard": 0.49,
     "markeren": 0.434
    },
    "reel_kleur": {
-    "abrikoos": 1.18,
-    "mint": 1.615,
-    "hemel": 0.751,
-    "roze": 1.087,
-    "goud": 0.959
+    "abrikoos": 1.134,
+    "mint": 1.581,
+    "hemel": 0.733,
+    "roze": 1.063,
+    "goud": 0.907
    },
    "markeer_achtergrond": {
-    "kleur": 0.745,
-    "papier": 1.52,
-    "schaduw": 0.775,
-    "foto": 0.574
+    "kleur": 0.729,
+    "papier": 1.485,
+    "schaduw": 0.767,
+    "foto": 0.569
    },
    "markeer_streep": {
-    "regel": 0.867,
-    "woord": 1.297
+    "regel": 0.847,
+    "woord": 1.267
    },
    "markeer_opening": {
-    "vers": 1.355,
-    "sterk": 0.914
+    "vers": 1.325,
+    "sterk": 0.874
    },
    "reel_plaatsing": {
-    "midden": 1.562,
-    "boven": 1.066
+    "midden": 1.571,
+    "boven": 0.989
    },
    "reel_scene": {
-    "natuur": 1.72,
-    "dichtbij": 1.009,
-    "onderweg": 1.121
+    "natuur": 1.76,
+    "dichtbij": 0.941,
+    "onderweg": 1.007
    },
    "reel_haak": {
-    "geen": 1.485,
+    "geen": 1.463,
     "vraag": 1.0
    },
    "opening": {
     "vers": 0.398,
-    "stopper": 0.583,
+    "stopper": 0.579,
     "verhaal": 0.451
    },
    "hashtag_stijl": {
-    "mix": 1.496,
+    "mix": 1.484,
     "zoekwoord": 1.168,
     "zonder": 1.122
    },
    "tijdslot": {
     "04:00": 0.88,
-    "12:15": 0.993,
-    "17:45": 1.235,
-    "20:30": 1.255,
+    "12:15": 0.991,
+    "17:45": 1.221,
+    "20:30": 1.231,
     "22:00": 0.986,
-    "19:00": 1.45,
-    "06:30": 1.45
+    "19:00": 1.6,
+    "06:30": 1.6
    },
    "toon": {
-    "standaard": 1.271,
-    "noor": 1.229
+    "standaard": 1.268,
+    "noor": 1.213
    }
   },
   "metingen": {
@@ -186,7 +186,7 @@
     "avond": 6,
     "zand": 26,
     "salie": 9,
-    "zonsopgang": 10,
+    "zonsopgang": 11,
     "hemelsblauw": 8,
     "paars": 6,
     "roze": 11,
@@ -197,7 +197,7 @@
     "papier_groen": 11,
     "papier_blauw": 13,
     "schaduw_rood": 9,
-    "schaduw_groen": 28,
+    "schaduw_groen": 29,
     "schaduw_blauw": 4,
     "postit": 17
    },
@@ -209,55 +209,55 @@
     "vertrouwen": 19,
     "wijsheid": 13,
     "humor_herkenbaar": 17,
-    "dankbaarheid": 19,
+    "dankbaarheid": 21,
     "identiteit": 10,
     "vrede_rust": 16
    },
    "hook_stijl": {
-    "vraag": 94,
+    "vraag": 96,
     "herkenning": 41,
     "uitdaging": 24,
     "rustig": 19,
     "geen": 34
    },
    "formaat": {
-    "video": 150,
+    "video": 152,
     "carrousel": 62
    },
    "uitleg_op_beeld": {
-    "True": 109,
+    "True": 111,
     "False": 102
    },
    "achtergrondbron": {
-    "verloop": 144,
-    "beeld": 67
+    "verloop": 145,
+    "beeld": 68
    },
    "boekgroep": {
     "psalmen": 57,
     "spreuken": 21,
     "wijsheid": 7,
     "profeten": 33,
-    "evangelien": 26,
-    "brieven": 62
+    "evangelien": 27,
+    "brieven": 63
    },
    "lengte": {
     "kort": 63,
-    "middel": 117,
+    "middel": 119,
     "lang": 26
    },
    "bron": {
-    "bekend": 178,
+    "bekend": 180,
     "ontdekking": 28
    },
    "vraag_onderaan": {
-    "True": 143,
+    "True": 145,
     "False": 60
    },
    "reel_stijl": {
     "klassiek": 0,
     "kinetisch": 0,
     "beeld": 0,
-    "situatie": 60,
+    "situatie": 62,
     "markeren": 85
    },
    "carrousel_stijl": {
@@ -286,16 +286,16 @@
     "sterk": 42
    },
    "reel_plaatsing": {
-    "midden": 46,
+    "midden": 48,
     "boven": 14
    },
    "reel_scene": {
-    "natuur": 34,
+    "natuur": 36,
     "dichtbij": 13,
     "onderweg": 13
    },
    "reel_haak": {
-    "geen": 145,
+    "geen": 147,
     "vraag": 0
    },
    "opening": {
@@ -304,7 +304,7 @@
     "verhaal": 16
    },
    "hashtag_stijl": {
-    "mix": 104,
+    "mix": 106,
     "zoekwoord": 47,
     "zonder": 31
    },
@@ -312,13 +312,13 @@
     "04:00": 15,
     "12:15": 39,
     "17:45": 41,
-    "20:30": 42,
+    "20:30": 43,
     "22:00": 27,
     "19:00": 17,
-    "06:30": 13
+    "06:30": 14
    },
    "toon": {
-    "standaard": 89,
+    "standaard": 91,
     "noor": 17
    }
   },
@@ -380,110 +380,110 @@
    "huisstijl": {
     "avond": {
      "n": 6,
-     "gem": 0.71,
+     "gem": 0.69,
      "oordeel": "waarschijnlijk slechter"
     },
     "zand": {
      "n": 26,
-     "gem": 0.68,
+     "gem": 0.66,
      "oordeel": "waarschijnlijk slechter"
     },
     "salie": {
      "n": 9,
-     "gem": 1.21,
+     "gem": 1.17,
      "oordeel": "geen duidelijk verschil"
     },
     "zonsopgang": {
-     "n": 10,
-     "gem": 0.42,
+     "n": 11,
+     "gem": 0.54,
      "oordeel": "waarschijnlijk slechter"
     },
     "hemelsblauw": {
      "n": 8,
-     "gem": 0.89,
+     "gem": 0.87,
      "oordeel": "geen duidelijk verschil"
     },
     "paars": {
      "n": 6,
-     "gem": 0.44,
+     "gem": 0.43,
      "oordeel": "waarschijnlijk slechter"
     },
     "roze": {
      "n": 11,
-     "gem": 0.74,
-     "oordeel": "geen duidelijk verschil"
+     "gem": 0.72,
+     "oordeel": "waarschijnlijk slechter"
     },
     "bosgroen": {
      "n": 16,
-     "gem": 1.94,
+     "gem": 1.89,
      "oordeel": "waarschijnlijk beter"
     },
     "mint": {
      "n": 14,
-     "gem": 0.75,
-     "oordeel": "geen duidelijk verschil"
+     "gem": 0.73,
+     "oordeel": "waarschijnlijk slechter"
     },
     "perzik": {
      "n": 17,
-     "gem": 1.04,
+     "gem": 1.01,
      "oordeel": "geen duidelijk verschil"
     },
     "postit": {
      "n": 17,
-     "gem": 1.67,
+     "gem": 1.7,
      "oordeel": "waarschijnlijk beter"
     },
     "papier_rood": {
      "n": 6,
-     "gem": 0.95,
+     "gem": 0.93,
      "oordeel": "geen duidelijk verschil"
     },
     "papier_groen": {
      "n": 11,
-     "gem": 0.97,
+     "gem": 0.94,
      "oordeel": "geen duidelijk verschil"
     },
     "papier_blauw": {
      "n": 13,
-     "gem": 1.58,
+     "gem": 1.53,
      "oordeel": "waarschijnlijk beter"
     },
     "schaduw_rood": {
      "n": 9,
-     "gem": 1.09,
+     "gem": 1.06,
      "oordeel": "geen duidelijk verschil"
     },
     "schaduw_groen": {
-     "n": 28,
-     "gem": 1.79,
+     "n": 29,
+     "gem": 1.78,
      "oordeel": "waarschijnlijk beter"
     },
     "schaduw_blauw": {
      "n": 4,
-     "gem": 0.68,
+     "gem": 0.67,
      "oordeel": "weinig data"
     }
    },
    "thema": {
     "troost": {
      "n": 28,
-     "gem": 1.05,
+     "gem": 1.04,
      "oordeel": "geen duidelijk verschil"
     },
     "moed": {
      "n": 18,
-     "gem": 0.87,
+     "gem": 0.86,
      "oordeel": "waarschijnlijk slechter"
     },
     "liefde": {
      "n": 41,
-     "gem": 1.27,
+     "gem": 1.28,
      "oordeel": "waarschijnlijk beter"
     },
     "hoop": {
      "n": 31,
-     "gem": 1.11,
-     "oordeel": "waarschijnlijk beter"
+     "gem": 1.1,
+     "oordeel": "geen duidelijk verschil"
     },
     "vertrouwen": {
      "n": 19,
@@ -501,52 +501,52 @@
      "oordeel": "waarschijnlijk slechter"
     },
     "dankbaarheid": {
-     "n": 19,
+     "n": 21,
      "gem": 1.28,
      "oordeel": "waarschijnlijk beter"
     },
     "identiteit": {
      "n": 10,
-     "gem": 0.96,
+     "gem": 0.97,
      "oordeel": "geen duidelijk verschil"
     },
     "vrede_rust": {
      "n": 16,
-     "gem": 0.87,
+     "gem": 0.86,
      "oordeel": "geen duidelijk verschil"
     }
    },
    "hook_stijl": {
     "vraag": {
-     "n": 94,
-     "gem": 1.57,
+     "n": 96,
+     "gem": 1.56,
      "oordeel": "waarschijnlijk beter"
     },
     "herkenning": {
      "n": 41,
-     "gem": 0.95,
+     "gem": 0.91,
      "oordeel": "geen duidelijk verschil"
     },
     "uitdaging": {
      "n": 24,
-     "gem": 0.87,
+     "gem": 0.84,
      "oordeel": "geen duidelijk verschil"
     },
     "rustig": {
      "n": 19,
-     "gem": 0.83,
+     "gem": 0.81,
      "oordeel": "geen duidelijk verschil"
     },
     "geen": {
      "n": 34,
-     "gem": 0.59,
+     "gem": 0.57,
      "oordeel": "waarschijnlijk slechter"
     }
    },
    "formaat": {
     "video": {
-     "n": 150,
-     "gem": 1.48,
+     "n": 152,
+     "gem": 1.45,
      "oordeel": "waarschijnlijk beter"
     },
     "carrousel": {
@@ -557,24 +557,24 @@
    },
    "uitleg_op_beeld": {
     "True": {
-     "n": 109,
+     "n": 111,
      "gem": 1.17,
      "oordeel": "waarschijnlijk beter"
     },
     "False": {
      "n": 102,
-     "gem": 0.96,
+     "gem": 0.95,
      "oordeel": "geen duidelijk verschil"
     }
    },
    "achtergrondbron": {
     "verloop": {
-     "n": 144,
-     "gem": 1.08,
+     "n": 145,
+     "gem": 1.06,
      "oordeel": "geen duidelijk verschil"
     },
     "beeld": {
-     "n": 67,
+     "n": 68,
      "gem": 1.29,
      "oordeel": "waarschijnlijk beter"
     }
@@ -592,21 +592,21 @@
     },
     "wijsheid": {
      "n": 7,
-     "gem": 0.69,
+     "gem": 0.68,
      "oordeel": "waarschijnlijk slechter"
     },
     "profeten": {
      "n": 33,
-     "gem": 1.0,
+     "gem": 0.99,
      "oordeel": "geen duidelijk verschil"
     },
     "evangelien": {
-     "n": 26,
-     "gem": 1.18,
+     "n": 27,
+     "gem": 1.17,
      "oordeel": "waarschijnlijk beter"
     },
     "brieven": {
-     "n": 62,
+     "n": 63,
      "gem": 1.06,
      "oordeel": "geen duidelijk verschil"
     }
@@ -614,36 +614,36 @@
    "lengte": {
     "kort": {
      "n": 63,
-     "gem": 1.18,
+     "gem": 1.17,
      "oordeel": "waarschijnlijk beter"
     },
     "middel": {
-     "n": 117,
-     "gem": 1.02,
+     "n": 119,
+     "gem": 1.03,
      "oordeel": "geen duidelijk verschil"
     },
     "lang": {
      "n": 26,
-     "gem": 1.04,
+     "gem": 1.03,
      "oordeel": "geen duidelijk verschil"
     }
    },
    "bron": {
     "bekend": {
-     "n": 178,
+     "n": 180,
      "gem": 1.06,
      "oordeel": "waarschijnlijk beter"
     },
     "ontdekking": {
      "n": 28,
-     "gem": 1.12,
+     "gem": 1.14,
      "oordeel": "geen duidelijk verschil"
     }
    },
    "vraag_onderaan": {
     "True": {
-     "n": 143,
-     "gem": 1.13,
+     "n": 145,
+     "gem": 1.12,
      "oordeel": "waarschijnlijk beter"
     }
    },
@@ -664,20 +664,20 @@
      "oordeel": "weinig data"
     },
     "situatie": {
-     "n": 60,
+     "n": 62,
      "gem": 1.48,
      "oordeel": "waarschijnlijk beter"
     },
     "markeren": {
      "n": 85,
-     "gem": 1.51,
+     "gem": 1.48,
      "oordeel": "waarschijnlijk beter"
     }
    },
    "carrousel_stijl": {
     "standaard": {
      "n": 19,
-     "gem": 0.39,
+     "gem": 0.38,
      "oordeel": "waarschijnlijk slechter"
     },
     "markeren": {
@@ -689,109 +689,109 @@
    "reel_kleur": {
     "abrikoos": {
      "n": 21,
-     "gem": 1.2,
+     "gem": 1.16,
      "oordeel": "geen duidelijk verschil"
     },
     "mint": {
      "n": 48,
-     "gem": 1.67,
+     "gem": 1.63,
      "oordeel": "waarschijnlijk beter"
     },
     "hemel": {
      "n": 17,
-     "gem": 0.69,
+     "gem": 0.67,
      "oordeel": "waarschijnlijk slechter"
     },
     "roze": {
      "n": 11,
-     "gem": 1.11,
+     "gem": 1.09,
      "oordeel": "geen duidelijk verschil"
     },
     "goud": {
      "n": 6,
-     "gem": 0.86,
+     "gem": 0.84,
      "oordeel": "geen duidelijk verschil"
     }
    },
    "markeer_achtergrond": {
     "kleur": {
      "n": 22,
-     "gem": 0.7,
+     "gem": 0.68,
      "oordeel": "waarschijnlijk slechter"
     },
     "papier": {
      "n": 67,
-     "gem": 1.55,
+     "gem": 1.51,
      "oordeel": "waarschijnlijk beter"
     },
     "schaduw": {
      "n": 10,
-     "gem": 0.69,
+     "gem": 0.67,
      "oordeel": "waarschijnlijk slechter"
     },
     "foto": {
      "n": 11,
-     "gem": 0.42,
+     "gem": 0.41,
      "oordeel": "waarschijnlijk slechter"
     }
    },
    "markeer_streep": {
     "regel": {
      "n": 29,
-     "gem": 0.85,
+     "gem": 0.83,
      "oordeel": "geen duidelijk verschil"
     },
     "woord": {
      "n": 81,
-     "gem": 1.31,
+     "gem": 1.28,
      "oordeel": "waarschijnlijk beter"
     }
    },
    "markeer_opening": {
     "vers": {
      "n": 68,
-     "gem": 1.38,
+     "gem": 1.34,
      "oordeel": "waarschijnlijk beter"
     },
     "sterk": {
      "n": 42,
-     "gem": 0.89,
+     "gem": 0.86,
      "oordeel": "geen duidelijk verschil"
     }
    },
    "reel_plaatsing": {
     "midden": {
-     "n": 46,
-     "gem": 1.61,
+     "n": 48,
+     "gem": 1.62,
      "oordeel": "waarschijnlijk beter"
     },
     "boven": {
      "n": 14,
-     "gem": 1.03,
+     "gem": 0.99,
      "oordeel": "geen duidelijk verschil"
     }
    },
    "reel_scene": {
     "natuur": {
-     "n": 34,
+     "n": 36,
      "gem": 1.84,
      "oordeel": "waarschijnlijk beter"
     },
     "dichtbij": {
      "n": 13,
-     "gem": 0.95,
+     "gem": 0.92,
      "oordeel": "geen duidelijk verschil"
     },
     "onderweg": {
      "n": 13,
-     "gem": 1.05,
+     "gem": 1.01,
      "oordeel": "geen duidelijk verschil"
     }
    },
    "reel_haak": {
     "geen": {
-     "n": 145,
-     "gem": 1.5,
+     "n": 147,
+     "gem": 1.48,
      "oordeel": "waarschijnlijk beter"
     },
     "vraag": {
@@ -819,27 +819,27 @@
    },
    "hashtag_stijl": {
     "mix": {
-     "n": 104,
-     "gem": 1.52,
+     "n": 106,
+     "gem": 1.5,
      "oordeel": "waarschijnlijk beter"
     }
    },
    "toon": {
     "standaard": {
-     "n": 89,
+     "n": 91,
      "gem": 1.28,
      "oordeel": "waarschijnlijk beter"
     },
     "noor": {
      "n": 17,
-     "gem": 1.28,
+     "gem": 1.26,
      "oordeel": "waarschijnlijk beter"
     }
    },
    "tijdslot": {
     "06:30": {
-     "n": 13,
-     "gem": 2.05,
+     "n": 14,
+     "gem": 2.02,
      "oordeel": "waarschijnlijk beter"
     },
     "12:15": {
@@ -849,7 +849,7 @@
     },
     "17:45": {
      "n": 41,
-     "gem": 1.26,
+     "gem": 1.24,
      "oordeel": "waarschijnlijk beter"
     },
     "19:00": {
@@ -858,8 +858,8 @@
      "oordeel": "waarschijnlijk beter"
     },
     "20:30": {
-     "n": 42,
-     "gem": 1.28,
+     "n": 43,
+     "gem": 1.25,
      "oordeel": "waarschijnlijk beter"
     }
    }
@@ -1867,7 +1867,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": null
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {},
@@ -1978,8 +1978,27 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DhNWWBiIJmt/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 4,
+    "reach": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 4,
+     "reach": 1,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": "2026-12-21T12:46+01:00"
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2007,7 +2026,9 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {}
+   },
    "pub": {
     "instagram": "2026-12-21T12:17+01:00"
    },
@@ -2094,7 +2115,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": null
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {},
@@ -2301,9 +2322,9 @@
     "facebook": "https://www.facebook.com/1635591544549410"
    },
    "totaal": {
-    "views": 126,
-    "reach": 113,
-    "likes": 2,
+    "views": 148,
+    "reach": 138,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -2311,14 +2332,24 @@
    },
    "per_platform": {
     "instagram": {
-     "views": 126,
-     "reach": 113,
-     "likes": 2,
+     "views": 148,
+     "reach": 138,
+     "likes": 4,
      "comments": 0,
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {},
@@ -2359,7 +2390,8 @@
       "saves": 0,
       "follows": null
      }
-    }
+    },
+    "facebook": {}
    },
    "pub": {
     "instagram": "2026-12-21T06:32+01:00",
@@ -2448,9 +2480,9 @@
      "comments": 0,
      "shares": 0,
      "saves": 1,
-     "follows": 0.89,
+     "follows": 0.88,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -2460,11 +2492,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-20T22:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.04
+    "instagram": 1.84
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2498,6 +2530,15 @@
       "views": 98,
       "reach": 73,
       "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "follows": null
+     },
+     "24u": {
+      "views": 139,
+      "reach": 126,
+      "likes": 5,
       "comments": 0,
       "shares": 0,
       "saves": 1,
@@ -2605,9 +2646,9 @@
      "comments": 0,
      "shares": 0,
      "saves": 0,
-     "follows": 0.81,
+     "follows": 0.8,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -2617,7 +2658,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-20T22:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {},
@@ -2744,13 +2785,13 @@
     "instagram": "https://www.instagram.com/reel/DhLqRspPt0S/"
    },
    "totaal": {
-    "views": 218,
-    "reach": 188,
+    "views": 229,
+    "reach": 198,
     "likes": 5,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "follows": 1.3
+    "follows": 1.4
    },
    "per_platform": {
     "facebook": {
@@ -2761,22 +2802,22 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
-     "views": 218,
-     "reach": 188,
+     "views": 229,
+     "reach": 198,
      "likes": 5,
      "comments": 0,
      "shares": 1,
      "saves": 0,
-     "follows": 1.33,
+     "follows": 1.38,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.15
+    "instagram": 1.0
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2807,6 +2848,15 @@
    "momenten": {
     "facebook": {
      "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     },
+     "24u": {
       "views": 0,
       "reach": null,
       "likes": null,
@@ -2899,25 +2949,25 @@
     "facebook": "https://www.facebook.com/1647898836483589"
    },
    "totaal": {
-    "views": 147,
-    "reach": 136,
+    "views": 149,
+    "reach": 137,
     "likes": 5,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "follows": 1.0
+    "follows": 0.9
    },
    "per_platform": {
     "instagram": {
-     "views": 147,
-     "reach": 136,
+     "views": 149,
+     "reach": 137,
      "likes": 5,
      "comments": 0,
      "shares": 0,
      "saves": 0,
-     "follows": 0.96,
+     "follows": 0.95,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -2927,7 +2977,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {},
@@ -3068,9 +3118,9 @@
      "comments": 0,
      "shares": 0,
      "saves": 1,
-     "follows": 1.01,
+     "follows": 0.99,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3080,10 +3130,12 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
-   "score": {},
+   "score": {
+    "instagram": 1.94
+   },
    "keuzebron": {
     "huisstijl": "ochtend",
     "thema": "strategie",
@@ -3119,6 +3171,15 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     },
+     "24u": {
+      "views": 155,
+      "reach": 143,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
       "follows": null
      }
     },
@@ -3207,8 +3268,8 @@
     "facebook": "https://www.facebook.com/2174632973149614"
    },
    "totaal": {
-    "views": 137,
-    "reach": 119,
+    "views": 138,
+    "reach": 120,
     "likes": 5,
     "comments": 0,
     "shares": 0,
@@ -3217,15 +3278,15 @@
    },
    "per_platform": {
     "instagram": {
-     "views": 137,
-     "reach": 119,
+     "views": 138,
+     "reach": 120,
      "likes": 5,
      "comments": 0,
      "shares": 0,
      "saves": 0,
      "follows": 0.19,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3235,11 +3296,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.1
+    "instagram": 1.49
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -3277,10 +3338,28 @@
       "shares": 0,
       "saves": 0,
       "follows": null
+     },
+     "24u": {
+      "views": 138,
+      "reach": 120,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
      }
     },
     "facebook": {
      "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     },
+     "24u": {
       "views": 0,
       "reach": null,
       "likes": null,
@@ -3382,7 +3461,7 @@
      "saves": 0,
      "follows": 0.19,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3392,11 +3471,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.29
+    "instagram": 1.25
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -3447,6 +3526,15 @@
     },
     "facebook": {
      "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     },
+     "24u": {
       "views": 0,
       "reach": null,
       "likes": null,
@@ -3530,8 +3618,8 @@
     "instagram": "https://www.instagram.com/reel/DhJFcHDswn-/"
    },
    "totaal": {
-    "views": 140,
-    "reach": 127,
+    "views": 141,
+    "reach": 128,
     "likes": 6,
     "comments": 0,
     "shares": 0,
@@ -3547,21 +3635,23 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
-     "views": 140,
-     "reach": 127,
+     "views": 141,
+     "reach": 128,
      "likes": 6,
      "comments": 0,
      "shares": 0,
      "saves": 0,
-     "follows": 0.2,
+     "follows": 0.21,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
-   "score": {},
+   "score": {
+    "instagram": 1.54
+   },
    "keuzebron": {
     "huisstijl": "strategie",
     "thema": "strategie",
@@ -3598,6 +3688,15 @@
       "shares": null,
       "saves": null,
       "follows": null
+     },
+     "24u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
      }
     },
     "instagram": {
@@ -3605,6 +3704,15 @@
       "views": 23,
       "reach": 17,
       "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     },
+     "24u": {
+      "views": 141,
+      "reach": 128,
+      "likes": 6,
       "comments": 0,
       "shares": 0,
       "saves": 0,
@@ -3703,7 +3811,7 @@
      "saves": 0,
      "follows": 0.2,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3713,11 +3821,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 0.67
+    "instagram": 1.3
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -3755,10 +3863,28 @@
       "shares": 0,
       "saves": 0,
       "follows": null
+     },
+     "24u": {
+      "views": 143,
+      "reach": 123,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
      }
     },
     "facebook": {
      "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     },
+     "24u": {
       "views": 0,
       "reach": null,
       "likes": null,
@@ -3858,7 +3984,7 @@
      "saves": 0,
      "follows": 0.21,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -3868,11 +3994,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.34
+    "instagram": 1.29
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -4014,8 +4140,8 @@
     "instagram": "https://www.instagram.com/reel/DhFn_FEgZNH/"
    },
    "totaal": {
-    "views": 125,
-    "reach": 109,
+    "views": 127,
+    "reach": 110,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -4031,21 +4157,21 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
-     "views": 125,
-     "reach": 109,
+     "views": 127,
+     "reach": 110,
      "likes": 1,
      "comments": 0,
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.1
+    "instagram": 1.06
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -4204,7 +4330,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -4214,11 +4340,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.39
+    "instagram": 1.34
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -4378,7 +4504,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -4388,11 +4514,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.13
+    "instagram": 1.09
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -4552,7 +4678,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
      "views": 132,
@@ -4562,11 +4688,11 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.26
+    "instagram": 1.22
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -4726,7 +4852,7 @@
      "shares": 0,
      "saves": 0,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -4736,11 +4862,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.51
+    "instagram": 1.47
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -4901,7 +5027,7 @@
      "saves": 2,
      "follows": 0.43,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -4911,11 +5037,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 2.0
+    "instagram": 1.98
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -5076,7 +5202,7 @@
      "saves": 1,
      "follows": 0.31,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -5086,11 +5212,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.3
+    "instagram": 1.27
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -5250,7 +5376,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
      "views": 169,
@@ -5261,11 +5387,11 @@
      "saves": 1,
      "follows": 0.44,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.63
+    "instagram": 1.6
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -5424,7 +5550,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
      "views": 146,
@@ -5435,11 +5561,11 @@
      "saves": 0,
      "follows": 0.41,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.66
+    "instagram": 1.63
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -5600,7 +5726,7 @@
      "saves": 1,
      "follows": 0.42,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -5610,11 +5736,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.78
+    "instagram": 1.75
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -5773,7 +5899,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
      "views": 131,
@@ -5784,11 +5910,11 @@
      "saves": 1,
      "follows": 0.88,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.88
+    "instagram": 1.85
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -5947,7 +6073,7 @@
      "saves": 0,
      "follows": 1.03,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -5957,11 +6083,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.88
+    "instagram": 1.86
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -6120,7 +6246,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
      "views": 137,
@@ -6131,11 +6257,11 @@
      "saves": 1,
      "follows": 0.97,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.93
+    "instagram": 1.9
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -6295,7 +6421,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "instagram": {
      "views": 154,
@@ -6306,11 +6432,11 @@
      "saves": 0,
      "follows": 1.07,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.91
+    "instagram": 1.88
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -6471,7 +6597,7 @@
      "saves": 0,
      "follows": 1.05,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -6481,11 +6607,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.64
+    "instagram": 1.61
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -6644,7 +6770,7 @@
      "saves": 0,
      "follows": 0.7,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -6654,11 +6780,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.67
+    "instagram": 1.64
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -6801,8 +6927,8 @@
     "facebook": "https://www.facebook.com/2579751559180298"
    },
    "totaal": {
-    "views": 140,
-    "reach": 132,
+    "views": 142,
+    "reach": 133,
     "likes": 3,
     "comments": 0,
     "shares": 0,
@@ -6811,15 +6937,15 @@
    },
    "per_platform": {
     "instagram": {
-     "views": 140,
-     "reach": 132,
+     "views": 142,
+     "reach": 133,
      "likes": 3,
      "comments": 0,
      "shares": 0,
      "saves": 0,
      "follows": 0.68,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -6829,11 +6955,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.54
+    "instagram": 1.52
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -6993,7 +7119,7 @@
      "saves": 0,
      "follows": 0.72,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -7003,11 +7129,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.63
+    "instagram": 1.6
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -7167,7 +7293,7 @@
      "saves": 0,
      "follows": 0.8,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -7177,11 +7303,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.74
+    "instagram": 1.71
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -7342,7 +7468,7 @@
      "saves": 0,
      "follows": 0.33,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -7352,11 +7478,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.36
+    "instagram": 1.33
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -7516,7 +7642,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": null
     },
     "instagram": {
      "views": 148,
@@ -7527,11 +7653,11 @@
      "saves": 1,
      "follows": 0.69,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.8
+    "instagram": 1.77
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -7571,6 +7697,15 @@
       "follows": null
      },
      "24u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     },
+     "7d": {
       "views": 0,
       "reach": null,
       "likes": null,
@@ -7692,7 +7827,7 @@
      "saves": 2,
      "follows": 0.62,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": null
     },
     "facebook": {
      "views": 0,
@@ -7702,11 +7837,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 2.08
+    "instagram": 2.04
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -7748,6 +7883,15 @@
      "24u": {
       "views": 135,
       "reach": 117,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "saves": 2,
+      "follows": null
+     },
+     "7d": {
+      "views": 140,
+      "reach": 120,
       "likes": 4,
       "comments": 0,
       "shares": 1,
@@ -7867,7 +8011,7 @@
      "saves": 0,
      "follows": 0.4,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -7877,11 +8021,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.56
+    "instagram": 1.55
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -8040,7 +8184,7 @@
      "saves": 1,
      "follows": 0.71,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     },
     "facebook": {
      "views": 0,
@@ -8050,11 +8194,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": "2026-12-21T12:46+01:00"
     }
    },
    "score": {
-    "instagram": 1.74
+    "instagram": 1.72
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -8213,7 +8357,7 @@
      "saves": 0,
      "follows": 0.35,
      "follows_geschat": true,
-     "t": "2026-12-21T10:01+01:00"
+     "t": null
     },
     "facebook": {
      "views": 0,
@@ -8223,11 +8367,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-21T10:01+01:00"
+     "t": null
     }
    },
    "score": {
-    "instagram": 1.3
+    "instagram": 1.27
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -8274,6 +8418,15 @@
       "shares": 0,
       "saves": 0,
       "follows": null
+     },
+     "7d": {
+      "views": 80,
+      "reach": 69,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
      }
     },
     "facebook": {
@@ -8287,6 +8440,15 @@
       "follows": null
      },
      "24u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     },
+     "7d": {
       "views": 0,
       "reach": null,
       "likes": null,
@@ -8388,7 +8550,7 @@
      "saves": 0,
      "follows": 0.77,
      "follows_geschat": true,
-     "t": "2026-12-20T19:01+01:00"
+     "t": null
     },
     "facebook": {
      "views": 0,
@@ -8398,11 +8560,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-20T22:01+01:00"
+     "t": null
     }
    },
    "score": {
-    "instagram": 1.76
+    "instagram": 1.73
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -8449,6 +8611,15 @@
       "shares": 1,
       "saves": 0,
       "follows": null
+     },
+     "7d": {
+      "views": 251,
+      "reach": 220,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "follows": null
      }
     },
     "facebook": {
@@ -8462,6 +8633,15 @@
       "follows": null
      },
      "24u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     },
+     "7d": {
       "views": 0,
       "reach": null,
       "likes": null,
@@ -8573,11 +8753,11 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-20T19:01+01:00"
+     "t": null
     }
    },
    "score": {
-    "instagram": 1.97
+    "instagram": 1.92
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -8646,6 +8826,15 @@
       "follows": null
      },
      "24u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     },
+     "7d": {
       "views": 0,
       "reach": null,
       "likes": null,
@@ -8746,7 +8935,7 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-20T19:01+01:00"
+     "t": null
     },
     "instagram": {
      "views": 153,
@@ -8757,11 +8946,11 @@
      "saves": 0,
      "follows": 0.46,
      "follows_geschat": true,
-     "t": "2026-12-20T22:01+01:00"
+     "t": null
     }
    },
    "score": {
-    "instagram": 1.43
+    "instagram": 1.38
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -8808,6 +8997,15 @@
       "shares": null,
       "saves": null,
       "follows": null
+     },
+     "7d": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
      }
     },
     "instagram": {
@@ -8823,6 +9021,15 @@
      "24u": {
       "views": 151,
       "reach": 129,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     },
+     "7d": {
+      "views": 153,
+      "reach": 132,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -8904,8 +9111,8 @@
     "instagram": "https://www.instagram.com/reel/Dg5VtxrzTEm/"
    },
    "totaal": {
-    "views": 130,
-    "reach": 124,
+    "views": 131,
+    "reach": 125,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -8921,22 +9128,22 @@
      "shares": null,
      "saves": null,
      "follows": null,
-     "t": "2026-12-20T11:06+01:00"
+     "t": null
     },
     "instagram": {
-     "views": 130,
-     "reach": 124,
+     "views": 131,
+     "reach": 125,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saves": 0,
-     "follows": 0.43,
+     "follows": 0.44,
      "follows_geschat": true,
-     "t": "2026-12-20T16:01+01:00"
+     "t": null
     }
    },
    "score": {
-    "instagram": 1.3
+    "instagram": 1.27
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -8983,6 +9190,15 @@
       "shares": null,
       "saves": null,
       "follows": null
+     },
+     "7d": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
      }
     },
     "instagram": {
@@ -8998,6 +9214,15 @@
      "24u": {
       "views": 129,
       "reach": 124,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     },
+     "7d": {
+      "views": 131,
+      "reach": 125,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -9105,11 +9330,11 @@
      "saves": 1,
      "follows": 0.47,
      "follows_geschat": true,
-     "t": "2026-12-20T19:01+01:00"
+     "t": null
     }
    },
    "score": {
-    "instagram": 1.67
+    "instagram": 1.65
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -9180,6 +9405,15 @@
      "24u": {
       "views": 154,
       "reach": 131,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "follows": null
+     },
+     "7d": {
+      "views": 159,
+      "reach": 135,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -9293,7 +9527,7 @@
     }
    },
    "score": {
-    "instagram": 1.28
+    "instagram": 1.24
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -9486,7 +9720,7 @@
     }
    },
    "score": {
-    "instagram": 1.5
+    "instagram": 1.46
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -9677,7 +9911,7 @@
     }
    },
    "score": {
-    "instagram": 1.39
+    "instagram": 1.35
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -9870,7 +10104,7 @@
     }
    },
    "score": {
-    "instagram": 1.77
+    "instagram": 1.74
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -10061,7 +10295,7 @@
     }
    },
    "score": {
-    "instagram": 1.3
+    "instagram": 1.26
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -10253,7 +10487,7 @@
     }
    },
    "score": {
-    "instagram": 1.83
+    "instagram": 1.8
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -10446,7 +10680,7 @@
     }
    },
    "score": {
-    "instagram": 1.78
+    "instagram": 1.75
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -10639,7 +10873,7 @@
     }
    },
    "score": {
-    "instagram": 1.8
+    "instagram": 1.77
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -10831,7 +11065,7 @@
     }
    },
    "score": {
-    "instagram": 1.65
+    "instagram": 1.62
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -11024,7 +11258,7 @@
     }
    },
    "score": {
-    "instagram": 1.93
+    "instagram": 1.91
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -11216,7 +11450,7 @@
     }
    },
    "score": {
-    "instagram": 1.36
+    "instagram": 1.33
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -11409,7 +11643,7 @@
     }
    },
    "score": {
-    "instagram": 1.49
+    "instagram": 1.46
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -11602,7 +11836,7 @@
     }
    },
    "score": {
-    "instagram": 1.0
+    "instagram": 0.97
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -11794,7 +12028,7 @@
     }
    },
    "score": {
-    "instagram": 0.92
+    "instagram": 0.9
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -11986,7 +12220,7 @@
     }
    },
    "score": {
-    "instagram": 0.77
+    "instagram": 0.76
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -12180,7 +12414,7 @@
     }
    },
    "score": {
-    "instagram": 0.82
+    "instagram": 0.81
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -12371,7 +12605,7 @@
     }
    },
    "score": {
-    "instagram": 1.41
+    "instagram": 1.37
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -12567,7 +12801,7 @@
     }
    },
    "score": {
-    "instagram": 0.8
+    "instagram": 0.79
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -12761,7 +12995,7 @@
     }
    },
    "score": {
-    "instagram": 0.8
+    "instagram": 0.79
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -12952,7 +13186,7 @@
     }
    },
    "score": {
-    "instagram": 1.08
+    "instagram": 1.06
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -13148,7 +13382,7 @@
     }
    },
    "score": {
-    "instagram": 0.83
+    "instagram": 0.82
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -13340,7 +13574,7 @@
     }
    },
    "score": {
-    "instagram": 0.55
+    "instagram": 0.53
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -13531,7 +13765,7 @@
     }
    },
    "score": {
-    "instagram": 0.85
+    "instagram": 0.82
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -13723,7 +13957,7 @@
     }
    },
    "score": {
-    "instagram": 0.75
+    "instagram": 0.74
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -13915,7 +14149,7 @@
     }
    },
    "score": {
-    "instagram": 1.6
+    "instagram": 1.58
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -14111,7 +14345,7 @@
     }
    },
    "score": {
-    "instagram": 0.83
+    "instagram": 0.82
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -14303,7 +14537,7 @@
     }
    },
    "score": {
-    "instagram": 1.43
+    "instagram": 1.38
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -14495,7 +14729,7 @@
     }
    },
    "score": {
-    "instagram": 1.57
+    "instagram": 1.54
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -14686,7 +14920,7 @@
     }
    },
    "score": {
-    "instagram": 1.26
+    "instagram": 1.23
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -14877,7 +15111,7 @@
     }
    },
    "score": {
-    "instagram": 1.75
+    "instagram": 1.73
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -15070,7 +15304,7 @@
     }
    },
    "score": {
-    "instagram": 1.88
+    "instagram": 1.85
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -15263,7 +15497,7 @@
     }
    },
    "score": {
-    "instagram": 1.78
+    "instagram": 1.75
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -15455,7 +15689,7 @@
     }
    },
    "score": {
-    "instagram": 1.96
+    "instagram": 1.93
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -15648,7 +15882,7 @@
     }
    },
    "score": {
-    "instagram": 1.59
+    "instagram": 1.57
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -15839,7 +16073,7 @@
     }
    },
    "score": {
-    "instagram": 1.69
+    "instagram": 1.66
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -16032,7 +16266,7 @@
     }
    },
    "score": {
-    "instagram": 1.66
+    "instagram": 1.64
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -16225,7 +16459,7 @@
     }
    },
    "score": {
-    "instagram": 1.63
+    "instagram": 1.61
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -16417,7 +16651,7 @@
     }
    },
    "score": {
-    "instagram": 2.12
+    "instagram": 2.09
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -16610,7 +16844,7 @@
     }
    },
    "score": {
-    "instagram": 1.68
+    "instagram": 1.65
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -16803,7 +17037,7 @@
     }
    },
    "score": {
-    "instagram": 1.24
+    "instagram": 1.21
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -16995,7 +17229,7 @@
     }
    },
    "score": {
-    "instagram": 1.82
+    "instagram": 1.8
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -17186,7 +17420,7 @@
     }
    },
    "score": {
-    "instagram": 1.2
+    "instagram": 1.18
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -17379,7 +17613,7 @@
     }
    },
    "score": {
-    "instagram": 2.02
+    "instagram": 2.0
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -17570,7 +17804,7 @@
     }
    },
    "score": {
-    "instagram": 1.76
+    "instagram": 1.74
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -17761,7 +17995,7 @@
     }
    },
    "score": {
-    "instagram": 0.72
+    "instagram": 0.71
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -17954,7 +18188,7 @@
     }
    },
    "score": {
-    "instagram": 0.78
+    "instagram": 0.77
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -18147,7 +18381,7 @@
     }
    },
    "score": {
-    "instagram": 1.78
+    "instagram": 1.75
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -18340,7 +18574,7 @@
     }
    },
    "score": {
-    "instagram": 0.96
+    "instagram": 0.94
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -18533,7 +18767,7 @@
     }
    },
    "score": {
-    "instagram": 0.65
+    "instagram": 0.64
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -18724,7 +18958,7 @@
     }
    },
    "score": {
-    "instagram": 1.0
+    "instagram": 0.99
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -18914,7 +19148,7 @@
     }
    },
    "score": {
-    "instagram": 1.09
+    "instagram": 1.05
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -19106,7 +19340,7 @@
     }
    },
    "score": {
-    "instagram": 0.74
+    "instagram": 0.73
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -19297,7 +19531,7 @@
     }
    },
    "score": {
-    "instagram": 1.11
+    "instagram": 1.09
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -19679,7 +19913,7 @@
     }
    },
    "score": {
-    "instagram": 1.03
+    "instagram": 1.0
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -19873,7 +20107,7 @@
     }
    },
    "score": {
-    "instagram": 0.75
+    "instagram": 0.74
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -20063,7 +20297,7 @@
     }
    },
    "score": {
-    "instagram": 0.35
+    "instagram": 0.33
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -20446,7 +20680,7 @@
     }
    },
    "score": {
-    "instagram": 1.27
+    "instagram": 1.22
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -20636,7 +20870,7 @@
     }
    },
    "score": {
-    "instagram": 1.16
+    "instagram": 1.12
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -21409,7 +21643,7 @@
     }
    },
    "score": {
-    "instagram": 1.61
+    "instagram": 1.59
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -21600,7 +21834,7 @@
     }
    },
    "score": {
-    "instagram": 1.78
+    "instagram": 1.76
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -21792,7 +22026,7 @@
     }
    },
    "score": {
-    "instagram": 1.22
+    "instagram": 1.21
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -22370,7 +22604,7 @@
     }
    },
    "score": {
-    "instagram": 1.78
+    "instagram": 1.76
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -22945,7 +23179,7 @@
     }
    },
    "score": {
-    "instagram": 1.65
+    "instagram": 1.63
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -23326,7 +23560,7 @@
     }
    },
    "score": {
-    "instagram": 1.84
+    "instagram": 1.83
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -23706,7 +23940,7 @@
     }
    },
    "score": {
-    "instagram": 0.76
+    "instagram": 0.75
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -23894,7 +24128,7 @@
     }
    },
    "score": {
-    "instagram": 1.01
+    "instagram": 0.99
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -24461,7 +24695,7 @@
     }
    },
    "score": {
-    "instagram": 0.48
+    "instagram": 0.47
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -24837,7 +25071,7 @@
     }
    },
    "score": {
-    "instagram": 0.82
+    "instagram": 0.81
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -25784,7 +26018,7 @@
     }
    },
    "score": {
-    "instagram": 0.9
+    "instagram": 0.89
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -26357,7 +26591,7 @@
     }
    },
    "score": {
-    "instagram": 0.64
+    "instagram": 0.63
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -26923,7 +27157,7 @@
     }
    },
    "score": {
-    "instagram": 0.8
+    "instagram": 0.79
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -27679,7 +27913,7 @@
     }
    },
    "score": {
-    "instagram": 1.29
+    "instagram": 1.28
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -27867,7 +28101,7 @@
     }
    },
    "score": {
-    "instagram": 0.61
+    "instagram": 0.59
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -28055,7 +28289,7 @@
     }
    },
    "score": {
-    "instagram": 0.37
+    "instagram": 0.36
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -28621,7 +28855,7 @@
     }
    },
    "score": {
-    "instagram": 0.38
+    "instagram": 0.37
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -29571,7 +29805,7 @@
     }
    },
    "score": {
-    "instagram": 1.6
+    "instagram": 1.59
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -29949,7 +30183,7 @@
     }
    },
    "score": {
-    "instagram": 1.45
+    "instagram": 1.41
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -30289,7 +30523,7 @@
    "reserve_ref": "Johannes 15:13",
    "caption": "\"Hij heeft u bekend gemaakt, o mens! wat goed is; en wat eist de HEERE van u, dan recht te doen, en weldadigheid lief te hebben, en ootmoediglijk te wandelen met uw God?\"\nMicha 6:8\n\nRecht doen, trouw liefhebben, nederig wandelen.",
    "uitleg": "God vraagt: doe wat recht is, houd van trouw en wandel nederig met je God.",
-   "media": "docs/media/2026-11/2026-11-20-5-1.jpg",
+   "media": null,
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-5-1.jpg",
    "media_urls": [
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-5-1.jpg",
@@ -30481,7 +30715,7 @@
    "reserve_ref": "Jesaja 43:1",
    "caption": "\"Zo ik mijn ziel niet heb gezet en stil gehouden, gelijk een gespeend kind bij zijn moeder! Mijn ziel is als een gespeend kind in mij.\"\nPsalm 131:2\n\nBij God mag je gewoon stil en veilig zijn.",
    "uitleg": "",
-   "media": "docs/media/2026-11/2026-11-20-4.mp4",
+   "media": null,
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-4.mp4",
    "media_urls": [
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-4.mp4"
@@ -30528,7 +30762,7 @@
     }
    },
    "score": {
-    "instagram": 1.51
+    "instagram": 1.5
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -30670,7 +30904,7 @@
    "reserve_ref": "Galaten 3:26",
    "caption": "Goedemorgen. Mag deze dag goed beginnen.\n\n\"Weest in geen ding bezorgd; maar laat uw begeerten in alles, door bidden en smeken, met dankzegging bekend worden bij God; En de vrede Gods, die alle verstand te boven gaat, zal uw harten en uw zinnen bewaren in Christus Jezus.\"\nFilippenzen 4:6-7\n\nZorgen mag je omzetten in gebed.\n\nWelke zorg breng jij vandaag bij God?",
    "uitleg": "",
-   "media": "docs/media/2026-11/2026-11-20-3.mp4",
+   "media": null,
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-3.mp4",
    "media_urls": [
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-3.mp4"
@@ -30717,7 +30951,7 @@
     }
    },
    "score": {
-    "instagram": 1.59
+    "instagram": 1.58
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -30859,7 +31093,7 @@
    "reserve_ref": "Jesaja 40:8",
    "caption": "Voor iedereen die vanochtend vijf keer op snooze drukte.\n\n\"Heb den slaap niet lief, opdat gij niet arm wordt; open uw ogen, verzadig u met brood.\"\nSpreuken 20:13\n\nRust is goed, maar opstaan ook.\n\nHoe vaak druk jij op snooze?",
    "uitleg": "Houd niet te veel van slapen, maar word wakker en je hebt genoeg te eten.",
-   "media": "docs/media/2026-11/2026-11-20-2.mp4",
+   "media": null,
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-2.mp4",
    "media_urls": [
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-2.mp4"
@@ -31048,7 +31282,7 @@
    "reserve_ref": "Romeinen 13:10",
    "caption": "Tel tot tien voor je vandaag reageert.\n\n\"Een zot laat zijn gansen geest uit, maar de wijze wederhoudt dien achterwaarts.\"\nSpreuken 29:11\n\nNiet alles wat je voelt, hoeft eruit.",
    "uitleg": "",
-   "media": "docs/media/2026-11/2026-11-20-1.mp4",
+   "media": null,
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-1.mp4",
    "media_urls": [
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-11/2026-11-20-1.mp4"
@@ -31095,7 +31329,7 @@
     }
    },
    "score": {
-    "instagram": 0.97
+    "instagram": 0.95
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -31283,7 +31517,7 @@
     }
    },
    "score": {
-    "instagram": 0.27
+    "instagram": 0.26
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -31471,7 +31705,7 @@
     }
    },
    "score": {
-    "instagram": 0.5
+    "instagram": 0.49
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -31659,7 +31893,7 @@
     }
    },
    "score": {
-    "instagram": 0.4
+    "instagram": 0.39
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -32035,7 +32269,7 @@
     }
    },
    "score": {
-    "instagram": 0.44
+    "instagram": 0.43
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -32223,7 +32457,7 @@
     }
    },
    "score": {
-    "instagram": 1.91
+    "instagram": 1.89
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -32599,7 +32833,7 @@
     }
    },
    "score": {
-    "instagram": 0.93
+    "instagram": 0.92
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -32787,7 +33021,7 @@
     }
    },
    "score": {
-    "instagram": 0.36
+    "instagram": 0.35
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -32975,7 +33209,7 @@
     }
    },
    "score": {
-    "instagram": 0.74
+    "instagram": 0.73
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -33160,7 +33394,7 @@
     }
    },
    "score": {
-    "instagram": 0.32
+    "instagram": 0.31
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -33342,7 +33576,7 @@
     }
    },
    "score": {
-    "instagram": 0.88
+    "instagram": 0.87
    },
    "keuzebron": {
     "huisstijl": "joshua",
@@ -33524,7 +33758,7 @@
     }
    },
    "score": {
-    "instagram": 0.7
+    "instagram": 0.68
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -33706,7 +33940,7 @@
     }
    },
    "score": {
-    "instagram": 0.41
+    "instagram": 0.4
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -33888,7 +34122,7 @@
     }
    },
    "score": {
-    "instagram": 1.01
+    "instagram": 0.99
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -34575,7 +34809,7 @@
     }
    },
    "score": {
-    "instagram": 1.83
+    "instagram": 1.82
    },
    "keuzebron": {
     "huisstijl": "joshua",
@@ -35189,7 +35423,7 @@
     }
    },
    "score": {
-    "instagram": 0.81
+    "instagram": 0.79
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -35367,7 +35601,7 @@
     }
    },
    "score": {
-    "instagram": 1.45
+    "instagram": 1.4
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -35545,7 +35779,7 @@
     }
    },
    "score": {
-    "instagram": 1.14
+    "instagram": 1.11
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -35898,7 +36132,7 @@
     }
    },
    "score": {
-    "instagram": 0.5
+    "instagram": 0.48
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -36417,7 +36651,7 @@
     }
    },
    "score": {
-    "instagram": 0.47
+    "instagram": 0.45
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -36594,7 +36828,7 @@
     }
    },
    "score": {
-    "instagram": 1.5
+    "instagram": 1.48
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -36947,7 +37181,7 @@
     }
    },
    "score": {
-    "instagram": 0.9
+    "instagram": 0.89
    },
    "keuzebron": {
     "huisstijl": "joshua",
@@ -37124,7 +37358,7 @@
     }
    },
    "score": {
-    "instagram": 0.38
+    "instagram": 0.37
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -39916,7 +40150,7 @@
     }
    },
    "score": {
-    "instagram": 0.84
+    "instagram": 0.82
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -41236,7 +41470,7 @@
     }
    },
    "score": {
-    "instagram": 0.91
+    "instagram": 0.89
    },
    "keuzebron": {
     "huisstijl": "joshua",
@@ -41513,7 +41747,7 @@
     }
    },
    "score": {
-    "instagram": 0.75
+    "instagram": 0.74
    },
    "keuzebron": {
     "huisstijl": "joshua",
@@ -44503,128 +44737,273 @@
      "noor": 1.229
     }
    }
+  },
+  {
+   "datum": "2026-12-21",
+   "versie": 22,
+   "gewichten": {
+    "huisstijl": {
+     "avond": 0.813,
+     "zand": 0.702,
+     "salie": 1.121,
+     "zonsopgang": 0.666,
+     "hemelsblauw": 0.911,
+     "paars": 0.656,
+     "roze": 0.795,
+     "bosgroen": 1.714,
+     "mint": 0.787,
+     "perzik": 1.011,
+     "papier_rood": 0.958,
+     "papier_groen": 0.957,
+     "papier_blauw": 1.407,
+     "schaduw_rood": 1.04,
+     "schaduw_groen": 1.688,
+     "schaduw_blauw": 1.3,
+     "postit": 1.567
+    },
+    "thema": {
+     "troost": 1.033,
+     "moed": 0.884,
+     "liefde": 1.253,
+     "hoop": 1.09,
+     "vertrouwen": 1.111,
+     "wijsheid": 0.903,
+     "humor_herkenbaar": 0.845,
+     "dankbaarheid": 1.238,
+     "identiteit": 0.976,
+     "vrede_rust": 0.891
+    },
+    "hook_stijl": {
+     "vraag": 1.533,
+     "herkenning": 0.922,
+     "uitdaging": 0.866,
+     "rustig": 0.839,
+     "geen": 0.619
+    },
+    "formaat": {
+     "video": 1.442,
+     "carrousel": 0.378
+    },
+    "uitleg_op_beeld": {
+     "True": 1.168,
+     "False": 0.952
+    },
+    "achtergrondbron": {
+     "verloop": 1.06,
+     "beeld": 1.272
+    },
+    "boekgroep": {
+     "psalmen": 1.167,
+     "spreuken": 0.937,
+     "wijsheid": 0.795,
+     "profeten": 0.993,
+     "evangelien": 1.152,
+     "brieven": 1.059
+    },
+    "lengte": {
+     "kort": 1.163,
+     "middel": 1.025,
+     "lang": 1.027
+    },
+    "bron": {
+     "bekend": 1.058,
+     "ontdekking": 1.127
+    },
+    "vraag_onderaan": {
+     "True": 1.121,
+     "False": 0.97
+    },
+    "reel_stijl": {
+     "klassiek": 1.0,
+     "kinetisch": 1.0,
+     "beeld": 1.0,
+     "situatie": 1.447,
+     "markeren": 1.454
+    },
+    "carrousel_stijl": {
+     "standaard": 0.49,
+     "markeren": 0.434
+    },
+    "reel_kleur": {
+     "abrikoos": 1.134,
+     "mint": 1.581,
+     "hemel": 0.733,
+     "roze": 1.063,
+     "goud": 0.907
+    },
+    "markeer_achtergrond": {
+     "kleur": 0.729,
+     "papier": 1.485,
+     "schaduw": 0.767,
+     "foto": 0.569
+    },
+    "markeer_streep": {
+     "regel": 0.847,
+     "woord": 1.267
+    },
+    "markeer_opening": {
+     "vers": 1.325,
+     "sterk": 0.874
+    },
+    "reel_plaatsing": {
+     "midden": 1.571,
+     "boven": 0.989
+    },
+    "reel_scene": {
+     "natuur": 1.76,
+     "dichtbij": 0.941,
+     "onderweg": 1.007
+    },
+    "reel_haak": {
+     "geen": 1.463,
+     "vraag": 1.0
+    },
+    "opening": {
+     "vers": 0.398,
+     "stopper": 0.579,
+     "verhaal": 0.451
+    },
+    "hashtag_stijl": {
+     "mix": 1.484,
+     "zoekwoord": 1.168,
+     "zonder": 1.122
+    },
+    "tijdslot": {
+     "04:00": 0.88,
+     "12:15": 0.991,
+     "17:45": 1.221,
+     "20:30": 1.231,
+     "22:00": 0.986,
+     "19:00": 1.6,
+     "06:30": 1.6
+    },
+    "toon": {
+     "standaard": 1.268,
+     "noor": 1.213
+    }
+   }
   }
  ],
  "laatste_rapport": {
   "datum": "2026-12-21",
-  "aantal_metingen": 212,
+  "aantal_metingen": 214,
   "dimensies": {
    "huisstijl": {
     "avond": {
      "n": 6,
-     "gem": 0.71,
+     "gem": 0.69,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.92,
-     "nieuw": 0.829
+     "oud": 0.829,
+     "nieuw": 0.813
     },
     "zand": {
      "n": 26,
-     "gem": 0.68,
+     "gem": 0.66,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.845,
-     "nieuw": 0.722
+     "oud": 0.722,
+     "nieuw": 0.702
     },
     "salie": {
      "n": 9,
-     "gem": 1.21,
+     "gem": 1.17,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.288,
-     "nieuw": 1.149
+     "oud": 1.149,
+     "nieuw": 1.121
     },
     "zonsopgang": {
-     "n": 10,
-     "gem": 0.42,
+     "n": 11,
+     "gem": 0.54,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.633,
-     "nieuw": 0.586
+     "oud": 0.586,
+     "nieuw": 0.666
     },
     "hemelsblauw": {
      "n": 8,
-     "gem": 0.89,
+     "gem": 0.87,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.023,
-     "nieuw": 0.928
+     "oud": 0.928,
+     "nieuw": 0.911
     },
     "paars": {
      "n": 6,
-     "gem": 0.44,
+     "gem": 0.43,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.768,
-     "nieuw": 0.663
+     "oud": 0.663,
+     "nieuw": 0.656
     },
     "roze": {
      "n": 11,
-     "gem": 0.74,
-     "oordeel": "geen duidelijk verschil",
-     "oud": 0.927,
-     "nieuw": 0.809
+     "gem": 0.72,
+     "oordeel": "waarschijnlijk slechter",
+     "oud": 0.809,
+     "nieuw": 0.795
     },
     "bosgroen": {
      "n": 16,
-     "gem": 1.94,
+     "gem": 1.89,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.45,
-     "nieuw": 1.6
+     "oud": 1.6,
+     "nieuw": 1.714
     },
     "mint": {
      "n": 14,
-     "gem": 0.75,
-     "oordeel": "geen duidelijk verschil",
-     "oud": 0.885,
-     "nieuw": 0.802
+     "gem": 0.73,
+     "oordeel": "waarschijnlijk slechter",
+     "oud": 0.802,
+     "nieuw": 0.787
     },
     "perzik": {
      "n": 17,
-     "gem": 1.04,
+     "gem": 1.01,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.215,
-     "nieuw": 1.065
+     "oud": 1.065,
+     "nieuw": 1.011
     },
     "postit": {
      "n": 17,
-     "gem": 1.67,
+     "gem": 1.7,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.621,
-     "nieuw": 1.54
+     "oud": 1.54,
+     "nieuw": 1.567
     },
     "papier_rood": {
      "n": 6,
-     "gem": 0.95,
+     "gem": 0.93,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.137,
-     "nieuw": 0.987
+     "oud": 0.987,
+     "nieuw": 0.958
     },
     "papier_groen": {
      "n": 11,
-     "gem": 0.97,
+     "gem": 0.94,
      "oordeel": "geen duidelijk verschil",
-     "oud": 0.98,
-     "nieuw": 0.977
+     "oud": 0.977,
+     "nieuw": 0.957
     },
     "papier_blauw": {
      "n": 13,
-     "gem": 1.58,
+     "gem": 1.53,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.485,
-     "nieuw": 1.441
+     "oud": 1.441,
+     "nieuw": 1.407
     },
     "schaduw_rood": {
      "n": 9,
-     "gem": 1.09,
+     "gem": 1.06,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.285,
-     "nieuw": 1.135
+     "oud": 1.135,
+     "nieuw": 1.04
     },
     "schaduw_groen": {
-     "n": 28,
-     "gem": 1.79,
+     "n": 29,
+     "gem": 1.78,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.6,
-     "nieuw": 1.691
+     "oud": 1.691,
+     "nieuw": 1.688
     },
     "schaduw_blauw": {
      "n": 4,
-     "gem": 0.68,
+     "gem": 0.67,
      "oordeel": "weinig data",
      "oud": 1.3,
      "nieuw": 1.3
@@ -44633,158 +45012,158 @@
    "thema": {
     "troost": {
      "n": 28,
-     "gem": 1.05,
+     "gem": 1.04,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.112,
-     "nieuw": 1.047
+     "oud": 1.047,
+     "nieuw": 1.033
     },
     "moed": {
      "n": 18,
-     "gem": 0.87,
+     "gem": 0.86,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.92,
-     "nieuw": 0.89
+     "oud": 0.89,
+     "nieuw": 0.884
     },
     "liefde": {
      "n": 41,
-     "gem": 1.27,
+     "gem": 1.28,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.303,
-     "nieuw": 1.248
+     "oud": 1.248,
+     "nieuw": 1.253
     },
     "hoop": {
      "n": 31,
-     "gem": 1.11,
-     "oordeel": "waarschijnlijk beter",
-     "oud": 1.095,
-     "nieuw": 1.097
+     "gem": 1.1,
+     "oordeel": "geen duidelijk verschil",
+     "oud": 1.097,
+     "nieuw": 1.09
     },
     "vertrouwen": {
      "n": 19,
      "gem": 1.13,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.188,
+     "oud": 1.111,
      "nieuw": 1.111
     },
     "wijsheid": {
      "n": 13,
      "gem": 0.87,
      "oordeel": "geen duidelijk verschil",
-     "oud": 0.903,
-     "nieuw": 0.904
+     "oud": 0.904,
+     "nieuw": 0.903
     },
     "humor_herkenbaar": {
      "n": 17,
      "gem": 0.81,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.901,
-     "nieuw": 0.844
+     "oud": 0.844,
+     "nieuw": 0.845
     },
     "dankbaarheid": {
-     "n": 19,
+     "n": 21,
      "gem": 1.28,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.147,
-     "nieuw": 1.231
+     "oud": 1.231,
+     "nieuw": 1.238
     },
     "identiteit": {
      "n": 10,
-     "gem": 0.96,
+     "gem": 0.97,
      "oordeel": "geen duidelijk verschil",
-     "oud": 0.961,
-     "nieuw": 0.973
+     "oud": 0.973,
+     "nieuw": 0.976
     },
     "vrede_rust": {
      "n": 16,
-     "gem": 0.87,
+     "gem": 0.86,
      "oordeel": "geen duidelijk verschil",
-     "oud": 0.939,
-     "nieuw": 0.894
+     "oud": 0.894,
+     "nieuw": 0.891
     }
    },
    "hook_stijl": {
     "vraag": {
-     "n": 94,
-     "gem": 1.57,
+     "n": 96,
+     "gem": 1.56,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.464,
-     "nieuw": 1.544
+     "oud": 1.544,
+     "nieuw": 1.533
     },
     "herkenning": {
      "n": 41,
-     "gem": 0.95,
+     "gem": 0.91,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.082,
-     "nieuw": 0.95
+     "oud": 0.95,
+     "nieuw": 0.922
     },
     "uitdaging": {
      "n": 24,
-     "gem": 0.87,
+     "gem": 0.84,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.077,
-     "nieuw": 0.927
+     "oud": 0.927,
+     "nieuw": 0.866
     },
     "rustig": {
      "n": 19,
-     "gem": 0.83,
+     "gem": 0.81,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.023,
-     "nieuw": 0.873
+     "oud": 0.873,
+     "nieuw": 0.839
     },
     "geen": {
      "n": 34,
-     "gem": 0.59,
+     "gem": 0.57,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.75,
-     "nieuw": 0.63
+     "oud": 0.63,
+     "nieuw": 0.619
     }
    },
    "formaat": {
     "video": {
-     "n": 150,
-     "gem": 1.48,
+     "n": 152,
+     "gem": 1.45,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.601,
-     "nieuw": 1.463
+     "oud": 1.463,
+     "nieuw": 1.442
     },
     "carrousel": {
      "n": 62,
      "gem": 0.34,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.43,
-     "nieuw": 0.38
+     "oud": 0.38,
+     "nieuw": 0.378
     }
    },
    "uitleg_op_beeld": {
     "True": {
-     "n": 109,
+     "n": 111,
      "gem": 1.17,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.18,
-     "nieuw": 1.166
+     "oud": 1.166,
+     "nieuw": 1.168
     },
     "False": {
      "n": 102,
-     "gem": 0.96,
+     "gem": 0.95,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.024,
-     "nieuw": 0.957
+     "oud": 0.957,
+     "nieuw": 0.952
     }
    },
    "achtergrondbron": {
     "verloop": {
-     "n": 144,
-     "gem": 1.08,
+     "n": 145,
+     "gem": 1.06,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.125,
-     "nieuw": 1.077
+     "oud": 1.077,
+     "nieuw": 1.06
     },
     "beeld": {
-     "n": 67,
+     "n": 68,
      "gem": 1.29,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.325,
-     "nieuw": 1.276
+     "oud": 1.276,
+     "nieuw": 1.272
     }
    },
    "boekgroep": {
@@ -44792,91 +45171,91 @@
      "n": 57,
      "gem": 1.18,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.147,
-     "nieuw": 1.169
+     "oud": 1.169,
+     "nieuw": 1.167
     },
     "spreuken": {
      "n": 21,
      "gem": 0.92,
      "oordeel": "geen duidelijk verschil",
-     "oud": 0.939,
-     "nieuw": 0.935
+     "oud": 0.935,
+     "nieuw": 0.937
     },
     "wijsheid": {
      "n": 7,
-     "gem": 0.69,
+     "gem": 0.68,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.813,
-     "nieuw": 0.804
+     "oud": 0.804,
+     "nieuw": 0.795
     },
     "profeten": {
      "n": 33,
-     "gem": 1.0,
+     "gem": 0.99,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.038,
-     "nieuw": 1.0
+     "oud": 1.0,
+     "nieuw": 0.993
     },
     "evangelien": {
-     "n": 26,
-     "gem": 1.18,
+     "n": 27,
+     "gem": 1.17,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.289,
-     "nieuw": 1.156
+     "oud": 1.156,
+     "nieuw": 1.152
     },
     "brieven": {
-     "n": 62,
+     "n": 63,
      "gem": 1.06,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.089,
-     "nieuw": 1.052
+     "oud": 1.052,
+     "nieuw": 1.059
     }
    },
    "lengte": {
     "kort": {
      "n": 63,
-     "gem": 1.18,
+     "gem": 1.17,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.176,
-     "nieuw": 1.168
+     "oud": 1.168,
+     "nieuw": 1.163
     },
     "middel": {
-     "n": 117,
-     "gem": 1.02,
+     "n": 119,
+     "gem": 1.03,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.057,
-     "nieuw": 1.019
+     "oud": 1.019,
+     "nieuw": 1.025
     },
     "lang": {
      "n": 26,
-     "gem": 1.04,
+     "gem": 1.03,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.075,
-     "nieuw": 1.037
+     "oud": 1.037,
+     "nieuw": 1.027
     }
    },
    "bron": {
     "bekend": {
-     "n": 178,
+     "n": 180,
      "gem": 1.06,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.101,
-     "nieuw": 1.062
+     "oud": 1.062,
+     "nieuw": 1.058
     },
     "ontdekking": {
      "n": 28,
-     "gem": 1.12,
+     "gem": 1.14,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.073,
-     "nieuw": 1.102
+     "oud": 1.102,
+     "nieuw": 1.127
     }
    },
    "vraag_onderaan": {
     "True": {
-     "n": 143,
-     "gem": 1.13,
+     "n": 145,
+     "gem": 1.12,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.151,
-     "nieuw": 1.122
+     "oud": 1.122,
+     "nieuw": 1.121
     }
    },
    "reel_stijl": {
@@ -44902,181 +45281,181 @@
      "nieuw": 1.0
     },
     "situatie": {
-     "n": 60,
+     "n": 62,
      "gem": 1.48,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.478,
-     "nieuw": 1.446
+     "oud": 1.446,
+     "nieuw": 1.447
     },
     "markeren": {
      "n": 85,
-     "gem": 1.51,
+     "gem": 1.48,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.579,
-     "nieuw": 1.491
+     "oud": 1.491,
+     "nieuw": 1.454
     }
    },
    "carrousel_stijl": {
     "standaard": {
      "n": 19,
-     "gem": 0.39,
+     "gem": 0.38,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.507,
-     "nieuw": 0.494
+     "oud": 0.494,
+     "nieuw": 0.49
     },
     "markeren": {
      "n": 18,
      "gem": 0.31,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.438,
+     "oud": 0.434,
      "nieuw": 0.434
     }
    },
    "reel_kleur": {
     "abrikoos": {
      "n": 21,
-     "gem": 1.2,
+     "gem": 1.16,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.33,
-     "nieuw": 1.18
+     "oud": 1.18,
+     "nieuw": 1.134
     },
     "mint": {
      "n": 48,
-     "gem": 1.67,
+     "gem": 1.63,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.482,
-     "nieuw": 1.615
+     "oud": 1.615,
+     "nieuw": 1.581
     },
     "hemel": {
      "n": 17,
-     "gem": 0.69,
+     "gem": 0.67,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.861,
-     "nieuw": 0.751
+     "oud": 0.751,
+     "nieuw": 0.733
     },
     "roze": {
      "n": 11,
-     "gem": 1.11,
+     "gem": 1.09,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.237,
-     "nieuw": 1.087
+     "oud": 1.087,
+     "nieuw": 1.063
     },
     "goud": {
      "n": 6,
-     "gem": 0.86,
+     "gem": 0.84,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.109,
-     "nieuw": 0.959
+     "oud": 0.959,
+     "nieuw": 0.907
     }
    },
    "markeer_achtergrond": {
     "kleur": {
      "n": 22,
-     "gem": 0.7,
+     "gem": 0.68,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.891,
-     "nieuw": 0.745
+     "oud": 0.745,
+     "nieuw": 0.729
     },
     "papier": {
      "n": 67,
-     "gem": 1.55,
+     "gem": 1.51,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.488,
-     "nieuw": 1.52
+     "oud": 1.52,
+     "nieuw": 1.485
     },
     "schaduw": {
      "n": 10,
-     "gem": 0.69,
+     "gem": 0.67,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.908,
-     "nieuw": 0.775
+     "oud": 0.775,
+     "nieuw": 0.767
     },
     "foto": {
      "n": 11,
-     "gem": 0.42,
+     "gem": 0.41,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.652,
-     "nieuw": 0.574
+     "oud": 0.574,
+     "nieuw": 0.569
     }
    },
    "markeer_streep": {
     "regel": {
      "n": 29,
-     "gem": 0.85,
+     "gem": 0.83,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.017,
-     "nieuw": 0.867
+     "oud": 0.867,
+     "nieuw": 0.847
     },
     "woord": {
      "n": 81,
-     "gem": 1.31,
+     "gem": 1.28,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.371,
-     "nieuw": 1.297
+     "oud": 1.297,
+     "nieuw": 1.267
     }
    },
    "markeer_opening": {
     "vers": {
      "n": 68,
-     "gem": 1.38,
+     "gem": 1.34,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.313,
-     "nieuw": 1.355
+     "oud": 1.355,
+     "nieuw": 1.325
     },
     "sterk": {
      "n": 42,
-     "gem": 0.89,
+     "gem": 0.86,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.064,
-     "nieuw": 0.914
+     "oud": 0.914,
+     "nieuw": 0.874
     }
    },
    "reel_plaatsing": {
     "midden": {
-     "n": 46,
-     "gem": 1.61,
+     "n": 48,
+     "gem": 1.62,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.561,
-     "nieuw": 1.562
+     "oud": 1.562,
+     "nieuw": 1.571
     },
     "boven": {
      "n": 14,
-     "gem": 1.03,
+     "gem": 0.99,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.216,
-     "nieuw": 1.066
+     "oud": 1.066,
+     "nieuw": 0.989
     }
    },
    "reel_scene": {
     "natuur": {
-     "n": 34,
+     "n": 36,
      "gem": 1.84,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.57,
-     "nieuw": 1.72
+     "oud": 1.72,
+     "nieuw": 1.76
     },
     "dichtbij": {
      "n": 13,
-     "gem": 0.95,
+     "gem": 0.92,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.159,
-     "nieuw": 1.009
+     "oud": 1.009,
+     "nieuw": 0.941
     },
     "onderweg": {
      "n": 13,
-     "gem": 1.05,
+     "gem": 1.01,
      "oordeel": "geen duidelijk verschil",
-     "oud": 1.271,
-     "nieuw": 1.121
+     "oud": 1.121,
+     "nieuw": 1.007
     }
    },
    "reel_haak": {
     "geen": {
-     "n": 145,
-     "gem": 1.5,
+     "n": 147,
+     "gem": 1.48,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.6,
-     "nieuw": 1.485
+     "oud": 1.485,
+     "nieuw": 1.463
     },
     "vraag": {
      "n": 0,
@@ -45091,104 +45470,89 @@
      "n": 31,
      "gem": 0.32,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.43,
+     "oud": 0.398,
      "nieuw": 0.398
     },
     "stopper": {
      "n": 11,
      "gem": 0.43,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.59,
-     "nieuw": 0.583
+     "oud": 0.583,
+     "nieuw": 0.579
     },
     "verhaal": {
      "n": 16,
      "gem": 0.31,
      "oordeel": "waarschijnlijk slechter",
-     "oud": 0.469,
+     "oud": 0.451,
      "nieuw": 0.451
     }
    },
    "hashtag_stijl": {
     "mix": {
-     "n": 104,
-     "gem": 1.52,
+     "n": 106,
+     "gem": 1.5,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.367,
-     "nieuw": 1.496
+     "oud": 1.496,
+     "nieuw": 1.484
     }
    },
    "toon": {
     "standaard": {
-     "n": 89,
+     "n": 91,
      "gem": 1.28,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.337,
-     "nieuw": 1.271
+     "oud": 1.271,
+     "nieuw": 1.268
     },
     "noor": {
      "n": 17,
-     "gem": 1.28,
+     "gem": 1.26,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.368,
-     "nieuw": 1.229
+     "oud": 1.229,
+     "nieuw": 1.213
     }
    },
    "tijdslot": {
     "06:30": {
-     "n": 13,
-     "gem": 2.05,
+     "n": 14,
+     "gem": 2.02,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.3,
-     "nieuw": 1.45
+     "oud": 1.45,
+     "nieuw": 1.6
     },
     "12:15": {
      "n": 39,
      "gem": 0.99,
      "oordeel": "geen duidelijk verschil",
-     "oud": 0.921,
-     "nieuw": 0.993
+     "oud": 0.993,
+     "nieuw": 0.991
     },
     "17:45": {
      "n": 41,
-     "gem": 1.26,
+     "gem": 1.24,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.293,
-     "nieuw": 1.235
+     "oud": 1.235,
+     "nieuw": 1.221
     },
     "19:00": {
      "n": 17,
      "gem": 1.92,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.3,
-     "nieuw": 1.45
+     "oud": 1.45,
+     "nieuw": 1.6
     },
     "20:30": {
-     "n": 42,
-     "gem": 1.28,
+     "n": 43,
+     "gem": 1.25,
      "oordeel": "waarschijnlijk beter",
-     "oud": 1.329,
-     "nieuw": 1.255
+     "oud": 1.255,
+     "nieuw": 1.231
     }
    }
   }
  },
  "logboek": [
-  {
-   "t": "2026-12-19T12:18:23",
-   "soort": "info",
-   "tekst": "2026-12-19-4 online op instagram: 1 Johannes 4:9"
-  },
-  {
-   "t": "2026-12-19T13:30:57",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-19T14:33:46",
-   "soort": "info",
-   "tekst": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); Actions vult muziek aan"
-  },
   {
    "t": "2026-12-19T14:34:25",
    "soort": "info",
@@ -45473,6 +45837,21 @@
    "t": "2026-12-21T12:17:40",
    "soort": "info",
    "tekst": "2026-12-21-4 online op instagram: Psalm 92:5"
+  },
+  {
+   "t": "2026-12-21T12:46:06",
+   "soort": "info",
+   "tekst": "Statistieken opgehaald voor 22 posts"
+  },
+  {
+   "t": "2026-12-21T12:49:09",
+   "soort": "info",
+   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-21T12:49:09",
+   "soort": "info",
+   "tekst": "Wekelijks leren: strategie bijgewerkt met de cijfers van afgelopen week"
   }
  ],
  "recente_fouten": [],
@@ -45482,59 +45861,59 @@
   "weekdag": [
    {
     "optie": "zaterdag",
-    "gem": 1.32,
-    "n": 30
-   },
-   {
-    "optie": "vrijdag",
-    "gem": 1.3,
-    "n": 30
+    "gem": 1.36,
+    "n": 31
    },
    {
     "optie": "zondag",
-    "gem": 1.26,
-    "n": 32
+    "gem": 1.28,
+    "n": 33
    },
    {
-    "optie": "dinsdag",
-    "gem": 1.06,
+    "optie": "vrijdag",
+    "gem": 1.26,
     "n": 30
    },
    {
     "optie": "maandag",
-    "gem": 1.04,
+    "gem": 1.02,
+    "n": 30
+   },
+   {
+    "optie": "dinsdag",
+    "gem": 1.02,
     "n": 30
    },
    {
     "optie": "woensdag",
-    "gem": 0.99,
+    "gem": 0.96,
     "n": 30
    },
    {
     "optie": "donderdag",
-    "gem": 0.98,
+    "gem": 0.95,
     "n": 30
    }
   ],
   "tijd_ig": [
    {
     "optie": "06:30",
-    "gem": 1.91,
-    "n": 13
+    "gem": 1.89,
+    "n": 14
    },
    {
     "optie": "19:00",
-    "gem": 1.82,
+    "gem": 1.83,
     "n": 17
    },
    {
     "optie": "20:30",
-    "gem": 1.27,
-    "n": 42
+    "gem": 1.24,
+    "n": 43
    },
    {
     "optie": "17:45",
-    "gem": 1.25,
+    "gem": 1.23,
     "n": 41
    },
    {
@@ -45544,17 +45923,17 @@
    },
    {
     "optie": "04:00",
-    "gem": 0.87,
+    "gem": 0.84,
     "n": 22
    },
    {
     "optie": "22:00",
-    "gem": 0.74,
+    "gem": 0.72,
     "n": 31
    },
    {
     "optie": "07:30",
-    "gem": 0.62,
+    "gem": 0.61,
     "n": 7
    }
   ],
@@ -45562,8 +45941,8 @@
   "formaat_ig": [
    {
     "optie": "video",
-    "gem": 1.47,
-    "n": 150
+    "gem": 1.45,
+    "n": 152
    },
    {
     "optie": "carrousel",
@@ -45623,20 +46002,20 @@
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
-   "ok": "2026-12-21T12:08",
+   "ok": "2026-12-21T12:48",
    "laatst_ok": true,
    "detail": "55 volgers"
   },
   "sleutel_instagram": {
    "verloopt": "nooit",
    "geldig": true,
-   "ok": "2026-12-21T12:08",
+   "ok": "2026-12-21T12:48",
    "laatst_ok": true
   },
   "sleutel_facebook": {
    "verloopt": "nooit",
    "geldig": true,
-   "ok": "2026-12-21T12:08",
+   "ok": "2026-12-21T12:48",
    "laatst_ok": true
   },
   "materiaal_actions": {
@@ -45646,7 +46025,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-21T12:01",
+   "ok": "2026-12-21T12:49",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
@@ -45658,9 +46037,9 @@
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
-   "ok": "2026-12-20T11:08",
+   "ok": "2026-12-21T12:49",
    "laatst_ok": true,
-   "detail": "19 nieuwe metingen"
+   "detail": "22 nieuwe metingen"
   },
   "zelftest": {
    "ok": "2026-12-21T12:09",
@@ -45694,7 +46073,7 @@
    "detail": "alles klopte"
   },
   "leren": {
-   "ok": "2026-12-14T21:50",
+   "ok": "2026-12-21T12:49",
    "laatst_ok": true,
    "detail": "wekelijks"
   },
@@ -45709,7 +46088,7 @@
    "detail": "analyse gedaan"
   },
   "facebook_pagina": {
-   "ok": "2026-12-21T12:08",
+   "ok": "2026-12-21T12:48",
    "laatst_ok": true,
    "detail": "0 volgers"
   }
@@ -45970,24 +46349,24 @@
   {
    "datum": "2026-12-21",
    "instagram": 55,
-   "ig_posts": 218,
+   "ig_posts": 219,
    "facebook": 0
   }
  ],
  "weken": {
   "deze": {
    "posts": 31,
-   "reach": 3955,
-   "views": 4483,
-   "likes": 119,
+   "reach": 3995,
+   "views": 4524,
+   "likes": 121,
    "comments": 0,
    "saves": 9,
    "shares": 1
   },
   "vorige": {
    "posts": 35,
-   "reach": 3341,
-   "views": 3844,
+   "reach": 3342,
+   "views": 3845,
    "likes": 54,
    "comments": 0,
    "saves": 14,
@@ -46000,108 +46379,108 @@
    "opties": [
     {
      "optie": "bosgroen",
-     "gem": 1.94,
+     "gem": 1.89,
      "n": 16,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "schaduw_groen",
-     "gem": 1.79,
-     "n": 28,
+     "gem": 1.78,
+     "n": 29,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "postit",
-     "gem": 1.67,
+     "gem": 1.7,
      "n": 17,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "papier_blauw",
-     "gem": 1.58,
+     "gem": 1.53,
      "n": 13,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "salie",
-     "gem": 1.21,
+     "gem": 1.17,
      "n": 9,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "schaduw_rood",
-     "gem": 1.09,
+     "gem": 1.06,
      "n": 9,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "perzik",
-     "gem": 1.04,
+     "gem": 1.01,
      "n": 17,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "papier_groen",
-     "gem": 0.97,
+     "gem": 0.94,
      "n": 11,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "papier_rood",
-     "gem": 0.95,
+     "gem": 0.93,
      "n": 6,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "hemelsblauw",
-     "gem": 0.89,
+     "gem": 0.87,
      "n": 8,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "mint",
-     "gem": 0.75,
+     "gem": 0.73,
      "n": 14,
-     "oordeel": "geen duidelijk verschil"
-    },
-    {
-     "optie": "roze",
-     "gem": 0.74,
-     "n": 11,
-     "oordeel": "geen duidelijk verschil"
-    },
-    {
-     "optie": "avond",
-     "gem": 0.71,
-     "n": 6,
      "oordeel": "waarschijnlijk slechter"
     },
     {
-     "optie": "zand",
-     "gem": 0.68,
-     "n": 26,
+     "optie": "roze",
+     "gem": 0.72,
+     "n": 11,
+     "oordeel": "waarschijnlijk slechter"
+    },
+    {
+     "optie": "avond",
+     "gem": 0.69,
+     "n": 6,
      "oordeel": "waarschijnlijk slechter"
     },
     {
      "optie": "schaduw_blauw",
-     "gem": 0.68,
+     "gem": 0.67,
      "n": 4,
      "oordeel": "weinig data"
     },
     {
-     "optie": "paars",
-     "gem": 0.44,
-     "n": 6,
+     "optie": "zand",
+     "gem": 0.66,
+     "n": 26,
      "oordeel": "waarschijnlijk slechter"
     },
     {
      "optie": "zonsopgang",
-     "gem": 0.42,
-     "n": 10,
+     "gem": 0.54,
+     "n": 11,
+     "oordeel": "waarschijnlijk slechter"
+    },
+    {
+     "optie": "paars",
+     "gem": 0.43,
+     "n": 6,
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 211
+   "metingen": 213
   },
   {
    "dimensie": "thema",
@@ -46109,12 +46488,12 @@
     {
      "optie": "dankbaarheid",
      "gem": 1.28,
-     "n": 19,
+     "n": 21,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "liefde",
-     "gem": 1.27,
+     "gem": 1.28,
      "n": 41,
      "oordeel": "waarschijnlijk beter"
     },
@@ -46126,19 +46505,19 @@
     },
     {
      "optie": "hoop",
-     "gem": 1.11,
+     "gem": 1.1,
      "n": 31,
-     "oordeel": "waarschijnlijk beter"
+     "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "troost",
-     "gem": 1.05,
+     "gem": 1.04,
      "n": 28,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "identiteit",
-     "gem": 0.96,
+     "gem": 0.97,
      "n": 10,
      "oordeel": "geen duidelijk verschil"
     },
@@ -46150,13 +46529,13 @@
     },
     {
      "optie": "moed",
-     "gem": 0.87,
+     "gem": 0.86,
      "n": 18,
      "oordeel": "waarschijnlijk slechter"
     },
     {
      "optie": "vrede_rust",
-     "gem": 0.87,
+     "gem": 0.86,
      "n": 16,
      "oordeel": "geen duidelijk verschil"
     },
@@ -46167,51 +46546,51 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 212
+   "metingen": 214
   },
   {
    "dimensie": "hook_stijl",
    "opties": [
     {
      "optie": "vraag",
-     "gem": 1.57,
-     "n": 94,
+     "gem": 1.56,
+     "n": 96,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "herkenning",
-     "gem": 0.95,
+     "gem": 0.91,
      "n": 41,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "uitdaging",
-     "gem": 0.87,
+     "gem": 0.84,
      "n": 24,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "rustig",
-     "gem": 0.83,
+     "gem": 0.81,
      "n": 19,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "geen",
-     "gem": 0.59,
+     "gem": 0.57,
      "n": 34,
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 212
+   "metingen": 214
   },
   {
    "dimensie": "formaat",
    "opties": [
     {
      "optie": "video",
-     "gem": 1.48,
-     "n": 150,
+     "gem": 1.45,
+     "n": 152,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -46221,7 +46600,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 212
+   "metingen": 214
   },
   {
    "dimensie": "uitleg_op_beeld",
@@ -46229,17 +46608,17 @@
     {
      "optie": true,
      "gem": 1.17,
-     "n": 109,
+     "n": 111,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": false,
-     "gem": 0.96,
+     "gem": 0.95,
      "n": 102,
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 211
+   "metingen": 213
   },
   {
    "dimensie": "achtergrondbron",
@@ -46247,17 +46626,17 @@
     {
      "optie": "beeld",
      "gem": 1.29,
-     "n": 67,
+     "n": 68,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "verloop",
-     "gem": 1.08,
-     "n": 144,
+     "gem": 1.06,
+     "n": 145,
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 211
+   "metingen": 213
   },
   {
    "dimensie": "boekgroep",
@@ -46270,19 +46649,19 @@
     },
     {
      "optie": "evangelien",
-     "gem": 1.18,
-     "n": 26,
+     "gem": 1.17,
+     "n": 27,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "brieven",
      "gem": 1.06,
-     "n": 62,
+     "n": 63,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "profeten",
-     "gem": 1.0,
+     "gem": 0.99,
      "n": 33,
      "oordeel": "geen duidelijk verschil"
     },
@@ -46294,62 +46673,62 @@
     },
     {
      "optie": "wijsheid",
-     "gem": 0.69,
+     "gem": 0.68,
      "n": 7,
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 206
+   "metingen": 208
   },
   {
    "dimensie": "lengte",
    "opties": [
     {
      "optie": "kort",
-     "gem": 1.18,
+     "gem": 1.17,
      "n": 63,
      "oordeel": "waarschijnlijk beter"
     },
     {
-     "optie": "lang",
-     "gem": 1.04,
-     "n": 26,
+     "optie": "middel",
+     "gem": 1.03,
+     "n": 119,
      "oordeel": "geen duidelijk verschil"
     },
     {
-     "optie": "middel",
-     "gem": 1.02,
-     "n": 117,
+     "optie": "lang",
+     "gem": 1.03,
+     "n": 26,
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 206
+   "metingen": 208
   },
   {
    "dimensie": "bron",
    "opties": [
     {
      "optie": "ontdekking",
-     "gem": 1.12,
+     "gem": 1.14,
      "n": 28,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "bekend",
      "gem": 1.06,
-     "n": 178,
+     "n": 180,
      "oordeel": "waarschijnlijk beter"
     }
    ],
-   "metingen": 206
+   "metingen": 208
   },
   {
    "dimensie": "vraag_onderaan",
    "opties": [
     {
      "optie": true,
-     "gem": 1.13,
-     "n": 143,
+     "gem": 1.12,
+     "n": 145,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -46359,32 +46738,32 @@
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 206
+   "metingen": 208
   },
   {
    "dimensie": "reel_stijl",
    "opties": [
     {
-     "optie": "markeren",
-     "gem": 1.51,
-     "n": 85,
+     "optie": "situatie",
+     "gem": 1.48,
+     "n": 62,
      "oordeel": "waarschijnlijk beter"
     },
     {
-     "optie": "situatie",
+     "optie": "markeren",
      "gem": 1.48,
-     "n": 60,
+     "n": 85,
      "oordeel": "waarschijnlijk beter"
     }
    ],
-   "metingen": 145
+   "metingen": 147
   },
   {
    "dimensie": "carrousel_stijl",
    "opties": [
     {
      "optie": "standaard",
-     "gem": 0.39,
+     "gem": 0.38,
      "n": 19,
      "oordeel": "waarschijnlijk slechter"
     },
@@ -46402,31 +46781,31 @@
    "opties": [
     {
      "optie": "mint",
-     "gem": 1.67,
+     "gem": 1.63,
      "n": 48,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "abrikoos",
-     "gem": 1.2,
+     "gem": 1.16,
      "n": 21,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "roze",
-     "gem": 1.11,
+     "gem": 1.09,
      "n": 11,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "goud",
-     "gem": 0.86,
+     "gem": 0.84,
      "n": 6,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "hemel",
-     "gem": 0.69,
+     "gem": 0.67,
      "n": 17,
      "oordeel": "waarschijnlijk slechter"
     }
@@ -46438,25 +46817,25 @@
    "opties": [
     {
      "optie": "papier",
-     "gem": 1.55,
+     "gem": 1.51,
      "n": 67,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "kleur",
-     "gem": 0.7,
+     "gem": 0.68,
      "n": 22,
      "oordeel": "waarschijnlijk slechter"
     },
     {
      "optie": "schaduw",
-     "gem": 0.69,
+     "gem": 0.67,
      "n": 10,
      "oordeel": "waarschijnlijk slechter"
     },
     {
      "optie": "foto",
-     "gem": 0.42,
+     "gem": 0.41,
      "n": 11,
      "oordeel": "waarschijnlijk slechter"
     }
@@ -46468,13 +46847,13 @@
    "opties": [
     {
      "optie": "woord",
-     "gem": 1.31,
+     "gem": 1.28,
      "n": 81,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "regel",
-     "gem": 0.85,
+     "gem": 0.83,
      "n": 29,
      "oordeel": "geen duidelijk verschil"
     }
@@ -46486,13 +46865,13 @@
    "opties": [
     {
      "optie": "vers",
-     "gem": 1.38,
+     "gem": 1.34,
      "n": 68,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "sterk",
-     "gem": 0.89,
+     "gem": 0.86,
      "n": 42,
      "oordeel": "geen duidelijk verschil"
     }
@@ -46504,18 +46883,18 @@
    "opties": [
     {
      "optie": "midden",
-     "gem": 1.61,
-     "n": 46,
+     "gem": 1.62,
+     "n": 48,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "boven",
-     "gem": 1.03,
+     "gem": 0.99,
      "n": 14,
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 60
+   "metingen": 62
   },
   {
    "dimensie": "reel_scene",
@@ -46523,35 +46902,35 @@
     {
      "optie": "natuur",
      "gem": 1.84,
-     "n": 34,
+     "n": 36,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "onderweg",
-     "gem": 1.05,
+     "gem": 1.01,
      "n": 13,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "dichtbij",
-     "gem": 0.95,
+     "gem": 0.92,
      "n": 13,
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 60
+   "metingen": 62
   },
   {
    "dimensie": "reel_haak",
    "opties": [
     {
      "optie": "geen",
-     "gem": 1.5,
-     "n": 145,
+     "gem": 1.48,
+     "n": 147,
      "oordeel": "waarschijnlijk beter"
     }
    ],
-   "metingen": 145
+   "metingen": 147
   },
   {
    "dimensie": "opening",
@@ -46582,24 +46961,24 @@
    "opties": [
     {
      "optie": "mix",
-     "gem": 1.52,
-     "n": 104,
+     "gem": 1.5,
+     "n": 106,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "zoekwoord",
-     "gem": 0.93,
+     "gem": 0.9,
      "n": 50,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "zonder",
-     "gem": 0.86,
+     "gem": 0.83,
      "n": 32,
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 186
+   "metingen": 188
   },
   {
    "dimensie": "toon",
@@ -46607,25 +46986,25 @@
     {
      "optie": "standaard",
      "gem": 1.28,
-     "n": 89,
+     "n": 91,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "noor",
-     "gem": 1.28,
+     "gem": 1.26,
      "n": 17,
      "oordeel": "waarschijnlijk beter"
     }
    ],
-   "metingen": 106
+   "metingen": 108
   },
   {
    "dimensie": "tijdslot",
    "opties": [
     {
      "optie": "06:30",
-     "gem": 2.05,
-     "n": 13,
+     "gem": 2.02,
+     "n": 14,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -46636,13 +47015,13 @@
     },
     {
      "optie": "20:30",
-     "gem": 1.28,
-     "n": 42,
+     "gem": 1.25,
+     "n": 43,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "17:45",
-     "gem": 1.26,
+     "gem": 1.24,
      "n": 41,
      "oordeel": "waarschijnlijk beter"
     },
@@ -46654,28 +47033,28 @@
     },
     {
      "optie": "04:00",
-     "gem": 0.86,
+     "gem": 0.83,
      "n": 22,
      "oordeel": "geen duidelijk verschil"
     },
     {
      "optie": "22:00",
-     "gem": 0.72,
+     "gem": 0.7,
      "n": 31,
      "oordeel": "waarschijnlijk slechter"
     },
     {
      "optie": "07:30",
-     "gem": 0.51,
+     "gem": 0.5,
      "n": 7,
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 212
+   "metingen": 214
   }
  ],
  "min_posts_voor_leren": 6,
- "gemeten_posts": 212,
+ "gemeten_posts": 214,
  "snel_leren": null,
  "voorraad": {
   "verzen": {
@@ -51831,7 +52210,7 @@
       "online": 0,
       "gepland": 0,
       "n": 6,
-      "gem": 0.71,
+      "gem": 0.69,
       "oordeel": "waarschijnlijk slechter"
      },
      {
@@ -51839,7 +52218,7 @@
       "online": 0,
       "gepland": 0,
       "n": 26,
-      "gem": 0.68,
+      "gem": 0.66,
       "oordeel": "waarschijnlijk slechter"
      },
      {
@@ -51847,15 +52226,15 @@
       "online": 0,
       "gepland": 0,
       "n": 9,
-      "gem": 1.21,
+      "gem": 1.17,
       "oordeel": "geen duidelijk verschil"
      },
      {
       "optie": "zonsopgang",
       "online": 1,
       "gepland": 0,
-      "n": 10,
-      "gem": 0.42,
+      "n": 11,
+      "gem": 0.54,
       "oordeel": "waarschijnlijk slechter"
      },
      {
@@ -51863,7 +52242,7 @@
       "online": 0,
       "gepland": 0,
       "n": 8,
-      "gem": 0.89,
+      "gem": 0.87,
       "oordeel": "geen duidelijk verschil"
      },
      {
@@ -51871,7 +52250,7 @@
       "online": 0,
       "gepland": 0,
       "n": 6,
-      "gem": 0.44,
+      "gem": 0.43,
       "oordeel": "waarschijnlijk slechter"
      },
      {
@@ -51879,15 +52258,15 @@
       "online": 0,
       "gepland": 1,
       "n": 11,
-      "gem": 0.74,
-      "oordeel": "geen duidelijk verschil"
+      "gem": 0.72,
+      "oordeel": "waarschijnlijk slechter"
      },
      {
       "optie": "bosgroen",
       "online": 0,
       "gepland": 6,
       "n": 16,
-      "gem": 1.94,
+      "gem": 1.89,
       "oordeel": "waarschijnlijk beter"
      },
      {
@@ -51895,15 +52274,15 @@
       "online": 0,
       "gepland": 0,
       "n": 14,
-      "gem": 0.75,
-      "oordeel": "geen duidelijk verschil"
+      "gem": 0.73,
+      "oordeel": "waarschijnlijk slechter"
      },
      {
       "optie": "perzik",
       "online": 0,
       "gepland": 0,
       "n": 17,
-      "gem": 1.04,
+      "gem": 1.01,
       "oordeel": "geen duidelijk verschil"
      },
      {
@@ -51911,7 +52290,7 @@
       "online": 2,
       "gepland": 1,
       "n": 17,
-      "gem": 1.67,
+      "gem": 1.7,
       "oordeel": "waarschijnlijk beter"
      },
      {
@@ -51919,7 +52298,7 @@
       "online": 1,
       "gepland": 0,
       "n": 6,
-      "gem": 0.95,
+      "gem": 0.93,
       "oordeel": "geen duidelijk verschil"
      },
      {
@@ -51927,7 +52306,7 @@
       "online": 0,
       "gepland": 0,
       "n": 11,
-      "gem": 0.97,
+      "gem": 0.94,
       "oordeel": "geen duidelijk verschil"
      },
      {
@@ -51935,7 +52314,7 @@
       "online": 0,
       "gepland": 2,
       "n": 13,
-      "gem": 1.58,
+      "gem": 1.53,
       "oordeel": "waarschijnlijk beter"
      },
      {
@@ -51943,15 +52322,15 @@
       "online": 0,
       "gepland": 0,
       "n": 9,
-      "gem": 1.09,
+      "gem": 1.06,
       "oordeel": "geen duidelijk verschil"
      },
      {
       "optie": "schaduw_groen",
       "online": 2,
       "gepland": 4,
-      "n": 28,
-      "gem": 1.79,
+      "n": 29,
+      "gem": 1.78,
       "oordeel": "waarschijnlijk beter"
      },
      {
@@ -51959,7 +52338,7 @@
       "online": 0,
       "gepland": 0,
       "n": 4,
-      "gem": 0.68,
+      "gem": 0.67,
       "oordeel": "weinig data"
      }
     ]
@@ -51969,19 +52348,19 @@
    {
     "dimensie": "achtergrondbron",
     "optie": "beeld",
-    "n": 67,
+    "n": 68,
     "voorkeur": true
    },
    {
     "dimensie": "hashtag_stijl",
     "optie": "mix",
-    "n": 104,
+    "n": 106,
     "voorkeur": true
    },
    {
     "dimensie": "hook_stijl",
     "optie": "vraag",
-    "n": 94,
+    "n": 96,
     "voorkeur": true
    },
    {
@@ -51993,19 +52372,19 @@
    {
     "dimensie": "reel_haak",
     "optie": "geen",
-    "n": 145,
+    "n": 147,
     "voorkeur": true
    },
    {
     "dimensie": "uitleg_op_beeld",
     "optie": true,
-    "n": 109,
+    "n": 111,
     "voorkeur": true
    },
    {
     "dimensie": "vraag_onderaan",
     "optie": true,
-    "n": 143,
+    "n": 145,
     "voorkeur": true
    }
   ],
@@ -52121,7 +52500,7 @@
    "tekst": "En de engel zeide tot hen: Vreest niet, want, ziet, ik verkondig u grote blijdschap, die al den volke wezen zal.",
    "vers_id": "Luke-2-10-10",
    "variabelen": {
-    "huisstijl": "papier_blauw",
+    "huisstijl": "hemelsblauw",
     "thema": "dankbaarheid",
     "hook_stijl": "vraag",
     "formaat": "video",
@@ -52130,6 +52509,74 @@
     "boekgroep": "evangelien",
     "lengte": "middel",
     "bron": "bekend",
+    "vraag_onderaan": true,
+    "reel_stijl": "markeren",
+    "carrousel_stijl": null,
+    "reel_kleur": "mint",
+    "markeer_achtergrond": "papier",
+    "markeer_streep": "woord",
+    "markeer_opening": "vers",
+    "reel_plaatsing": null,
+    "reel_scene": null,
+    "reel_haak": "geen",
+    "opening": null,
+    "hashtag_stijl": "mix",
+    "toon": "standaard",
+    "tijdslot": "06:30",
+    "tijdslot_fb": "12:15",
+    "palet": "hemel_zacht",
+    "lettertype": "cormorant",
+    "layout": "links",
+    "achtergrond": "diagonaal",
+    "accent_hand": true,
+    "hook_op_beeld": false,
+    "aanleiding": "kalender",
+    "video_uitleg": true
+   },
+   "keuzebron": {
+    "huisstijl": "ochtend",
+    "thema": "strategie",
+    "hook_stijl": "strategie",
+    "formaat": "alleen reels",
+    "uitleg_op_beeld": "strategie",
+    "achtergrondbron": "limiet",
+    "boekgroep": "strategie",
+    "lengte": "strategie",
+    "bron": "strategie",
+    "vraag_onderaan": "strategie",
+    "reel_stijl": "test markeren",
+    "carrousel_stijl": "n.v.t.",
+    "reel_kleur": "strategie",
+    "markeer_achtergrond": "strategie",
+    "markeer_streep": "strategie",
+    "markeer_opening": "strategie",
+    "reel_plaatsing": "n.v.t.",
+    "reel_scene": "n.v.t.",
+    "reel_haak": "n.v.t.",
+    "opening": "n.v.t.",
+    "hashtag_stijl": "strategie",
+    "toon": "strategie",
+    "tijdslot": "reeks",
+    "video_uitleg": "vaste regel"
+   },
+   "reeks": "Advent",
+   "reeks_label": "ADVENT · DAG 26"
+  },
+  {
+   "datum": "2026-12-24",
+   "ref": "1 Johannes 4:11",
+   "tekst": "Geliefden, indien God ons alzo lief heeft gehad, zo zijn ook wij schuldig elkander lief te hebben.",
+   "vers_id": "I_John-4-11-11",
+   "variabelen": {
+    "huisstijl": "bosgroen",
+    "thema": "liefde",
+    "hook_stijl": "vraag",
+    "formaat": "video",
+    "uitleg_op_beeld": true,
+    "achtergrondbron": "verloop",
+    "boekgroep": "brieven",
+    "lengte": "middel",
+    "bron": "ontdekking",
     "vraag_onderaan": true,
     "reel_stijl": "situatie",
     "carrousel_stijl": null,
@@ -52143,16 +52590,15 @@
     "opening": null,
     "hashtag_stijl": "mix",
     "toon": "standaard",
-    "tijdslot": "06:30",
-    "tijdslot_fb": "12:15",
-    "palet": "papier_blauw",
+    "tijdslot": "19:00",
+    "tijdslot_fb": "19:00",
+    "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
-    "achtergrond": "papier",
-    "potlood": true,
-    "onvolmaakt": true,
+    "achtergrond": "diagonaal",
+    "accent_hand": true,
     "hook_op_beeld": false,
-    "aanleiding": "kalender",
+    "aanleiding": "tijdloos",
     "video_uitleg": true
    },
    "keuzebron": {
@@ -52174,143 +52620,6 @@
     "markeer_opening": "n.v.t.",
     "reel_plaatsing": "strategie",
     "reel_scene": "strategie",
-    "reel_haak": "n.v.t.",
-    "opening": "n.v.t.",
-    "hashtag_stijl": "strategie",
-    "toon": "strategie",
-    "tijdslot": "reeks",
-    "video_uitleg": "vaste regel"
-   },
-   "reeks": "Advent",
-   "reeks_label": "ADVENT · DAG 26"
-  },
-  {
-   "datum": "2026-12-24",
-   "ref": "Lukas 10:41-42",
-   "tekst": "En Jezus, antwoordende, zeide tot haar: Martha, Martha, gij bekommert en ontrust u over vele dingen; Maar een ding is nodig; doch Maria heeft het goede deel uitgekozen, hetwelk van haar niet zal weggenomen worden.",
-   "vers_id": "Luke-10-41-42",
-   "variabelen": {
-    "huisstijl": "bosgroen",
-    "thema": "humor_herkenbaar",
-    "hook_stijl": "vraag",
-    "formaat": "video",
-    "uitleg_op_beeld": true,
-    "achtergrondbron": "verloop",
-    "boekgroep": "evangelien",
-    "lengte": "lang",
-    "bron": "bekend",
-    "vraag_onderaan": true,
-    "reel_stijl": "markeren",
-    "carrousel_stijl": null,
-    "reel_kleur": "mint",
-    "markeer_achtergrond": "papier",
-    "markeer_streep": "woord",
-    "markeer_opening": "vers",
-    "reel_plaatsing": null,
-    "reel_scene": null,
-    "reel_haak": "geen",
-    "opening": null,
-    "hashtag_stijl": "mix",
-    "toon": "noor",
-    "tijdslot": "19:00",
-    "tijdslot_fb": "17:45",
-    "palet": "bos_zacht",
-    "lettertype": "cormorant",
-    "layout": "links",
-    "achtergrond": "diagonaal",
-    "accent_hand": true,
-    "hook_op_beeld": false,
-    "aanleiding": "tijdloos",
-    "video_uitleg": true
-   },
-   "keuzebron": {
-    "huisstijl": "experiment",
-    "thema": "strategie",
-    "hook_stijl": "strategie",
-    "formaat": "alleen reels",
-    "uitleg_op_beeld": "strategie",
-    "achtergrondbron": "limiet",
-    "boekgroep": "strategie",
-    "lengte": "strategie",
-    "bron": "strategie",
-    "vraag_onderaan": "strategie",
-    "reel_stijl": "test markeren",
-    "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "strategie",
-    "markeer_achtergrond": "strategie",
-    "markeer_streep": "strategie",
-    "markeer_opening": "strategie",
-    "reel_plaatsing": "n.v.t.",
-    "reel_scene": "n.v.t.",
-    "reel_haak": "n.v.t.",
-    "opening": "n.v.t.",
-    "hashtag_stijl": "strategie",
-    "toon": "strategie",
-    "tijdslot": "strategie",
-    "video_uitleg": "vaste regel"
-   },
-   "reeks": null,
-   "reeks_label": null
-  },
-  {
-   "datum": "2026-12-24",
-   "ref": "Psalm 37:5",
-   "tekst": "Wentel uw weg op den HEERE, en vertrouw op Hem; Hij zal het maken.",
-   "vers_id": "Psalms-37-5-5",
-   "variabelen": {
-    "huisstijl": "schaduw_groen",
-    "thema": "hoop",
-    "hook_stijl": "vraag",
-    "formaat": "video",
-    "uitleg_op_beeld": true,
-    "achtergrondbron": "verloop",
-    "boekgroep": "psalmen",
-    "lengte": "kort",
-    "bron": "bekend",
-    "vraag_onderaan": true,
-    "reel_stijl": "markeren",
-    "carrousel_stijl": null,
-    "reel_kleur": "mint",
-    "markeer_achtergrond": "papier",
-    "markeer_streep": "woord",
-    "markeer_opening": "vers",
-    "reel_plaatsing": null,
-    "reel_scene": null,
-    "reel_haak": "geen",
-    "opening": null,
-    "hashtag_stijl": "mix",
-    "toon": "noor",
-    "tijdslot": "17:45",
-    "tijdslot_fb": "12:15",
-    "palet": "papier_groen",
-    "lettertype": "cormorant",
-    "layout": "links",
-    "achtergrond": "papier_schaduw",
-    "potlood": true,
-    "onvolmaakt": true,
-    "hook_op_beeld": false,
-    "aanleiding": "tijdloos",
-    "video_uitleg": true
-   },
-   "keuzebron": {
-    "huisstijl": "experiment",
-    "thema": "strategie",
-    "hook_stijl": "strategie",
-    "formaat": "alleen reels",
-    "uitleg_op_beeld": "strategie",
-    "achtergrondbron": "limiet",
-    "boekgroep": "strategie",
-    "lengte": "strategie",
-    "bron": "strategie",
-    "vraag_onderaan": "strategie",
-    "reel_stijl": "test markeren",
-    "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "strategie",
-    "markeer_achtergrond": "strategie",
-    "markeer_streep": "strategie",
-    "markeer_opening": "strategie",
-    "reel_plaatsing": "n.v.t.",
-    "reel_scene": "n.v.t.",
     "reel_haak": "n.v.t.",
     "opening": "n.v.t.",
     "hashtag_stijl": "strategie",
@@ -52348,9 +52657,9 @@
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "noor",
-    "tijdslot": "20:30",
-    "tijdslot_fb": "20:30",
+    "toon": "standaard",
+    "tijdslot": "17:45",
+    "tijdslot_fb": "12:15",
     "palet": "zand",
     "lettertype": "caveat",
     "layout": "postit",
@@ -52390,18 +52699,153 @@
   },
   {
    "datum": "2026-12-24",
-   "ref": "Psalm 33:22",
-   "tekst": "Uw goedertierenheid, HEERE! zij over ons; gelijk als wij op U hopen.",
-   "vers_id": "Psalms-33-22-22",
+   "ref": "Spreuken 3:3",
+   "tekst": "Dat de goedertierenheid en de trouw u niet verlaten; bind ze aan uw hals, schrijf zij op de tafel uws harten.",
+   "vers_id": "Proverbs-3-3-3",
    "variabelen": {
-    "huisstijl": "postit",
-    "thema": "hoop",
+    "huisstijl": "bosgroen",
+    "thema": "liefde",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "verloop",
-    "boekgroep": "psalmen",
+    "boekgroep": "spreuken",
+    "lengte": "middel",
+    "bron": "ontdekking",
+    "vraag_onderaan": true,
+    "reel_stijl": "markeren",
+    "carrousel_stijl": null,
+    "reel_kleur": "mint",
+    "markeer_achtergrond": "papier",
+    "markeer_streep": "woord",
+    "markeer_opening": "vers",
+    "reel_plaatsing": null,
+    "reel_scene": null,
+    "reel_haak": "geen",
+    "opening": null,
+    "hashtag_stijl": "mix",
+    "toon": "standaard",
+    "tijdslot": "20:30",
+    "tijdslot_fb": "06:30",
+    "palet": "bos_zacht",
+    "lettertype": "cormorant",
+    "layout": "links",
+    "achtergrond": "diagonaal",
+    "accent_hand": true,
+    "hook_op_beeld": false,
+    "aanleiding": "tijdloos",
+    "video_uitleg": true
+   },
+   "keuzebron": {
+    "huisstijl": "experiment",
+    "thema": "strategie",
+    "hook_stijl": "strategie",
+    "formaat": "alleen reels",
+    "uitleg_op_beeld": "strategie",
+    "achtergrondbron": "limiet",
+    "boekgroep": "strategie",
+    "lengte": "strategie",
+    "bron": "strategie",
+    "vraag_onderaan": "strategie",
+    "reel_stijl": "test markeren",
+    "carrousel_stijl": "n.v.t.",
+    "reel_kleur": "strategie",
+    "markeer_achtergrond": "strategie",
+    "markeer_streep": "strategie",
+    "markeer_opening": "strategie",
+    "reel_plaatsing": "n.v.t.",
+    "reel_scene": "n.v.t.",
+    "reel_haak": "n.v.t.",
+    "opening": "n.v.t.",
+    "hashtag_stijl": "strategie",
+    "toon": "strategie",
+    "tijdslot": "strategie",
+    "video_uitleg": "vaste regel"
+   },
+   "reeks": null,
+   "reeks_label": null
+  },
+  {
+   "datum": "2026-12-24",
+   "ref": "Spreuken 13:16",
+   "tekst": "Al wie kloekzinnig is, handelt met wetenschap; maar een zot breidt dwaasheid uit.",
+   "vers_id": "Proverbs-13-16-16",
+   "variabelen": {
+    "huisstijl": "postit",
+    "thema": "humor_herkenbaar",
+    "hook_stijl": "vraag",
+    "formaat": "video",
+    "uitleg_op_beeld": true,
+    "achtergrondbron": "verloop",
+    "boekgroep": "spreuken",
     "lengte": "kort",
+    "bron": "ontdekking",
+    "vraag_onderaan": true,
+    "reel_stijl": "situatie",
+    "carrousel_stijl": null,
+    "reel_kleur": null,
+    "markeer_achtergrond": null,
+    "markeer_streep": null,
+    "markeer_opening": null,
+    "reel_plaatsing": "midden",
+    "reel_scene": "natuur",
+    "reel_haak": "geen",
+    "opening": null,
+    "hashtag_stijl": "mix",
+    "toon": "standaard",
+    "tijdslot": "12:15",
+    "tijdslot_fb": "12:15",
+    "palet": "zand",
+    "lettertype": "caveat",
+    "layout": "postit",
+    "achtergrond": "verloop",
+    "hook_op_beeld": false,
+    "aanleiding": "tijdloos",
+    "video_uitleg": true
+   },
+   "keuzebron": {
+    "huisstijl": "experiment",
+    "thema": "strategie",
+    "hook_stijl": "strategie",
+    "formaat": "alleen reels",
+    "uitleg_op_beeld": "strategie",
+    "achtergrondbron": "limiet",
+    "boekgroep": "strategie",
+    "lengte": "strategie",
+    "bron": "strategie",
+    "vraag_onderaan": "strategie",
+    "reel_stijl": "vaste regel",
+    "carrousel_stijl": "n.v.t.",
+    "reel_kleur": "n.v.t.",
+    "markeer_achtergrond": "n.v.t.",
+    "markeer_streep": "n.v.t.",
+    "markeer_opening": "n.v.t.",
+    "reel_plaatsing": "strategie",
+    "reel_scene": "strategie",
+    "reel_haak": "n.v.t.",
+    "opening": "n.v.t.",
+    "hashtag_stijl": "strategie",
+    "toon": "strategie",
+    "tijdslot": "strategie",
+    "video_uitleg": "vaste regel"
+   },
+   "reeks": null,
+   "reeks_label": null
+  },
+  {
+   "datum": "2026-12-25",
+   "ref": "Lukas 2:11",
+   "tekst": "Namelijk dat u heden geboren is de Zaligmaker, welke is Christus, de Heere, in de stad Davids.",
+   "vers_id": "Luke-2-11-11",
+   "variabelen": {
+    "huisstijl": "papier_groen",
+    "thema": "dankbaarheid",
+    "hook_stijl": "vraag",
+    "formaat": "video",
+    "uitleg_op_beeld": true,
+    "achtergrondbron": "verloop",
+    "boekgroep": "evangelien",
+    "lengte": "middel",
     "bron": "bekend",
     "vraag_onderaan": true,
     "reel_stijl": "markeren",
@@ -52416,12 +52860,82 @@
     "opening": null,
     "hashtag_stijl": "mix",
     "toon": "standaard",
-    "tijdslot": "12:15",
+    "tijdslot": "06:30",
     "tijdslot_fb": "19:00",
-    "palet": "zand",
-    "lettertype": "caveat",
-    "layout": "postit",
-    "achtergrond": "verloop",
+    "palet": "papier_groen",
+    "lettertype": "cormorant",
+    "layout": "links",
+    "achtergrond": "papier",
+    "potlood": true,
+    "onvolmaakt": true,
+    "hook_op_beeld": false,
+    "aanleiding": "kalender",
+    "video_uitleg": true
+   },
+   "keuzebron": {
+    "huisstijl": "ochtend",
+    "thema": "strategie",
+    "hook_stijl": "strategie",
+    "formaat": "alleen reels",
+    "uitleg_op_beeld": "strategie",
+    "achtergrondbron": "limiet",
+    "boekgroep": "strategie",
+    "lengte": "strategie",
+    "bron": "strategie",
+    "vraag_onderaan": "strategie",
+    "reel_stijl": "test markeren",
+    "carrousel_stijl": "n.v.t.",
+    "reel_kleur": "strategie",
+    "markeer_achtergrond": "strategie",
+    "markeer_streep": "strategie",
+    "markeer_opening": "strategie",
+    "reel_plaatsing": "n.v.t.",
+    "reel_scene": "n.v.t.",
+    "reel_haak": "n.v.t.",
+    "opening": "n.v.t.",
+    "hashtag_stijl": "strategie",
+    "toon": "strategie",
+    "tijdslot": "reeks",
+    "video_uitleg": "vaste regel"
+   },
+   "reeks": "Kerst",
+   "reeks_label": "KERST"
+  },
+  {
+   "datum": "2026-12-25",
+   "ref": "Spreuken 27:14",
+   "tekst": "Die zijn vriend zegent met luider stem, zich des morgens vroeg opmakende, het zal hem tot een vloek gerekend worden.",
+   "vers_id": "Proverbs-27-14-14",
+   "variabelen": {
+    "huisstijl": "bosgroen",
+    "thema": "humor_herkenbaar",
+    "hook_stijl": "vraag",
+    "formaat": "video",
+    "uitleg_op_beeld": true,
+    "achtergrondbron": "verloop",
+    "boekgroep": "spreuken",
+    "lengte": "middel",
+    "bron": "bekend",
+    "vraag_onderaan": true,
+    "reel_stijl": "markeren",
+    "carrousel_stijl": null,
+    "reel_kleur": "mint",
+    "markeer_achtergrond": "papier",
+    "markeer_streep": "woord",
+    "markeer_opening": "vers",
+    "reel_plaatsing": null,
+    "reel_scene": null,
+    "reel_haak": "geen",
+    "opening": null,
+    "hashtag_stijl": "mix",
+    "toon": "standaard",
+    "tijdslot": "19:00",
+    "tijdslot_fb": "17:45",
+    "palet": "bos_zacht",
+    "lettertype": "cormorant",
+    "layout": "links",
+    "achtergrond": "diagonaal",
+    "accent_hand": true,
     "hook_op_beeld": false,
     "aanleiding": "tijdloos",
     "video_uitleg": true
@@ -52457,85 +52971,18 @@
   },
   {
    "datum": "2026-12-25",
-   "ref": "Lukas 2:11",
-   "tekst": "Namelijk dat u heden geboren is de Zaligmaker, welke is Christus, de Heere, in de stad Davids.",
-   "vers_id": "Luke-2-11-11",
-   "variabelen": {
-    "huisstijl": "mint",
-    "thema": "dankbaarheid",
-    "hook_stijl": "vraag",
-    "formaat": "video",
-    "uitleg_op_beeld": true,
-    "achtergrondbron": "verloop",
-    "boekgroep": "evangelien",
-    "lengte": "middel",
-    "bron": "bekend",
-    "vraag_onderaan": true,
-    "reel_stijl": "situatie",
-    "carrousel_stijl": null,
-    "reel_kleur": null,
-    "markeer_achtergrond": null,
-    "markeer_streep": null,
-    "markeer_opening": null,
-    "reel_plaatsing": "midden",
-    "reel_scene": "natuur",
-    "reel_haak": "geen",
-    "opening": null,
-    "hashtag_stijl": "mix",
-    "toon": "standaard",
-    "tijdslot": "06:30",
-    "tijdslot_fb": "20:30",
-    "palet": "mint",
-    "lettertype": "dmserif",
-    "layout": "centraal",
-    "achtergrond": "diagonaal",
-    "hook_op_beeld": false,
-    "aanleiding": "kalender",
-    "video_uitleg": true
-   },
-   "keuzebron": {
-    "huisstijl": "ochtend",
-    "thema": "strategie",
-    "hook_stijl": "strategie",
-    "formaat": "alleen reels",
-    "uitleg_op_beeld": "strategie",
-    "achtergrondbron": "limiet",
-    "boekgroep": "strategie",
-    "lengte": "strategie",
-    "bron": "strategie",
-    "vraag_onderaan": "strategie",
-    "reel_stijl": "vaste regel",
-    "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "n.v.t.",
-    "markeer_achtergrond": "n.v.t.",
-    "markeer_streep": "n.v.t.",
-    "markeer_opening": "n.v.t.",
-    "reel_plaatsing": "strategie",
-    "reel_scene": "strategie",
-    "reel_haak": "n.v.t.",
-    "opening": "n.v.t.",
-    "hashtag_stijl": "strategie",
-    "toon": "strategie",
-    "tijdslot": "reeks",
-    "video_uitleg": "vaste regel"
-   },
-   "reeks": "Kerst",
-   "reeks_label": "KERST"
-  },
-  {
-   "datum": "2026-12-25",
-   "ref": "1 Johannes 4:11",
-   "tekst": "Geliefden, indien God ons alzo lief heeft gehad, zo zijn ook wij schuldig elkander lief te hebben.",
-   "vers_id": "I_John-4-11-11",
+   "ref": "Psalm 120:1",
+   "tekst": "Ik heb tot den HEERE geroepen in mijn benauwdheid, en Hij heeft mij verhoord.",
+   "vers_id": "Psalms-120-1-1",
    "variabelen": {
     "huisstijl": "schaduw_groen",
-    "thema": "liefde",
+    "thema": "troost",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "verloop",
-    "boekgroep": "brieven",
-    "lengte": "middel",
+    "boekgroep": "psalmen",
+    "lengte": "kort",
     "bron": "ontdekking",
     "vraag_onderaan": true,
     "reel_stijl": "markeren",
@@ -52550,8 +52997,8 @@
     "opening": null,
     "hashtag_stijl": "mix",
     "toon": "standaard",
-    "tijdslot": "19:00",
-    "tijdslot_fb": "17:45",
+    "tijdslot": "20:30",
+    "tijdslot_fb": "20:30",
     "palet": "papier_groen",
     "lettertype": "cormorant",
     "layout": "links",
@@ -52593,19 +53040,19 @@
   },
   {
    "datum": "2026-12-25",
-   "ref": "Klaagliederen 5:21",
-   "tekst": "HEERE, bekeer ons tot U, zo zullen wij bekeerd zijn; vernieuw onze dagen als van ouds.",
-   "vers_id": "Lamentations-5-21-21",
+   "ref": "Lukas 10:41-42",
+   "tekst": "En Jezus, antwoordende, zeide tot haar: Martha, Martha, gij bekommert en ontrust u over vele dingen; Maar een ding is nodig; doch Maria heeft het goede deel uitgekozen, hetwelk van haar niet zal weggenomen worden.",
+   "vers_id": "Luke-10-41-42",
    "variabelen": {
     "huisstijl": "bosgroen",
-    "thema": "hoop",
+    "thema": "humor_herkenbaar",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "verloop",
-    "boekgroep": "profeten",
-    "lengte": "kort",
-    "bron": "ontdekking",
+    "boekgroep": "evangelien",
+    "lengte": "lang",
+    "bron": "bekend",
     "vraag_onderaan": true,
     "reel_stijl": "situatie",
     "carrousel_stijl": null,
@@ -52618,9 +53065,9 @@
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "standaard",
+    "toon": "noor",
     "tijdslot": "17:45",
-    "tijdslot_fb": "06:30",
+    "tijdslot_fb": "17:45",
     "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
@@ -52661,87 +53108,19 @@
   },
   {
    "datum": "2026-12-25",
-   "ref": "Spreuken 3:3",
-   "tekst": "Dat de goedertierenheid en de trouw u niet verlaten; bind ze aan uw hals, schrijf zij op de tafel uws harten.",
-   "vers_id": "Proverbs-3-3-3",
+   "ref": "Psalm 37:5",
+   "tekst": "Wentel uw weg op den HEERE, en vertrouw op Hem; Hij zal het maken.",
+   "vers_id": "Psalms-37-5-5",
    "variabelen": {
     "huisstijl": "bosgroen",
-    "thema": "liefde",
-    "hook_stijl": "vraag",
-    "formaat": "video",
-    "uitleg_op_beeld": true,
-    "achtergrondbron": "verloop",
-    "boekgroep": "spreuken",
-    "lengte": "middel",
-    "bron": "ontdekking",
-    "vraag_onderaan": true,
-    "reel_stijl": "markeren",
-    "carrousel_stijl": null,
-    "reel_kleur": "mint",
-    "markeer_achtergrond": "papier",
-    "markeer_streep": "woord",
-    "markeer_opening": "vers",
-    "reel_plaatsing": null,
-    "reel_scene": null,
-    "reel_haak": "geen",
-    "opening": null,
-    "hashtag_stijl": "mix",
-    "toon": "standaard",
-    "tijdslot": "20:30",
-    "tijdslot_fb": "19:00",
-    "palet": "bos_zacht",
-    "lettertype": "cormorant",
-    "layout": "links",
-    "achtergrond": "diagonaal",
-    "accent_hand": true,
-    "hook_op_beeld": false,
-    "aanleiding": "tijdloos",
-    "video_uitleg": true
-   },
-   "keuzebron": {
-    "huisstijl": "experiment",
-    "thema": "strategie",
-    "hook_stijl": "strategie",
-    "formaat": "alleen reels",
-    "uitleg_op_beeld": "strategie",
-    "achtergrondbron": "limiet",
-    "boekgroep": "strategie",
-    "lengte": "strategie",
-    "bron": "strategie",
-    "vraag_onderaan": "strategie",
-    "reel_stijl": "test markeren",
-    "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "strategie",
-    "markeer_achtergrond": "strategie",
-    "markeer_streep": "strategie",
-    "markeer_opening": "strategie",
-    "reel_plaatsing": "n.v.t.",
-    "reel_scene": "n.v.t.",
-    "reel_haak": "n.v.t.",
-    "opening": "n.v.t.",
-    "hashtag_stijl": "strategie",
-    "toon": "strategie",
-    "tijdslot": "strategie",
-    "video_uitleg": "vaste regel"
-   },
-   "reeks": null,
-   "reeks_label": null
-  },
-  {
-   "datum": "2026-12-25",
-   "ref": "Psalm 107:29",
-   "tekst": "Hij doet de storm stilstaan, zodat hun golven stilzwijgen.",
-   "vers_id": "Psalms-107-29-29",
-   "variabelen": {
-    "huisstijl": "bosgroen",
-    "thema": "vrede_rust",
+    "thema": "hoop",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "verloop",
     "boekgroep": "psalmen",
     "lengte": "kort",
-    "bron": "ontdekking",
+    "bron": "bekend",
     "vraag_onderaan": true,
     "reel_stijl": "markeren",
     "carrousel_stijl": null,
@@ -52754,9 +53133,9 @@
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "standaard",
+    "toon": "noor",
     "tijdslot": "12:15",
-    "tijdslot_fb": "17:45",
+    "tijdslot_fb": "19:00",
     "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
@@ -52801,7 +53180,7 @@
    "tekst": "Ere zij God in de hoogste hemelen, en vrede op aarde, in de mensen een welbehagen.",
    "vers_id": "Luke-2-14-14",
    "variabelen": {
-    "huisstijl": "papier_blauw",
+    "huisstijl": "mint",
     "thema": "vrede_rust",
     "hook_stijl": "vraag",
     "formaat": "video",
@@ -52822,21 +53201,19 @@
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "noor",
+    "toon": "standaard",
     "tijdslot": "06:30",
-    "tijdslot_fb": "12:15",
-    "palet": "papier_blauw",
-    "lettertype": "cormorant",
-    "layout": "links",
-    "achtergrond": "papier",
-    "potlood": true,
-    "onvolmaakt": true,
+    "tijdslot_fb": "19:00",
+    "palet": "mint",
+    "lettertype": "dmserif",
+    "layout": "centraal",
+    "achtergrond": "diagonaal",
     "hook_op_beeld": false,
     "aanleiding": "kalender",
     "video_uitleg": true
    },
    "keuzebron": {
-    "huisstijl": "experiment",
+    "huisstijl": "ochtend",
     "thema": "strategie",
     "hook_stijl": "strategie",
     "formaat": "alleen reels",
@@ -52866,9 +53243,9 @@
   },
   {
    "datum": "2026-12-26",
-   "ref": "Prediker 7:19",
-   "tekst": "De wijsheid versterkt den wijze meer dan tien heerschappers, die in een stad zijn.",
-   "vers_id": "Ecclesiastes-7-19-19",
+   "ref": "Psalm 139:6",
+   "tekst": "De kennis is mij te wonderbaar, zij is hoog, ik kan er niet bij.",
+   "vers_id": "Psalms-139-6-6",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "wijsheid",
@@ -52876,77 +53253,9 @@
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "verloop",
-    "boekgroep": "wijsheid",
+    "boekgroep": "psalmen",
     "lengte": "kort",
     "bron": "ontdekking",
-    "vraag_onderaan": true,
-    "reel_stijl": "markeren",
-    "carrousel_stijl": null,
-    "reel_kleur": "mint",
-    "markeer_achtergrond": "papier",
-    "markeer_streep": "woord",
-    "markeer_opening": "vers",
-    "reel_plaatsing": null,
-    "reel_scene": null,
-    "reel_haak": "geen",
-    "opening": null,
-    "hashtag_stijl": "mix",
-    "toon": "standaard",
-    "tijdslot": "19:00",
-    "tijdslot_fb": "12:15",
-    "palet": "bos_zacht",
-    "lettertype": "cormorant",
-    "layout": "links",
-    "achtergrond": "diagonaal",
-    "accent_hand": true,
-    "hook_op_beeld": false,
-    "aanleiding": "tijdloos",
-    "video_uitleg": true
-   },
-   "keuzebron": {
-    "huisstijl": "experiment",
-    "thema": "strategie",
-    "hook_stijl": "strategie",
-    "formaat": "alleen reels",
-    "uitleg_op_beeld": "strategie",
-    "achtergrondbron": "limiet",
-    "boekgroep": "strategie",
-    "lengte": "strategie",
-    "bron": "strategie",
-    "vraag_onderaan": "strategie",
-    "reel_stijl": "test markeren",
-    "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "strategie",
-    "markeer_achtergrond": "strategie",
-    "markeer_streep": "strategie",
-    "markeer_opening": "strategie",
-    "reel_plaatsing": "n.v.t.",
-    "reel_scene": "n.v.t.",
-    "reel_haak": "n.v.t.",
-    "opening": "n.v.t.",
-    "hashtag_stijl": "strategie",
-    "toon": "strategie",
-    "tijdslot": "strategie",
-    "video_uitleg": "vaste regel"
-   },
-   "reeks": null,
-   "reeks_label": null
-  },
-  {
-   "datum": "2026-12-26",
-   "ref": "Spreuken 16:24",
-   "tekst": "Liefelijke redenen zijn een honigraat, zoet voor de ziel, en medicijn voor het gebeente.",
-   "vers_id": "Proverbs-16-24-24",
-   "variabelen": {
-    "huisstijl": "bosgroen",
-    "thema": "wijsheid",
-    "hook_stijl": "vraag",
-    "formaat": "video",
-    "uitleg_op_beeld": true,
-    "achtergrondbron": "verloop",
-    "boekgroep": "spreuken",
-    "lengte": "kort",
-    "bron": "bekend",
     "vraag_onderaan": true,
     "reel_stijl": "situatie",
     "carrousel_stijl": null,
@@ -52959,9 +53268,9 @@
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "standaard",
-    "tijdslot": "17:45",
-    "tijdslot_fb": "06:30",
+    "toon": "noor",
+    "tijdslot": "19:00",
+    "tijdslot_fb": "19:00",
     "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
@@ -53002,12 +53311,12 @@
   },
   {
    "datum": "2026-12-26",
-   "ref": "Spreuken 3:7",
-   "tekst": "Zijt niet wijs in uw ogen; vrees den HEERE, en wijk van het kwade.",
-   "vers_id": "Proverbs-3-7-7",
+   "ref": "Spreuken 25:17",
+   "tekst": "Spaar uw voet van het huis uws naasten, opdat hij niet zat van u worde, en u hate.",
+   "vers_id": "Proverbs-25-17-17",
    "variabelen": {
     "huisstijl": "bosgroen",
-    "thema": "wijsheid",
+    "thema": "humor_herkenbaar",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
@@ -53024,6 +53333,74 @@
     "markeer_opening": "vers",
     "reel_plaatsing": null,
     "reel_scene": null,
+    "reel_haak": "geen",
+    "opening": null,
+    "hashtag_stijl": "mix",
+    "toon": "noor",
+    "tijdslot": "17:45",
+    "tijdslot_fb": "17:45",
+    "palet": "bos_zacht",
+    "lettertype": "cormorant",
+    "layout": "links",
+    "achtergrond": "diagonaal",
+    "accent_hand": true,
+    "hook_op_beeld": false,
+    "aanleiding": "tijdloos",
+    "video_uitleg": true
+   },
+   "keuzebron": {
+    "huisstijl": "experiment",
+    "thema": "strategie",
+    "hook_stijl": "strategie",
+    "formaat": "alleen reels",
+    "uitleg_op_beeld": "strategie",
+    "achtergrondbron": "limiet",
+    "boekgroep": "strategie",
+    "lengte": "strategie",
+    "bron": "strategie",
+    "vraag_onderaan": "strategie",
+    "reel_stijl": "test markeren",
+    "carrousel_stijl": "n.v.t.",
+    "reel_kleur": "strategie",
+    "markeer_achtergrond": "strategie",
+    "markeer_streep": "strategie",
+    "markeer_opening": "strategie",
+    "reel_plaatsing": "n.v.t.",
+    "reel_scene": "n.v.t.",
+    "reel_haak": "n.v.t.",
+    "opening": "n.v.t.",
+    "hashtag_stijl": "strategie",
+    "toon": "strategie",
+    "tijdslot": "strategie",
+    "video_uitleg": "vaste regel"
+   },
+   "reeks": null,
+   "reeks_label": null
+  },
+  {
+   "datum": "2026-12-26",
+   "ref": "2 Petrus 3:13",
+   "tekst": "Maar wij verwachten, naar Zijn belofte, nieuwe hemelen en een nieuwe aarde, in dewelke gerechtigheid woont.",
+   "vers_id": "II_Peter-3-13-13",
+   "variabelen": {
+    "huisstijl": "bosgroen",
+    "thema": "hoop",
+    "hook_stijl": "vraag",
+    "formaat": "video",
+    "uitleg_op_beeld": true,
+    "achtergrondbron": "verloop",
+    "boekgroep": "brieven",
+    "lengte": "middel",
+    "bron": "ontdekking",
+    "vraag_onderaan": true,
+    "reel_stijl": "situatie",
+    "carrousel_stijl": null,
+    "reel_kleur": null,
+    "markeer_achtergrond": null,
+    "markeer_streep": null,
+    "markeer_opening": null,
+    "reel_plaatsing": "midden",
+    "reel_scene": "natuur",
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
@@ -53050,14 +53427,14 @@
     "lengte": "strategie",
     "bron": "strategie",
     "vraag_onderaan": "strategie",
-    "reel_stijl": "test markeren",
+    "reel_stijl": "vaste regel",
     "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "strategie",
-    "markeer_achtergrond": "strategie",
-    "markeer_streep": "strategie",
-    "markeer_opening": "strategie",
-    "reel_plaatsing": "n.v.t.",
-    "reel_scene": "n.v.t.",
+    "reel_kleur": "n.v.t.",
+    "markeer_achtergrond": "n.v.t.",
+    "markeer_streep": "n.v.t.",
+    "markeer_opening": "n.v.t.",
+    "reel_plaatsing": "strategie",
+    "reel_scene": "strategie",
     "reel_haak": "n.v.t.",
     "opening": "n.v.t.",
     "hashtag_stijl": "strategie",
@@ -53070,19 +53447,19 @@
   },
   {
    "datum": "2026-12-26",
-   "ref": "Spreuken 4:11",
-   "tekst": "Ik onderwijs u in den weg der wijsheid; ik doe u treden in de rechte sporen.",
-   "vers_id": "Proverbs-4-11-11",
+   "ref": "Genesis 1:27",
+   "tekst": "En God schiep den mens naar Zijn beeld; naar het beeld van God schiep Hij hem; man en vrouw schiep Hij ze.",
+   "vers_id": "Genesis-1-27-27",
    "variabelen": {
     "huisstijl": "bosgroen",
-    "thema": "wijsheid",
+    "thema": "identiteit",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "verloop",
-    "boekgroep": "spreuken",
-    "lengte": "kort",
-    "bron": "ontdekking",
+    "boekgroep": "wijsheid",
+    "lengte": "middel",
+    "bron": "bekend",
     "vraag_onderaan": true,
     "reel_stijl": "situatie",
     "carrousel_stijl": null,
@@ -53095,9 +53472,9 @@
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "noor",
+    "toon": "standaard",
     "tijdslot": "12:15",
-    "tijdslot_fb": "20:30",
+    "tijdslot_fb": "19:00",
     "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
@@ -53138,9 +53515,9 @@
   },
   {
    "datum": "2026-12-27",
-   "ref": "1 Johannes 4:9",
-   "tekst": "Hierin is de liefde Gods jegens ons geopenbaard, dat God Zijn eniggeboren Zoon gezonden heeft in de wereld, opdat wij zouden leven door Hem.",
-   "vers_id": "I_John-4-9-9",
+   "ref": "Romeinen 8:39",
+   "tekst": "Noch hoogte, noch diepte, noch enig ander schepsel ons zal kunnen scheiden van de liefde Gods, welke is in Christus Jezus, onzen Heere.",
+   "vers_id": "Romans-8-39-39",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "liefde",
@@ -53152,20 +53529,20 @@
     "lengte": "middel",
     "bron": "ontdekking",
     "vraag_onderaan": true,
-    "reel_stijl": "situatie",
+    "reel_stijl": "markeren",
     "carrousel_stijl": null,
-    "reel_kleur": null,
-    "markeer_achtergrond": null,
-    "markeer_streep": null,
-    "markeer_opening": null,
-    "reel_plaatsing": "midden",
-    "reel_scene": "natuur",
+    "reel_kleur": "mint",
+    "markeer_achtergrond": "papier",
+    "markeer_streep": "woord",
+    "markeer_opening": "vers",
+    "reel_plaatsing": null,
+    "reel_scene": null,
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
     "toon": "standaard",
     "tijdslot": "12:15",
-    "tijdslot_fb": "19:00",
+    "tijdslot_fb": "20:30",
     "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
@@ -53186,14 +53563,14 @@
     "lengte": "strategie",
     "bron": "strategie",
     "vraag_onderaan": "strategie",
-    "reel_stijl": "vaste regel",
+    "reel_stijl": "test markeren",
     "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "n.v.t.",
-    "markeer_achtergrond": "n.v.t.",
-    "markeer_streep": "n.v.t.",
-    "markeer_opening": "n.v.t.",
-    "reel_plaatsing": "strategie",
-    "reel_scene": "strategie",
+    "reel_kleur": "strategie",
+    "markeer_achtergrond": "strategie",
+    "markeer_streep": "strategie",
+    "markeer_opening": "strategie",
+    "reel_plaatsing": "n.v.t.",
+    "reel_scene": "n.v.t.",
     "reel_haak": "n.v.t.",
     "opening": "n.v.t.",
     "hashtag_stijl": "strategie",
@@ -53206,11 +53583,11 @@
   },
   {
    "datum": "2026-12-27",
-   "ref": "Psalm 107:1",
-   "tekst": "Looft den HEERE, want Hij is goed; want Zijn goedertierenheid is in der eeuwigheid.",
-   "vers_id": "Psalms-107-1-1",
+   "ref": "Psalm 103:1",
+   "tekst": "Loof den HEERE, mijn ziel, en al wat binnen in mij is, Zijn heiligen Naam.",
+   "vers_id": "Psalms-103-1-1",
    "variabelen": {
-    "huisstijl": "mint",
+    "huisstijl": "postit",
     "thema": "dankbaarheid",
     "hook_stijl": "vraag",
     "formaat": "video",
@@ -53233,17 +53610,17 @@
     "hashtag_stijl": "mix",
     "toon": "standaard",
     "tijdslot": "06:30",
-    "tijdslot_fb": "17:45",
-    "palet": "mint",
-    "lettertype": "dmserif",
-    "layout": "centraal",
-    "achtergrond": "diagonaal",
+    "tijdslot_fb": "20:30",
+    "palet": "zand",
+    "lettertype": "caveat",
+    "layout": "postit",
+    "achtergrond": "verloop",
     "hook_op_beeld": false,
     "aanleiding": "tijdloos",
     "video_uitleg": true
    },
    "keuzebron": {
-    "huisstijl": "ochtend",
+    "huisstijl": "strategie",
     "thema": "strategie",
     "hook_stijl": "strategie",
     "formaat": "alleen reels",
@@ -53273,19 +53650,19 @@
   },
   {
    "datum": "2026-12-27",
-   "ref": "Prediker 11:4",
-   "tekst": "Wie op den wind acht geeft, die zal niet zaaien, en wie op de wolken ziet, die zal niet maaien.",
-   "vers_id": "Ecclesiastes-11-4-4",
+   "ref": "2 Timotheüs 2:1",
+   "tekst": "Gij dan, mijn zoon, word gesterkt in de genade, die in Christus Jezus is.",
+   "vers_id": "II_Timothy-2-1-1",
    "variabelen": {
-    "huisstijl": "schaduw_groen",
-    "thema": "humor_herkenbaar",
+    "huisstijl": "bosgroen",
+    "thema": "moed",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "verloop",
-    "boekgroep": "wijsheid",
-    "lengte": "middel",
-    "bron": "bekend",
+    "boekgroep": "brieven",
+    "lengte": "kort",
+    "bron": "ontdekking",
     "vraag_onderaan": true,
     "reel_stijl": "situatie",
     "carrousel_stijl": null,
@@ -53298,15 +53675,14 @@
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "standaard",
+    "toon": "noor",
     "tijdslot": "19:00",
     "tijdslot_fb": "06:30",
-    "palet": "papier_groen",
+    "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
-    "achtergrond": "papier_schaduw",
-    "potlood": true,
-    "onvolmaakt": true,
+    "achtergrond": "diagonaal",
+    "accent_hand": true,
     "hook_op_beeld": false,
     "aanleiding": "tijdloos",
     "video_uitleg": true
@@ -53342,34 +53718,34 @@
   },
   {
    "datum": "2026-12-27",
-   "ref": "Romeinen 5:1",
-   "tekst": "Wij dan, gerechtvaardigd zijnde uit het geloof, hebben vrede bij God, door onzen Heere Jezus Christus.",
-   "vers_id": "Romans-5-1-1",
+   "ref": "Psalm 56:5",
+   "tekst": "In God zal ik Zijn woord prijzen; ik vertrouw op God, ik zal niet vrezen; wat zoude mij vlees doen?",
+   "vers_id": "Psalms-56-5-5",
    "variabelen": {
     "huisstijl": "bosgroen",
-    "thema": "vrede_rust",
+    "thema": "vertrouwen",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "beeld",
-    "boekgroep": "brieven",
+    "boekgroep": "psalmen",
     "lengte": "middel",
-    "bron": "bekend",
+    "bron": "ontdekking",
     "vraag_onderaan": true,
-    "reel_stijl": "situatie",
+    "reel_stijl": "markeren",
     "carrousel_stijl": null,
-    "reel_kleur": null,
-    "markeer_achtergrond": null,
-    "markeer_streep": null,
-    "markeer_opening": null,
-    "reel_plaatsing": "midden",
-    "reel_scene": "natuur",
+    "reel_kleur": "mint",
+    "markeer_achtergrond": "papier",
+    "markeer_streep": "woord",
+    "markeer_opening": "vers",
+    "reel_plaatsing": null,
+    "reel_scene": null,
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
     "toon": "standaard",
-    "tijdslot": "17:45",
-    "tijdslot_fb": "17:45",
+    "tijdslot": "20:30",
+    "tijdslot_fb": "06:30",
     "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
@@ -53390,14 +53766,14 @@
     "lengte": "strategie",
     "bron": "strategie",
     "vraag_onderaan": "strategie",
-    "reel_stijl": "vaste regel",
+    "reel_stijl": "test markeren",
     "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "n.v.t.",
-    "markeer_achtergrond": "n.v.t.",
-    "markeer_streep": "n.v.t.",
-    "markeer_opening": "n.v.t.",
-    "reel_plaatsing": "strategie",
-    "reel_scene": "strategie",
+    "reel_kleur": "strategie",
+    "markeer_achtergrond": "strategie",
+    "markeer_streep": "strategie",
+    "markeer_opening": "strategie",
+    "reel_plaatsing": "n.v.t.",
+    "reel_scene": "n.v.t.",
     "reel_haak": "n.v.t.",
     "opening": "n.v.t.",
     "hashtag_stijl": "strategie",
@@ -53410,12 +53786,12 @@
   },
   {
    "datum": "2026-12-27",
-   "ref": "Spreuken 24:5",
-   "tekst": "Een wijs man is sterk; en een man van wetenschap maakt de kracht vast.",
-   "vers_id": "Proverbs-24-5-5",
+   "ref": "Spreuken 3:13",
+   "tekst": "Welgelukzalig is de mens, die wijsheid vindt, en de mens, die verstandigheid voortbrengt!",
+   "vers_id": "Proverbs-3-13-13",
    "variabelen": {
-    "huisstijl": "schaduw_groen",
-    "thema": "moed",
+    "huisstijl": "bosgroen",
+    "thema": "wijsheid",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
@@ -53435,15 +53811,14 @@
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "noor",
-    "tijdslot": "20:30",
-    "tijdslot_fb": "20:30",
-    "palet": "papier_groen",
+    "toon": "standaard",
+    "tijdslot": "17:45",
+    "tijdslot_fb": "19:00",
+    "palet": "bos_zacht",
     "lettertype": "cormorant",
     "layout": "links",
-    "achtergrond": "papier_schaduw",
-    "potlood": true,
-    "onvolmaakt": true,
+    "achtergrond": "diagonaal",
+    "accent_hand": true,
     "hook_op_beeld": false,
     "aanleiding": "tijdloos",
     "video_uitleg": true
@@ -53479,18 +53854,18 @@
   },
   {
    "datum": "2026-12-28",
-   "ref": "Jozua 1:6",
-   "tekst": "Wees sterk en heb goeden moed! want gij zult dit volk dat land erfelijk doen bezitten, dat Ik hun vaderen heb gezworen hun te geven.",
-   "vers_id": "Joshua-1-6-6",
+   "ref": "Psalm 118:14",
+   "tekst": "De HEERE is mijn Sterkte en Psalm, want Hij is mij tot heil geweest.",
+   "vers_id": "Psalms-118-14-14",
    "variabelen": {
-    "huisstijl": "postit",
+    "huisstijl": "papier_blauw",
     "thema": "moed",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
     "achtergrondbron": "verloop",
-    "boekgroep": "wijsheid",
-    "lengte": "middel",
+    "boekgroep": "psalmen",
+    "lengte": "kort",
     "bron": "bekend",
     "vraag_onderaan": true,
     "reel_stijl": "markeren",
@@ -53507,10 +53882,12 @@
     "toon": "standaard",
     "tijdslot": "06:30",
     "tijdslot_fb": "19:00",
-    "palet": "zand",
-    "lettertype": "caveat",
-    "layout": "postit",
-    "achtergrond": "verloop",
+    "palet": "papier_blauw",
+    "lettertype": "cormorant",
+    "layout": "links",
+    "achtergrond": "papier",
+    "potlood": true,
+    "onvolmaakt": true,
     "hook_op_beeld": false,
     "aanleiding": "kalender",
     "video_uitleg": true
@@ -53546,9 +53923,9 @@
   },
   {
    "datum": "2026-12-28",
-   "ref": "Spreuken 18:15",
-   "tekst": "Het hart der verstandigen bekomt wetenschap, en het oor der wijzen zoekt wetenschap.",
-   "vers_id": "Proverbs-18-15-15",
+   "ref": "Spreuken 4:11",
+   "tekst": "Ik onderwijs u in den weg der wijsheid; ik doe u treden in de rechte sporen.",
+   "vers_id": "Proverbs-4-11-11",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "wijsheid",
@@ -53560,19 +53937,87 @@
     "lengte": "kort",
     "bron": "ontdekking",
     "vraag_onderaan": true,
-    "reel_stijl": "markeren",
+    "reel_stijl": "situatie",
     "carrousel_stijl": null,
-    "reel_kleur": "mint",
-    "markeer_achtergrond": "papier",
-    "markeer_streep": "woord",
-    "markeer_opening": "vers",
-    "reel_plaatsing": null,
-    "reel_scene": null,
+    "reel_kleur": null,
+    "markeer_achtergrond": null,
+    "markeer_streep": null,
+    "markeer_opening": null,
+    "reel_plaatsing": "midden",
+    "reel_scene": "natuur",
     "reel_haak": "geen",
     "opening": null,
     "hashtag_stijl": "mix",
-    "toon": "standaard",
+    "toon": "noor",
     "tijdslot": "19:00",
+    "tijdslot_fb": "17:45",
+    "palet": "bos_zacht",
+    "lettertype": "cormorant",
+    "layout": "links",
+    "achtergrond": "diagonaal",
+    "accent_hand": true,
+    "hook_op_beeld": false,
+    "aanleiding": "tijdloos",
+    "video_uitleg": true
+   },
+   "keuzebron": {
+    "huisstijl": "strategie",
+    "thema": "strategie",
+    "hook_stijl": "strategie",
+    "formaat": "alleen reels",
+    "uitleg_op_beeld": "strategie",
+    "achtergrondbron": "limiet",
+    "boekgroep": "strategie",
+    "lengte": "strategie",
+    "bron": "strategie",
+    "vraag_onderaan": "strategie",
+    "reel_stijl": "vaste regel",
+    "carrousel_stijl": "n.v.t.",
+    "reel_kleur": "n.v.t.",
+    "markeer_achtergrond": "n.v.t.",
+    "markeer_streep": "n.v.t.",
+    "markeer_opening": "n.v.t.",
+    "reel_plaatsing": "strategie",
+    "reel_scene": "strategie",
+    "reel_haak": "n.v.t.",
+    "opening": "n.v.t.",
+    "hashtag_stijl": "strategie",
+    "toon": "strategie",
+    "tijdslot": "strategie",
+    "video_uitleg": "vaste regel"
+   },
+   "reeks": null,
+   "reeks_label": null
+  },
+  {
+   "datum": "2026-12-28",
+   "ref": "Spreuken 12:25",
+   "tekst": "Bekommernis in het hart des mensen buigt het neder; maar een goed woord verblijdt het.",
+   "vers_id": "Proverbs-12-25-25",
+   "variabelen": {
+    "huisstijl": "bosgroen",
+    "thema": "wijsheid",
+    "hook_stijl": "vraag",
+    "formaat": "video",
+    "uitleg_op_beeld": true,
+    "achtergrondbron": "verloop",
+    "boekgroep": "spreuken",
+    "lengte": "kort",
+    "bron": "bekend",
+    "vraag_onderaan": true,
+    "reel_stijl": "situatie",
+    "carrousel_stijl": null,
+    "reel_kleur": null,
+    "markeer_achtergrond": null,
+    "markeer_streep": null,
+    "markeer_opening": null,
+    "reel_plaatsing": "midden",
+    "reel_scene": "natuur",
+    "reel_haak": "geen",
+    "opening": null,
+    "hashtag_stijl": "mix",
+    "toon": "noor",
+    "tijdslot": "20:30",
     "tijdslot_fb": "06:30",
     "palet": "bos_zacht",
     "lettertype": "cormorant",
@@ -53594,14 +54039,14 @@
     "lengte": "strategie",
     "bron": "strategie",
     "vraag_onderaan": "strategie",
-    "reel_stijl": "test markeren",
+    "reel_stijl": "vaste regel",
     "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "strategie",
-    "markeer_achtergrond": "strategie",
-    "markeer_streep": "strategie",
-    "markeer_opening": "strategie",
-    "reel_plaatsing": "n.v.t.",
-    "reel_scene": "n.v.t.",
+    "reel_kleur": "n.v.t.",
+    "markeer_achtergrond": "n.v.t.",
+    "markeer_streep": "n.v.t.",
+    "markeer_opening": "n.v.t.",
+    "reel_plaatsing": "strategie",
+    "reel_scene": "strategie",
     "reel_haak": "n.v.t.",
     "opening": "n.v.t.",
     "hashtag_stijl": "strategie",
@@ -53614,86 +54059,18 @@
   },
   {
    "datum": "2026-12-28",
-   "ref": "Micha 7:8",
-   "tekst": "Verblijd u niet over mij, o mijn vijandin! wanneer ik gevallen ben, zal ik weder opstaan; wanneer ik in duisternis zal gezeten zijn, zal de HEERE mij een licht zijn.",
-   "vers_id": "Micah-7-8-8",
+   "ref": "Psalm 18:33",
+   "tekst": "Het is God, Die mij met kracht omgordt; en Hij heeft mijn weg volkomen gemaakt.",
+   "vers_id": "Psalms-18-33-33",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "moed",
     "hook_stijl": "vraag",
     "formaat": "video",
     "uitleg_op_beeld": true,
-    "achtergrondbron": "verloop",
-    "boekgroep": "profeten",
-    "lengte": "middel",
-    "bron": "bekend",
-    "vraag_onderaan": true,
-    "reel_stijl": "markeren",
-    "carrousel_stijl": null,
-    "reel_kleur": "mint",
-    "markeer_achtergrond": "papier",
-    "markeer_streep": "woord",
-    "markeer_opening": "vers",
-    "reel_plaatsing": null,
-    "reel_scene": null,
-    "reel_haak": "geen",
-    "opening": null,
-    "hashtag_stijl": "mix",
-    "toon": "standaard",
-    "tijdslot": "20:30",
-    "tijdslot_fb": "19:00",
-    "palet": "bos_zacht",
-    "lettertype": "cormorant",
-    "layout": "links",
-    "achtergrond": "diagonaal",
-    "accent_hand": true,
-    "hook_op_beeld": false,
-    "aanleiding": "tijdloos",
-    "video_uitleg": true
-   },
-   "keuzebron": {
-    "huisstijl": "strategie",
-    "thema": "strategie",
-    "hook_stijl": "strategie",
-    "formaat": "alleen reels",
-    "uitleg_op_beeld": "strategie",
-    "achtergrondbron": "limiet",
-    "boekgroep": "strategie",
-    "lengte": "strategie",
-    "bron": "strategie",
-    "vraag_onderaan": "strategie",
-    "reel_stijl": "test markeren",
-    "carrousel_stijl": "n.v.t.",
-    "reel_kleur": "strategie",
-    "markeer_achtergrond": "strategie",
-    "markeer_streep": "strategie",
-    "markeer_opening": "strategie",
-    "reel_plaatsing": "n.v.t.",
-    "reel_scene": "n.v.t.",
-    "reel_haak": "n.v.t.",
-    "opening": "n.v.t.",
-    "hashtag_stijl": "strategie",
-    "toon": "strategie",
-    "tijdslot": "strategie",
-    "video_uitleg": "vaste regel"
-   },
-   "reeks": null,
-   "reeks_label": null
-  },
-  {
-   "datum": "2026-12-28",
-   "ref": "2 Korinthe 1:3",
-   "tekst": "Geloofd zij de God en Vader van onzen Heere Jezus Christus, de Vader der barmhartigheden, en de God aller vertroosting.",
-   "vers_id": "II_Corinthians-1-3-3",
-   "variabelen": {
-    "huisstijl": "bosgroen",
-    "thema": "troost",
-    "hook_stijl": "vraag",
-    "formaat": "video",
-    "uitleg_op_beeld": true,
     "achtergrondbron": "beeld",
-    "boekgroep": "brieven",
-    "lengte": "middel",
+    "boekgroep": "psalmen",
+    "lengte": "kort",
     "bron": "ontdekking",
     "vraag_onderaan": true,
     "reel_stijl": "situatie",
@@ -53750,11 +54127,11 @@
   },
   {
    "datum": "2026-12-28",
-   "ref": "Psalm 118:8",
-   "tekst": "Het is beter tot den HEERE toevlucht te nemen, dan op den mens te vertrouwen.",
-   "vers_id": "Psalms-118-8-8",
+   "ref": "Psalm 3:4",
+   "tekst": "Doch Gij, HEERE! zijt een Schild voor mij, mijn eer, en Die mijn hoofd opheft.",
+   "vers_id": "Psalms-3-4-4",
    "variabelen": {
-    "huisstijl": "bosgroen",
+    "huisstijl": "schaduw_groen",
     "thema": "vertrouwen",
     "hook_stijl": "vraag",
     "formaat": "video",
@@ -53777,12 +54154,13 @@
     "hashtag_stijl": "mix",
     "toon": "standaard",
     "tijdslot": "12:15",
-    "tijdslot_fb": "12:15",
-    "palet": "bos_zacht",
+    "tijdslot_fb": "19:00",
+    "palet": "papier_groen",
     "lettertype": "cormorant",
     "layout": "links",
-    "achtergrond": "diagonaal",
-    "accent_hand": true,
+    "achtergrond": "papier_schaduw",
+    "potlood": true,
+    "onvolmaakt": true,
     "hook_op_beeld": false,
     "aanleiding": "tijdloos",
     "video_uitleg": true
