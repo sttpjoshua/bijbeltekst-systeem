@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:01:45",
+ "updated": "2026-12-21T12:09:17",
  "agents": {
   "verskiezer": {
    "t": "2026-12-21T09:03:10",
@@ -22,8 +22,8 @@
    "state": "done"
   },
   "controller": {
-   "t": "2026-12-21T09:04:25",
-   "task": "Posts klaargezet uit de tekstbank",
+   "t": "2026-12-21T12:08:13",
+   "task": "Controleerde de verbindingen",
    "state": "done"
   },
   "analist": {
@@ -57,6 +57,22 @@
  ],
  "log": [
   {
+   "t": "12:08",
+   "msg": "Statistieken lezen werkt"
+  },
+  {
+   "t": "12:08",
+   "msg": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
+  },
+  {
+   "t": "12:08",
+   "msg": "Token heeft alle rechten, ook voor statistieken"
+  },
+  {
+   "t": "12:08",
+   "msg": "Verbinding met Instagram werkt (@bibleverse_nl)"
+  },
+  {
    "t": "11:01",
    "msg": "Weekanalyse 21 dec: 35 reels (14 t/m 20 dec), Instagram-bereik 4382 (week ervoor 3246, +35%), volgers van 33 n"
   },
@@ -87,22 +103,6 @@
   {
    "t": "21:45",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "21:31",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "20:32",
-   "msg": "2026-12-20-3 online op instagram: 1 Thessalonicenzen 5:18"
-  },
-  {
-   "t": "20:32",
-   "msg": "2026-12-20-3 ook als story geplaatst"
-  },
-  {
-   "t": "20:31",
-   "msg": "2026-12-20-5 online op facebook: Romeinen 8:39"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 50,
+  "ig": 55,
   "fb": 0,
-  "totaal": 50,
-  "week": 14,
+  "totaal": 55,
+  "week": 19,
   "reeks": [
-   18,
    23,
    24,
    25,
@@ -161,7 +160,8 @@
    47,
    49,
    49,
-   50
+   50,
+   55
   ]
  },
  "top_post": {
