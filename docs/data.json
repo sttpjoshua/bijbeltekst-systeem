@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-22T20:16",
+ "gegenereerd": "2026-12-22T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2102,7 +2102,7 @@
    "ref": "Psalm 104:33",
    "tekst": "Ik zal den HEERE zingen in mijn leven; ik zal mijn God psalmzingen, terwijl ik nog ben.",
    "hook": "Welk lied raakt jou altijd weer?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "dankbaarheid",
@@ -2150,10 +2150,12 @@
    ],
    "thumb": "thumbs/2026-12-22-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1506924994701180"
+    "facebook": "https://www.facebook.com/1506924994701180",
+    "instagram": "https://www.instagram.com/reel/DhQz0yngvrg/"
    },
    "totaal": {
     "views": 0,
@@ -2217,7 +2219,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-22T19:05+01:00"
+    "facebook": "2026-12-22T19:05+01:00",
+    "instagram": "2026-12-22T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2230,7 +2233,7 @@
    "ref": "Psalm 96:1",
    "tekst": "Zingt den HEERE een nieuw lied; zingt de HEERE, gij ganse aarde!",
    "hook": "Waar zou jouw lied vandaag over gaan?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "dankbaarheid",
@@ -2279,10 +2282,12 @@
    ],
    "thumb": "thumbs/2026-12-22-2.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhQpuFuxWox/"
+    "instagram": "https://www.instagram.com/reel/DhQpuFuxWox/",
+    "facebook": "https://www.facebook.com/1326554506327935"
    },
    "totaal": {
     "views": 30,
@@ -2348,7 +2353,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-22T19:04+01:00"
+    "instagram": "2026-12-22T19:04+01:00",
+    "facebook": "2026-12-22T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -46637,21 +46643,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-20T20:31:09",
-   "soort": "info",
-   "tekst": "2026-12-20-5 online op facebook: Romeinen 8:39"
-  },
-  {
-   "t": "2026-12-20T20:32:56",
-   "soort": "info",
-   "tekst": "2026-12-20-3 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-20T20:32:56",
-   "soort": "info",
-   "tekst": "2026-12-20-3 online op instagram: 1 Thessalonicenzen 5:18"
-  },
-  {
    "t": "2026-12-20T21:31:18",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -46935,6 +46926,21 @@
    "t": "2026-12-22T20:16:02",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-22T20:31:19",
+   "soort": "info",
+   "tekst": "2026-12-22-2 online op facebook: Psalm 96:1"
+  },
+  {
+   "t": "2026-12-22T20:32:26",
+   "soort": "info",
+   "tekst": "2026-12-22-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-22T20:32:26",
+   "soort": "info",
+   "tekst": "2026-12-22-3 online op instagram: Psalm 104:33"
   }
  ],
  "recente_fouten": [],
@@ -47079,9 +47085,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-22T19:04",
+   "ok": "2026-12-22T20:32",
    "laatst_ok": true,
-   "detail": "Psalm 96:1 geplaatst",
+   "detail": "Psalm 104:33 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -47114,9 +47120,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-22T19:05",
+   "ok": "2026-12-22T20:31",
    "laatst_ok": true,
-   "detail": "Psalm 104:33 geplaatst",
+   "detail": "Psalm 96:1 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -47444,10 +47450,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
-   "reach": 4349,
-   "views": 4972,
-   "likes": 139,
+   "posts": 35,
+   "reach": 4372,
+   "views": 5002,
+   "likes": 140,
    "comments": 0,
    "saves": 11,
    "shares": 5
@@ -53352,8 +53358,8 @@
      },
      {
       "optie": "bosgroen",
-      "online": 3,
-      "gepland": 4,
+      "online": 4,
+      "gepland": 3,
       "n": 20,
       "gem": 1.71,
       "oordeel": "waarschijnlijk beter"
@@ -53376,8 +53382,8 @@
      },
      {
       "optie": "postit",
-      "online": 2,
-      "gepland": 4,
+      "online": 3,
+      "gepland": 3,
       "n": 18,
       "gem": 1.65,
       "oordeel": "waarschijnlijk beter"
