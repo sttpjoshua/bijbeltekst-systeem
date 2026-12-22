@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:03:20",
+ "updated": "2026-12-22T06:32:50",
  "agents": {
   "verskiezer": {
    "t": "2026-12-21T09:03:10",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-21T20:32:09",
-   "task": "Postte Psalm 126:3 op instagram",
+   "t": "2026-12-22T06:32:50",
+   "task": "Postte Mattheüs 1:23 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,9 +38,9 @@
   }
  },
  "stats": {
-  "posts_today": 5,
+  "posts_today": 0,
   "posts_total": 221,
-  "reach_7d": 3919,
+  "reach_7d": 3383,
   "best_time": "19:00",
   "next_post": "2026-12-22T06:30:00"
  },
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:32",
+   "msg": "2026-12-22-1 online op instagram: Mattheüs 1:23"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-22-1 ook als story geplaatst"
+  },
   {
    "t": "21:46",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "17:47",
    "msg": "2026-12-21-3 online op instagram: Psalm 118:1"
-  },
-  {
-   "t": "17:47",
-   "msg": "2026-12-21-3 ook als story geplaatst"
-  },
-  {
-   "t": "17:46",
-   "msg": "2026-12-21-4 online op facebook: Psalm 92:5"
   }
  ],
  "lampen": [
@@ -146,7 +146,7 @@
   "ig": 55,
   "fb": 0,
   "totaal": 55,
-  "week": 19,
+  "week": 13,
   "reeks": [
    23,
    24,
@@ -165,10 +165,10 @@
   ]
  },
  "top_post": {
-  "ref": "Psalm 103:11",
-  "thumb": "thumbs/2026-12-14-4.jpg",
-  "bereik": 120,
-  "score": 2.04,
+  "ref": "Psalm 130:5",
+  "thumb": "thumbs/2026-12-17-5.jpg",
+  "bereik": 137,
+  "score": 1.98,
   "formaat": "video"
  },
  "snel_leren": null
