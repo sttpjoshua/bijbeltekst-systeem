@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-23T18:46",
+ "gegenereerd": "2026-12-23T18:49",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1999,8 +1999,27 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DhTFxCRqPeO/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 12,
+    "reach": 8,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 12,
+     "reach": 8,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2028,7 +2047,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 12,
+      "reach": 8,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-23T17:47+01:00"
    },
@@ -47542,11 +47573,6 @@
   {
    "t": "2026-12-21T14:34:19",
    "soort": "info",
-   "tekst": "Materiaal-repo niet gekloond (geen toegang in deze sessie); niet nodig, posts waren al door het systeem gemaakt"
-  },
-  {
-   "t": "2026-12-21T14:34:19",
-   "soort": "info",
    "tekst": "Dagelijkse run: 5 posts voor 22 dec en 5 voor 23 dec gecontroleerd, reserveverzen 23 dec ingevuld (en 22-4 vervangen: zelfde vers als post 23-4)"
   },
   {
@@ -47838,6 +47864,11 @@
    "t": "2026-12-23T17:47:43",
    "soort": "info",
    "tekst": "2026-12-23-4 online op instagram: Psalm 103:8"
+  },
+  {
+   "t": "2026-12-23T18:49:39",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
