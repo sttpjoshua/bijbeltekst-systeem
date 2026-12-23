@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-23T20:16",
+ "gegenereerd": "2026-12-23T20:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2098,7 +2098,7 @@
    "ref": "2 Korinthe 9:15",
    "tekst": "Doch Gode zij dank voor Zijn onuitsprekelijke gave.",
    "hook": "Wat is het mooiste geschenk dat je ooit kreeg?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "dankbaarheid",
@@ -2148,10 +2148,12 @@
    ],
    "thumb": "thumbs/2026-12-23-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1903146024013842"
+    "facebook": "https://www.facebook.com/1903146024013842",
+    "instagram": "https://www.instagram.com/reel/DhTYsL3BcCp/"
    },
    "totaal": {
     "views": 0,
@@ -2215,7 +2217,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-23T12:17+01:00"
+    "facebook": "2026-12-23T12:17+01:00",
+    "instagram": "2026-12-23T20:33+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -47619,16 +47622,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-21T18:46:34",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-21T19:03:19",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-21T19:04:26",
    "soort": "info",
    "tekst": "2026-12-21-5 ook als story geplaatst"
@@ -47917,6 +47910,16 @@
    "t": "2026-12-23T20:16:01",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-23T20:33:04",
+   "soort": "info",
+   "tekst": "2026-12-23-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-23T20:33:04",
+   "soort": "info",
+   "tekst": "2026-12-23-3 online op instagram: 2 Korinthe 9:15"
   }
  ],
  "recente_fouten": [],
@@ -48061,9 +48064,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-23T19:06",
+   "ok": "2026-12-23T20:33",
    "laatst_ok": true,
-   "detail": "Psalm 36:6 geplaatst",
+   "detail": "2 Korinthe 9:15 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -48432,7 +48435,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 34,
+   "posts": 35,
    "reach": 4173,
    "views": 4786,
    "likes": 128,
@@ -54404,8 +54407,8 @@
      },
      {
       "optie": "schaduw_groen",
-      "online": 5,
-      "gepland": 3,
+      "online": 6,
+      "gepland": 2,
       "n": 33,
       "gem": 1.75,
       "oordeel": "waarschijnlijk beter"
