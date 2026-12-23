@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:17:46",
+ "updated": "2026-12-23T12:29:21",
  "agents": {
   "verskiezer": {
    "t": "2026-12-23T09:03:00",
@@ -27,7 +27,7 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-22T12:30:55",
+   "t": "2026-12-23T12:27:37",
    "task": "Las cijfers van 21 posts",
    "state": "done"
   },
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 2,
   "posts_total": 228,
-  "reach_7d": 3505,
+  "reach_7d": 4177,
   "best_time": "19:00",
   "next_post": "2026-12-23T17:45:00"
  },
  "learned": "De kortere reels (sinds 13 dec, nu gemiddeld 16 s) worden ongeveer even lang bekeken (3,1 s), maar daarmee wel een groter deel van de video (ongeveer 20% tegen 16%). Een voorzichtig goed teken, nog niet zeker na een week.",
  "platforms": {
-  "instagram": 12530,
+  "instagram": 13209,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "12:29",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "12:27",
+   "msg": "Statistieken opgehaald voor 21 posts"
+  },
   {
    "t": "12:17",
    "msg": "2026-12-23-3 online op facebook: 2 Korinthe 9:15"
@@ -95,14 +103,6 @@
   {
    "t": "06:32",
    "msg": "2026-12-23-1 ook als story geplaatst"
-  },
-  {
-   "t": "21:45",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "21:31",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -148,7 +148,6 @@
   "totaal": 61,
   "week": 19,
   "reeks": [
-   24,
    25,
    26,
    27,
@@ -161,6 +160,7 @@
    49,
    50,
    55,
+   61,
    61
   ]
  },
@@ -168,7 +168,7 @@
   "ref": "1 Thessalonicenzen 5:18",
   "thumb": "thumbs/2026-12-20-3.jpg",
   "bereik": 207,
-  "score": 2.01,
+  "score": 1.94,
   "formaat": "video"
  },
  "snel_leren": null
