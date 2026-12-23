@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-23T14:31",
+ "gegenereerd": "2026-12-23T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -912,7 +912,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 34:14",
    "caption": "Waar luister jij het meest naar op een dag?\n\n\"Maar die naar Mij hoort, zal zeker wonen, en hij zal gerust zijn van de vreze des kwaads.\"\nSpreuken 1:33\n\nLuisteren geeft rust.\n\nWaar luister jij naar als je onrustig bent?",
    "uitleg": "Wie naar God luistert, woont veilig en hoeft niet bang te zijn.",
    "media": "docs/media/2026-12/2026-12-25-5.mp4",
@@ -1003,7 +1003,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 107:29",
    "caption": "Waar kies jij vandaag om toch te vertrouwen?\n\n\"Maar ik vertrouw op U, o HEERE! Ik zeg: Gij zijt mijn God.\"\nPsalm 31:15\n\nVertrouwen is een keuze.\n\nWaar zeg jij vandaag 'maar ik vertrouw op U'?",
    "uitleg": "Maar ik vertrouw op U, Heer. Ik zeg: U bent mijn God.",
    "media": "docs/media/2026-12/2026-12-25-4.mp4",
@@ -1096,7 +1096,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Jesaja 40:1",
    "caption": "Wat vind jij te groot om te begrijpen?\n\n\"De kennis is mij te wonderbaar, zij is hoog, ik kan er niet bij.\"\nPsalm 139:6\n\nGod kent je beter dan jij jezelf.\n\nWat vind jij het meest wonderlijk aan God?",
    "uitleg": "Wat God van mij weet, is te groot voor mij. Ik kan er niet bij.",
    "media": "docs/media/2026-12/2026-12-25-3.mp4",
@@ -1188,7 +1188,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 56:5",
    "caption": "Wie heeft jou geleerd op God te vertrouwen?\n\n\"Op U hebben onze vaders vertrouwd; zij hebben vertrouwd, en Gij hebt hen uitgeholpen.\"\nPsalm 22:5\n\nWie voor ons vertrouwden, werden geholpen.\n\nVan wie heb jij geleerd te vertrouwen?",
    "uitleg": "Onze voorouders vertrouwden op U, en U hebt hen geholpen.",
    "media": "docs/media/2026-12/2026-12-25-2.mp4",
@@ -1739,7 +1739,7 @@
    "reeks": "Advent",
    "reeks_label": "ADVENT · DAG 26",
    "reserve_ref": null,
-   "caption": "Advent, dag 26. Een nieuwe dag. Neem dit vers mee.\n\n\"En de engel zeide tot hen: Vreest niet, want, ziet, ik verkondig u grote blijdschap, die al den volke wezen zal.\"\nLukas 2:10\n\nWees niet bang. Er is goed nieuws.\n\nWaar maakt dit nieuws jou blij om?",
+   "caption": "Advent, dag 26. Een nieuwe dag. Neem dit vers mee.\n\n\"En de engel zeide tot hen: Vreest niet, want, ziet, ik verkondig u grote blijdschap, die al den volke wezen zal.\"\nLukas 2:10\n\nWees niet bang. Er is goed nieuws.\n\nWaar word jij blij van in dit nieuws?",
    "uitleg": "Wees niet bang, ik breng jullie groot en blij nieuws voor iedereen.",
    "media": "docs/media/2026-12/2026-12-24-1.mp4",
    "media_url": "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-24-1.mp4",
@@ -47534,16 +47534,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-21T12:46:06",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 22 posts"
-  },
-  {
-   "t": "2026-12-21T12:49:09",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
    "t": "2026-12-21T12:49:09",
    "soort": "info",
    "tekst": "Wekelijks leren: strategie bijgewerkt met de cijfers van afgelopen week"
@@ -47832,6 +47822,16 @@
    "t": "2026-12-23T13:31:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-23T14:34:37",
+   "soort": "info",
+   "tekst": "Privé repo bibleverse-materiaal niet gekoppeld in deze run (add_repo ontbrak); GitHub Actions vult muziek zo nodig aan"
+  },
+  {
+   "t": "2026-12-23T14:34:37",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 24 en 25 dec gecontroleerd (zelfstandig gemaakt), reserveverzen 25 dec ingevuld"
   }
  ],
  "recente_fouten": [],
@@ -48027,7 +48027,7 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-22T14:34",
+   "ok": "2026-12-23T14:34",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
