@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-23T07:31",
+ "gegenereerd": "2026-12-23T07:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1752,8 +1752,27 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DhR4fKLoBaP/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 11,
+    "reach": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 11,
+     "reach": 6,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -1781,7 +1800,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 11,
+      "reach": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-23T06:32+01:00"
    },
@@ -46693,11 +46724,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-21T06:32:30",
-   "soort": "info",
-   "tekst": "2026-12-21-3 online op facebook: Psalm 118:1"
-  },
-  {
    "t": "2026-12-21T06:32:41",
    "soort": "info",
    "tekst": "2026-12-21-5 online op facebook: Filippenzen 4:6-7"
@@ -46991,6 +47017,11 @@
    "t": "2026-12-23T06:32:28",
    "soort": "info",
    "tekst": "2026-12-23-1 online op instagram: Johannes 1:14"
+  },
+  {
+   "t": "2026-12-23T07:46:07",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
