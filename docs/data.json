@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-23T20:01",
+ "gegenereerd": "2026-12-23T20:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2020,6 +2020,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-23T19:02+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2058,6 +2068,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -2264,12 +2285,12 @@
     "instagram": "https://www.instagram.com/reel/DhTOuiQBC6_/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 19,
+    "reach": 7,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
+    "saves": 1,
     "follows": 0
    },
    "per_platform": {
@@ -2282,6 +2303,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-23T19:02+01:00"
+    },
+    "instagram": {
+     "views": 19,
+     "reach": 7,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 1,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2320,6 +2351,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 19,
+      "reach": 7,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
       "follows": null
      }
     }
@@ -47577,11 +47619,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-21T17:47:15",
-   "soort": "info",
-   "tekst": "2026-12-21-3 online op instagram: Psalm 118:1"
-  },
-  {
    "t": "2026-12-21T18:46:34",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -47875,6 +47912,11 @@
    "t": "2026-12-23T19:06:15",
    "soort": "info",
    "tekst": "2026-12-23-2 online op instagram: Psalm 36:6"
+  },
+  {
+   "t": "2026-12-23T20:16:01",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -48391,11 +48433,11 @@
  "weken": {
   "deze": {
    "posts": 34,
-   "reach": 4166,
-   "views": 4767,
-   "likes": 127,
+   "reach": 4173,
+   "views": 4786,
+   "likes": 128,
    "comments": 0,
-   "saves": 10,
+   "saves": 11,
    "shares": 5
   },
   "vorige": {
