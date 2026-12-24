@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-24T13:15",
+ "gegenereerd": "2026-12-24T13:31",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1907,8 +1907,28 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "instagram": {},
-    "facebook": {}
+    "instagram": {
+     "1u": {
+      "views": 21,
+      "reach": 15,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "instagram": "2026-12-24T12:17+01:00",
@@ -2156,7 +2176,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "facebook": {}
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "facebook": "2026-12-24T12:17+01:00"
@@ -2389,7 +2419,17 @@
       "follows": null
      }
     },
-    "facebook": {}
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "instagram": "2026-12-24T06:33+01:00",
@@ -48458,11 +48498,6 @@
   {
    "t": "2026-12-22T12:18:12",
    "soort": "info",
-   "tekst": "2026-12-22-5 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-22T12:18:12",
-   "soort": "info",
    "tekst": "2026-12-22-5 online op instagram: Psalm 145:9"
   },
   {
@@ -48754,6 +48789,11 @@
    "t": "2026-12-24T12:29:05",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-24T13:31:09",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
