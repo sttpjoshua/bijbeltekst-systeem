@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-24T07:31",
+ "gegenereerd": "2026-12-24T07:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1479,8 +1479,27 @@
    "links": {
     "facebook": "https://www.facebook.com/1825403911906790"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -1508,7 +1527,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "facebook": "2026-12-24T06:33+01:00"
    },
@@ -1759,8 +1790,27 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DhUdUTItCfI/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 11,
+    "reach": 7,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 11,
+     "reach": 7,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -1788,7 +1838,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 11,
+      "reach": 7,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-24T06:33+01:00"
    },
@@ -47657,11 +47719,6 @@
   {
    "t": "2026-12-21T20:32:09",
    "soort": "info",
-   "tekst": "2026-12-21-2 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-21T20:32:09",
-   "soort": "info",
    "tekst": "2026-12-21-2 online op instagram: Psalm 126:3"
   },
   {
@@ -47953,6 +48010,11 @@
    "t": "2026-12-24T06:33:15",
    "soort": "info",
    "tekst": "2026-12-24-4 online op facebook: Spreuken 3:3"
+  },
+  {
+   "t": "2026-12-24T07:45:59",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
