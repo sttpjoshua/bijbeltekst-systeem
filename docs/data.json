@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-24T20:01",
+ "gegenereerd": "2026-12-24T20:15",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2281,8 +2281,37 @@
     "instagram": "https://www.instagram.com/reel/DhVzQwssQAT/",
     "facebook": "https://www.facebook.com/4715737681991024"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 27,
+    "reach": 19,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 27,
+     "reach": 19,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2310,7 +2339,30 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 27,
+      "reach": 19,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-24T19:03+01:00",
     "facebook": "2026-12-24T19:03+01:00"
@@ -48531,11 +48583,6 @@
   {
    "t": "2026-12-22T17:47:34",
    "soort": "info",
-   "tekst": "2026-12-22-4 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-22T17:47:34",
-   "soort": "info",
    "tekst": "2026-12-22-4 online op instagram: Filippenzen 1:3"
   },
   {
@@ -48827,6 +48874,11 @@
    "t": "2026-12-24T19:03:51",
    "soort": "info",
    "tekst": "2026-12-24-2 online op facebook: 1 Johannes 4:11"
+  },
+  {
+   "t": "2026-12-24T20:15:56",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -49349,9 +49401,9 @@
  "weken": {
   "deze": {
    "posts": 34,
-   "reach": 4169,
-   "views": 4724,
-   "likes": 130,
+   "reach": 4188,
+   "views": 4751,
+   "likes": 132,
    "comments": 0,
    "saves": 8,
    "shares": 5
