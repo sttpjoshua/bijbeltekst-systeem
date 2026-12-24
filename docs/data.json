@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-23T22:04",
+ "gegenereerd": "2026-12-24T06:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1473,8 +1473,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-24-4.mp4"
    ],
    "thumb": "thumbs/2026-12-24-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1825403911906790"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1505,11 +1509,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-24T06:33+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-24T06:33+01:00"
   },
   {
    "id": "2026-12-24-3",
@@ -1747,8 +1753,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-24-1.mp4"
    ],
    "thumb": "thumbs/2026-12-24-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhUdUTItCfI/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1779,11 +1789,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-24T06:33+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-24T06:33+01:00"
   },
   {
    "id": "2026-12-23-5",
@@ -47643,21 +47655,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-21T19:04:26",
-   "soort": "info",
-   "tekst": "2026-12-21-5 online op instagram: Filippenzen 4:6-7"
-  },
-  {
-   "t": "2026-12-21T19:04:35",
-   "soort": "info",
-   "tekst": "2026-12-21-2 online op facebook: Psalm 126:3"
-  },
-  {
-   "t": "2026-12-21T20:16:08",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-12-21T20:32:09",
    "soort": "info",
    "tekst": "2026-12-21-2 ook als story geplaatst"
@@ -47941,6 +47938,21 @@
    "t": "2026-12-23T21:46:01",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-24T06:33:05",
+   "soort": "info",
+   "tekst": "2026-12-24-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-24T06:33:05",
+   "soort": "info",
+   "tekst": "2026-12-24-1 online op instagram: Lukas 2:10"
+  },
+  {
+   "t": "2026-12-24T06:33:15",
+   "soort": "info",
+   "tekst": "2026-12-24-4 online op facebook: Spreuken 3:3"
   }
  ],
  "recente_fouten": [],
@@ -48085,9 +48097,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-23T20:33",
+   "ok": "2026-12-24T06:33",
    "laatst_ok": true,
-   "detail": "2 Korinthe 9:15 geplaatst",
+   "detail": "Lukas 2:10 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -48114,15 +48126,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-23T22:02",
+   "ok": "2026-12-23T23:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-23T19:04",
+   "ok": "2026-12-24T06:33",
    "laatst_ok": true,
-   "detail": "Psalm 103:8 geplaatst",
+   "detail": "Spreuken 3:3 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -48456,21 +48468,21 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 4276,
-   "views": 4912,
-   "likes": 135,
+   "posts": 30,
+   "reach": 3642,
+   "views": 4156,
+   "likes": 116,
    "comments": 0,
-   "saves": 11,
+   "saves": 6,
    "shares": 5
   },
   "vorige": {
    "posts": 35,
-   "reach": 4136,
-   "views": 4633,
-   "likes": 87,
+   "reach": 4479,
+   "views": 5056,
+   "likes": 103,
    "comments": 0,
-   "saves": 16,
+   "saves": 20,
    "shares": 4
   }
  },
@@ -53647,7 +53659,7 @@
   ],
   "zonder_tekst": 277,
   "mac": {
-   "t": "2026-12-23T18:26+00:00",
+   "t": "2026-12-24T01:43+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -54505,19 +54517,6 @@
   ],
   "komend": [
    {
-    "id": "2026-12-24-1",
-    "ref": "Lukas 2:10",
-    "datum": "2026-12-24",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
     "id": "2026-12-24-5",
     "ref": "Spreuken 13:16",
     "datum": "2026-12-24",
@@ -54558,24 +54557,6 @@
       "dimensie": "huisstijl",
       "optie": "postit",
       "bron": "experiment"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-24-4",
-    "ref": "Spreuken 3:3",
-    "datum": "2026-12-24",
-    "tijdslot": "20:30",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "bosgroen",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
      }
     ]
    },
