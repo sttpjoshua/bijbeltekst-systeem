@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-24T14:31",
+ "gegenereerd": "2026-12-24T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -911,7 +911,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 103:5",
    "caption": "De dag is bijna om en dit vers is nog niet klaar met mij.\n\n\"Wentel uw weg op den HEERE, en vertrouw op Hem; Hij zal het maken.\"\nPsalm 37:5\n\nWentelen, rollen, loslaten. Ik zeg het mezelf voor.\n\nWat wil jij vandaag uit je handen laten rollen?",
    "uitleg": "Leg je weg bij God neer, vertrouw op Hem. Hij zal het doen.",
    "media": "docs/media/2026-12/2026-12-26-5.mp4",
@@ -1003,7 +1003,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 4:11",
    "caption": "Wat is voor jou meer waard dan geld?\n\n\"Hoeveel beter is het wijsheid te bekomen, dan uitgegraven goud, en uitnemender, verstand te bekomen, dan zilver!\"\nSpreuken 16:16\n\nWijsheid is meer waard dan goud.\n\nWat is voor jou echt van waarde?",
    "uitleg": "Wijsheid krijgen is veel meer waard dan goud of zilver.",
    "media": "docs/media/2026-12/2026-12-26-4.mp4",
@@ -1095,7 +1095,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 18:15",
    "caption": "Waar verlang jij het meest naar?\n\n\"Maar wij verwachten, naar Zijn belofte, nieuwe hemelen en een nieuwe aarde, in dewelke gerechtigheid woont.\"\n2 Petrus 3:13\n\nEr komt een nieuwe wereld.\n\nWaar verlang jij naar in die nieuwe wereld?",
    "uitleg": "We kijken uit naar een nieuwe hemel en een nieuwe aarde, waar alles goed is.",
    "media": "docs/media/2026-12/2026-12-26-3.mp4",
@@ -1187,7 +1187,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 3:4",
    "caption": "Voel jij je weleens alleen gelaten?\n\n\"Want mijn vader en mijn moeder hebben mij verlaten, maar de HEERE zal mij aannemen.\"\nPsalm 27:10\n\nGod neemt je aan.\n\nWie heeft jou ooit in de steek gelaten?",
    "uitleg": "Al zouden mijn vader en moeder mij verlaten, de Heer neemt mij aan.",
    "media": "docs/media/2026-12/2026-12-26-2.mp4",
@@ -48496,16 +48496,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-22T12:18:12",
-   "soort": "info",
-   "tekst": "2026-12-22-5 online op instagram: Psalm 145:9"
-  },
-  {
-   "t": "2026-12-22T12:18:19",
-   "soort": "info",
-   "tekst": "2026-12-22-4 online op facebook: Filippenzen 1:3"
-  },
-  {
    "t": "2026-12-22T12:30:55",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 21 posts"
@@ -48794,6 +48784,16 @@
    "t": "2026-12-24T13:31:09",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-24T14:34:27",
+   "soort": "info",
+   "tekst": "Privé repo bibleverse-materiaal niet gekoppeld in deze run (add_repo ontbrak); GitHub Actions vult muziek zo nodig aan"
+  },
+  {
+   "t": "2026-12-24T14:34:28",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 25 en 26 dec gecontroleerd (zelfstandig gemaakt), reserveverzen 26 dec ingevuld"
   }
  ],
  "recente_fouten": [],
@@ -48989,7 +48989,7 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-23T14:34",
+   "ok": "2026-12-24T14:34",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
