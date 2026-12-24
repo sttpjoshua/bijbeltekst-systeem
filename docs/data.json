@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-24T20:15",
+ "gegenereerd": "2026-12-24T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1945,7 +1945,7 @@
    "ref": "Spreuken 3:3",
    "tekst": "Dat de goedertierenheid en de trouw u niet verlaten; bind ze aan uw hals, schrijf zij op de tafel uws harten.",
    "hook": "Wat draag jij altijd bij je?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "liefde",
@@ -1994,10 +1994,12 @@
    ],
    "thumb": "thumbs/2026-12-24-4.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1825403911906790"
+    "facebook": "https://www.facebook.com/1825403911906790",
+    "instagram": "https://www.instagram.com/reel/DhV9YMvTSgQ/"
    },
    "totaal": {
     "views": 0,
@@ -2061,7 +2063,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-24T06:33+01:00"
+    "facebook": "2026-12-24T06:33+01:00",
+    "instagram": "2026-12-24T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -48581,16 +48584,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-22T17:47:34",
-   "soort": "info",
-   "tekst": "2026-12-22-4 online op instagram: Filippenzen 1:3"
-  },
-  {
-   "t": "2026-12-22T18:46:06",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-22T19:02:58",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -48879,6 +48872,16 @@
    "t": "2026-12-24T20:15:56",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-24T20:32:10",
+   "soort": "info",
+   "tekst": "2026-12-24-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-24T20:32:10",
+   "soort": "info",
+   "tekst": "2026-12-24-4 online op instagram: Spreuken 3:3"
   }
  ],
  "recente_fouten": [],
@@ -49023,9 +49026,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-24T19:03",
+   "ok": "2026-12-24T20:32",
    "laatst_ok": true,
-   "detail": "1 Johannes 4:11 geplaatst",
+   "detail": "Spreuken 3:3 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -49400,7 +49403,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 34,
+   "posts": 35,
    "reach": 4188,
    "views": 4751,
    "likes": 132,
@@ -54591,7 +54594,7 @@
   ],
   "zonder_tekst": 277,
   "mac": {
-   "t": "2026-12-24T15:31+00:00",
+   "t": "2026-12-24T19:10+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -55308,8 +55311,8 @@
      },
      {
       "optie": "bosgroen",
-      "online": 6,
-      "gepland": 6,
+      "online": 7,
+      "gepland": 5,
       "n": 21,
       "gem": 1.77,
       "oordeel": "waarschijnlijk beter"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:15:56",
+ "updated": "2026-12-24T20:32:10",
  "agents": {
   "verskiezer": {
    "t": "2026-12-24T09:03:22",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-24T19:03:51",
-   "task": "Postte 1 Johannes 4:11 op facebook",
+   "t": "2026-12-24T20:32:10",
+   "task": "Postte Spreuken 3:3 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 4,
-  "posts_total": 235,
+  "posts_today": 5,
+  "posts_total": 236,
   "reach_7d": 4105,
   "best_time": "19:00",
-  "next_post": "2026-12-24T20:30:00"
+  "next_post": "2026-12-25T06:30:00"
  },
  "learned": "De kortere reels (sinds 13 dec, nu gemiddeld 16 s) worden ongeveer even lang bekeken (3,1 s), maar daarmee wel een groter deel van de video (ongeveer 20% tegen 16%). Een voorzichtig goed teken, nog niet zeker na een week.",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:32",
+   "msg": "2026-12-24-4 online op instagram: Spreuken 3:3"
+  },
+  {
+   "t": "20:32",
+   "msg": "2026-12-24-4 ook als story geplaatst"
+  },
   {
    "t": "20:15",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "13:31",
    "msg": "Eerste-uurcijfers van 4 posts vastgelegd"
-  },
-  {
-   "t": "12:29",
-   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "12:26",
-   "msg": "Statistieken opgehaald voor 21 posts"
   }
  ],
  "lampen": [
