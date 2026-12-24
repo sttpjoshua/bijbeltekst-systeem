@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:17:33",
+ "updated": "2026-12-24T12:29:06",
  "agents": {
   "verskiezer": {
    "t": "2026-12-24T09:03:22",
@@ -27,7 +27,7 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-23T12:27:37",
+   "t": "2026-12-24T12:26:58",
    "task": "Las cijfers van 21 posts",
    "state": "done"
   },
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 2,
   "posts_total": 233,
-  "reach_7d": 3537,
+  "reach_7d": 4105,
   "best_time": "19:00",
   "next_post": "2026-12-24T17:45:00"
  },
  "learned": "De kortere reels (sinds 13 dec, nu gemiddeld 16 s) worden ongeveer even lang bekeken (3,1 s), maar daarmee wel een groter deel van de video (ongeveer 20% tegen 16%). Een voorzichtig goed teken, nog niet zeker na een week.",
  "platforms": {
-  "instagram": 13209,
+  "instagram": 13780,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "12:29",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "12:26",
+   "msg": "Statistieken opgehaald voor 21 posts"
+  },
   {
    "t": "12:17",
    "msg": "2026-12-24-3 online op facebook: 1 Kronieken 16:34"
@@ -95,14 +103,6 @@
   {
    "t": "06:33",
    "msg": "2026-12-24-1 ook als story geplaatst"
-  },
-  {
-   "t": "21:46",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "20:33",
-   "msg": "2026-12-23-3 online op instagram: 2 Korinthe 9:15"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 61,
+  "ig": 63,
   "fb": 0,
-  "totaal": 61,
-  "week": 14,
+  "totaal": 63,
+  "week": 16,
   "reeks": [
-   25,
    26,
    27,
    30,
@@ -161,7 +160,8 @@
    50,
    55,
    61,
-   61
+   61,
+   63
   ]
  },
  "top_post": {
