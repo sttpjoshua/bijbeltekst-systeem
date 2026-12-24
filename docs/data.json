@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-24T12:01",
+ "gegenereerd": "2026-12-24T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1793,7 +1793,7 @@
    "ref": "Spreuken 13:16",
    "tekst": "Al wie kloekzinnig is, handelt met wetenschap; maar een zot breidt dwaasheid uit.",
    "hook": "Doe jij eerst onderzoek of ga je meteen?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "humor_herkenbaar",
@@ -1840,8 +1840,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-24-5.mp4"
    ],
    "thumb": "thumbs/2026-12-24-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhVEvLjhWCD/",
+    "facebook": "https://www.facebook.com/2236265747772353"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1872,11 +1878,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-24T12:17+01:00",
+    "facebook": "2026-12-24T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-24T12:17+01:00"
   },
   {
    "id": "2026-12-24-4",
@@ -2060,8 +2069,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-24-3.mp4"
    ],
    "thumb": "thumbs/2026-12-24-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1934799447508577"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2092,11 +2105,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-24T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-24T12:17+01:00"
   },
   {
    "id": "2026-12-24-2",
@@ -2195,7 +2210,7 @@
    "ref": "Lukas 2:10",
    "tekst": "En de engel zeide tot hen: Vreest niet, want, ziet, ik verkondig u grote blijdschap, die al den volke wezen zal.",
    "hook": "Advent, dag 26. Een nieuwe dag. Neem dit vers mee.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "hemelsblauw",
     "thema": "dankbaarheid",
@@ -2244,10 +2259,12 @@
    ],
    "thumb": "thumbs/2026-12-24-1.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhUdUTItCfI/"
+    "instagram": "https://www.instagram.com/reel/DhUdUTItCfI/",
+    "facebook": "https://www.facebook.com/1105683409190742"
    },
    "totaal": {
     "views": 82,
@@ -2311,7 +2328,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-24T06:33+01:00"
+    "instagram": "2026-12-24T06:33+01:00",
+    "facebook": "2026-12-24T12:16+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -48176,31 +48194,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-21T21:46:03",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-22T06:32:50",
-   "soort": "info",
-   "tekst": "2026-12-22-1 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-22T06:32:50",
-   "soort": "info",
-   "tekst": "2026-12-22-1 online op instagram: Mattheüs 1:23"
-  },
-  {
-   "t": "2026-12-22T07:45:53",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-22T08:53:03",
-   "soort": "info",
-   "tekst": "Bediening: WhatsApp: uitschieters uit"
-  },
-  {
    "t": "2026-12-22T09:05:09",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-24 (teksten uit de tekstbank)."
@@ -48474,6 +48467,31 @@
    "t": "2026-12-24T09:04:53",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-26 (teksten uit de tekstbank)."
+  },
+  {
+   "t": "2026-12-24T12:16:05",
+   "soort": "info",
+   "tekst": "2026-12-24-1 online op facebook: Lukas 2:10"
+  },
+  {
+   "t": "2026-12-24T12:17:15",
+   "soort": "info",
+   "tekst": "2026-12-24-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-24T12:17:15",
+   "soort": "info",
+   "tekst": "2026-12-24-5 online op instagram: Spreuken 13:16"
+  },
+  {
+   "t": "2026-12-24T12:17:24",
+   "soort": "info",
+   "tekst": "2026-12-24-5 online op facebook: Spreuken 13:16"
+  },
+  {
+   "t": "2026-12-24T12:17:32",
+   "soort": "info",
+   "tekst": "2026-12-24-3 online op facebook: 1 Kronieken 16:34"
   }
  ],
  "recente_fouten": [],
@@ -48618,9 +48636,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-24T06:33",
+   "ok": "2026-12-24T12:17",
    "laatst_ok": true,
-   "detail": "Lukas 2:10 geplaatst",
+   "detail": "Spreuken 13:16 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -48653,9 +48671,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-24T06:33",
+   "ok": "2026-12-24T12:17",
    "laatst_ok": true,
-   "detail": "Spreuken 3:3 geplaatst",
+   "detail": "1 Kronieken 16:34 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -48989,10 +49007,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
-   "reach": 3930,
-   "views": 4447,
-   "likes": 121,
+   "posts": 32,
+   "reach": 3988,
+   "views": 4529,
+   "likes": 126,
    "comments": 0,
    "saves": 6,
    "shares": 5
@@ -54873,8 +54891,8 @@
      },
      {
       "optie": "hemelsblauw",
-      "online": 0,
-      "gepland": 1,
+      "online": 1,
+      "gepland": 0,
       "n": 8,
       "gem": 0.8,
       "oordeel": "geen duidelijk verschil"
@@ -54921,8 +54939,8 @@
      },
      {
       "optie": "postit",
-      "online": 3,
-      "gepland": 4,
+      "online": 4,
+      "gepland": 3,
       "n": 19,
       "gem": 1.55,
       "oordeel": "waarschijnlijk beter"
@@ -55037,37 +55055,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-24-5",
-    "ref": "Spreuken 13:16",
-    "datum": "2026-12-24",
-    "tijdslot": "12:15",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "postit",
-      "bron": "experiment"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-24-3",
-    "ref": "1 Kronieken 16:34",
-    "datum": "2026-12-24",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "postit",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-24-2",
     "ref": "1 Johannes 4:11",
