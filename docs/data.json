@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T07:31",
+ "gegenereerd": "2026-12-25T07:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1755,8 +1755,27 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DhXCCWqo-el/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 25,
+    "reach": 11,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 25,
+     "reach": 11,
+     "likes": 3,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -1784,7 +1803,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 25,
+      "reach": 11,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-25T06:32+01:00"
    },
@@ -48613,11 +48644,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-22T19:05:02",
-   "soort": "info",
-   "tekst": "2026-12-22-3 online op facebook: Psalm 104:33"
-  },
-  {
    "t": "2026-12-22T20:16:02",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -48911,6 +48937,11 @@
    "t": "2026-12-25T06:32:22",
    "soort": "info",
    "tekst": "2026-12-25-1 online op instagram: Lukas 2:11"
+  },
+  {
+   "t": "2026-12-25T07:46:07",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
