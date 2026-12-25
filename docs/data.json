@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T18:31",
+ "gegenereerd": "2026-12-25T18:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2001,9 +2001,9 @@
     "instagram": "https://www.instagram.com/reel/DhYPPVWs2pG/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 26,
+    "reach": 10,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -2019,6 +2019,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-25T16:01+01:00"
+    },
+    "instagram": {
+     "views": 26,
+     "reach": 10,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2057,6 +2067,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 26,
+      "reach": 10,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -2223,8 +2244,27 @@
    "links": {
     "facebook": "https://www.facebook.com/1204510228751542"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2252,7 +2292,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "facebook": "2026-12-25T17:46+01:00"
    },
@@ -49401,11 +49453,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-23T12:17:34",
-   "soort": "info",
-   "tekst": "2026-12-23-5 online op facebook: Hebreeën 13:15"
-  },
-  {
    "t": "2026-12-23T12:17:39",
    "soort": "info",
    "tekst": "2026-12-23-2 online op facebook: Psalm 36:6"
@@ -49699,6 +49746,11 @@
    "t": "2026-12-25T17:46:57",
    "soort": "info",
    "tekst": "2026-12-25-2 online op facebook: Psalm 22:5"
+  },
+  {
+   "t": "2026-12-25T18:46:20",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -50227,9 +50279,9 @@
  "weken": {
   "deze": {
    "posts": 32,
-   "reach": 4087,
-   "views": 4618,
-   "likes": 149,
+   "reach": 4097,
+   "views": 4644,
+   "likes": 150,
    "comments": 0,
    "saves": 8,
    "shares": 6
