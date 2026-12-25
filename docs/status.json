@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:04:37",
+ "updated": "2026-12-25T20:33:08",
  "agents": {
   "verskiezer": {
    "t": "2026-12-25T09:03:27",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-25T19:04:37",
-   "task": "Postte Psalm 22:5 op instagram",
+   "t": "2026-12-25T20:33:08",
+   "task": "Postte Psalm 139:6 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 4,
-  "posts_total": 240,
+  "posts_today": 5,
+  "posts_total": 241,
   "reach_7d": 4112,
   "best_time": "19:00",
-  "next_post": "2026-12-25T20:30:00"
+  "next_post": "2026-12-26T06:30:00"
  },
  "learned": "De kortere reels (sinds 13 dec, nu gemiddeld 16 s) worden ongeveer even lang bekeken (3,1 s), maar daarmee wel een groter deel van de video (ongeveer 20% tegen 16%). Een voorzichtig goed teken, nog niet zeker na een week.",
  "platforms": {
@@ -56,6 +56,22 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:33",
+   "msg": "2026-12-25-3 online op facebook: Psalm 139:6"
+  },
+  {
+   "t": "20:33",
+   "msg": "2026-12-25-3 online op instagram: Psalm 139:6"
+  },
+  {
+   "t": "20:33",
+   "msg": "2026-12-25-3 ook als story geplaatst"
+  },
+  {
+   "t": "20:16",
+   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
   {
    "t": "19:04",
    "msg": "2026-12-25-2 online op instagram: Psalm 22:5"
@@ -87,22 +103,6 @@
   {
    "t": "14:34",
    "msg": "Dagelijkse run: 10 posts voor 26 en 27 dec gecontroleerd (zelfstandig gemaakt), reserveverzen 27 dec ingevuld"
-  },
-  {
-   "t": "14:34",
-   "msg": "Privé repo bibleverse-materiaal niet gekoppeld in deze run (add_repo ontbrak); GitHub Actions vult muziek zo n"
-  },
-  {
-   "t": "13:31",
-   "msg": "Eerste-uurcijfers van 3 posts vastgelegd"
-  },
-  {
-   "t": "12:31",
-   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "12:30",
-   "msg": "Statistieken opgehaald voor 20 posts"
   }
  ],
  "lampen": [
