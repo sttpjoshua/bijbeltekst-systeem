@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T17:31",
+ "gegenereerd": "2026-12-25T17:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1945,7 +1945,7 @@
    "ref": "Psalm 31:15",
    "tekst": "Maar ik vertrouw op U, o HEERE! Ik zeg: Gij zijt mijn God.",
    "hook": "Waar kies jij vandaag om toch te vertrouwen?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "postit",
     "thema": "vertrouwen",
@@ -1993,10 +1993,12 @@
    ],
    "thumb": "thumbs/2026-12-25-4.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/2600736920431497"
+    "facebook": "https://www.facebook.com/2600736920431497",
+    "instagram": "https://www.instagram.com/reel/DhYPPVWs2pG/"
    },
    "totaal": {
     "views": 0,
@@ -2060,7 +2062,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-25T12:17+01:00"
+    "facebook": "2026-12-25T12:17+01:00",
+    "instagram": "2026-12-25T17:46+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2214,8 +2217,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-25-2.mp4"
    ],
    "thumb": "thumbs/2026-12-25-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1204510228751542"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2246,11 +2253,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-25T17:46+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-25T17:46+01:00"
   },
   {
    "id": "2026-12-25-1",
@@ -49392,21 +49401,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-23T12:16:01",
-   "soort": "info",
-   "tekst": "2026-12-23-1 online op facebook: Johannes 1:14"
-  },
-  {
-   "t": "2026-12-23T12:17:26",
-   "soort": "info",
-   "tekst": "2026-12-23-5 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-23T12:17:26",
-   "soort": "info",
-   "tekst": "2026-12-23-5 online op instagram: Hebreeën 13:15"
-  },
-  {
    "t": "2026-12-23T12:17:34",
    "soort": "info",
    "tekst": "2026-12-23-5 online op facebook: Hebreeën 13:15"
@@ -49690,6 +49684,21 @@
    "t": "2026-12-25T14:34:39",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 26 en 27 dec gecontroleerd (zelfstandig gemaakt), reserveverzen 27 dec ingevuld"
+  },
+  {
+   "t": "2026-12-25T17:46:44",
+   "soort": "info",
+   "tekst": "2026-12-25-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-25T17:46:44",
+   "soort": "info",
+   "tekst": "2026-12-25-4 online op instagram: Psalm 31:15"
+  },
+  {
+   "t": "2026-12-25T17:46:57",
+   "soort": "info",
+   "tekst": "2026-12-25-2 online op facebook: Psalm 22:5"
   }
  ],
  "recente_fouten": [],
@@ -49834,9 +49843,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-25T12:17",
+   "ok": "2026-12-25T17:46",
    "laatst_ok": true,
-   "detail": "Spreuken 1:33 geplaatst",
+   "detail": "Psalm 31:15 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -49869,9 +49878,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-25T12:17",
+   "ok": "2026-12-25T17:46",
    "laatst_ok": true,
-   "detail": "Psalm 31:15 geplaatst",
+   "detail": "Psalm 22:5 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -50217,7 +50226,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 31,
+   "posts": 32,
    "reach": 4087,
    "views": 4618,
    "likes": 149,
@@ -56149,8 +56158,8 @@
      },
      {
       "optie": "postit",
-      "online": 6,
-      "gepland": 1,
+      "online": 7,
+      "gepland": 0,
       "n": 20,
       "gem": 1.56,
       "oordeel": "waarschijnlijk beter"
@@ -56265,24 +56274,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-25-2",
-    "ref": "Psalm 22:5",
-    "datum": "2026-12-25",
-    "tijdslot": "19:00",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "bosgroen",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-25-3",
     "ref": "Psalm 139:6",
