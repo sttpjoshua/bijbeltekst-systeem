@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T12:01",
+ "gegenereerd": "2026-12-25T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1791,7 +1791,7 @@
    "ref": "Spreuken 1:33",
    "tekst": "Maar die naar Mij hoort, zal zeker wonen, en hij zal gerust zijn van de vreze des kwaads.",
    "hook": "Waar luister jij het meest naar op een dag?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "vrede_rust",
@@ -1840,8 +1840,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-25-5.mp4"
    ],
    "thumb": "thumbs/2026-12-25-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhXpg7lsKmI/",
+    "facebook": "https://www.facebook.com/1155545540626928"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1872,11 +1878,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-25T12:17+01:00",
+    "facebook": "2026-12-25T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-25T12:17+01:00"
   },
   {
    "id": "2026-12-25-4",
@@ -1931,8 +1940,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-25-4.mp4"
    ],
    "thumb": "thumbs/2026-12-25-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/2600736920431497"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1963,11 +1976,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-25T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-25T12:17+01:00"
   },
   {
    "id": "2026-12-25-3",
@@ -49104,26 +49119,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-22T20:31:19",
-   "soort": "info",
-   "tekst": "2026-12-22-2 online op facebook: Psalm 96:1"
-  },
-  {
-   "t": "2026-12-22T20:32:26",
-   "soort": "info",
-   "tekst": "2026-12-22-3 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-22T20:32:26",
-   "soort": "info",
-   "tekst": "2026-12-22-3 online op instagram: Psalm 104:33"
-  },
-  {
-   "t": "2026-12-22T21:31:03",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-22T21:45:58",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -49402,6 +49397,26 @@
    "t": "2026-12-25T09:04:50",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-27 (teksten uit de tekstbank)."
+  },
+  {
+   "t": "2026-12-25T12:17:19",
+   "soort": "info",
+   "tekst": "2026-12-25-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-25T12:17:19",
+   "soort": "info",
+   "tekst": "2026-12-25-5 online op instagram: Spreuken 1:33"
+  },
+  {
+   "t": "2026-12-25T12:17:27",
+   "soort": "info",
+   "tekst": "2026-12-25-5 online op facebook: Spreuken 1:33"
+  },
+  {
+   "t": "2026-12-25T12:17:34",
+   "soort": "info",
+   "tekst": "2026-12-25-4 online op facebook: Psalm 31:15"
   }
  ],
  "recente_fouten": [],
@@ -49546,9 +49561,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-25T06:32",
+   "ok": "2026-12-25T12:17",
    "laatst_ok": true,
-   "detail": "Lukas 2:11 geplaatst",
+   "detail": "Spreuken 1:33 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -49581,9 +49596,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-24T19:03",
+   "ok": "2026-12-25T12:17",
    "laatst_ok": true,
-   "detail": "1 Johannes 4:11 geplaatst",
+   "detail": "Psalm 31:15 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -49923,7 +49938,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
+   "posts": 31,
    "reach": 4026,
    "views": 4531,
    "likes": 146,
@@ -55895,8 +55910,8 @@
      },
      {
       "optie": "schaduw_groen",
-      "online": 6,
-      "gepland": 2,
+      "online": 7,
+      "gepland": 1,
       "n": 33,
       "gem": 1.76,
       "oordeel": "waarschijnlijk beter"
@@ -55971,32 +55986,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-25-5",
-    "ref": "Spreuken 1:33",
-    "datum": "2026-12-25",
-    "tijdslot": "12:15",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "schaduw_groen",
-      "bron": "experiment"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-25-4",
-    "ref": "Psalm 31:15",
-    "datum": "2026-12-25",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "postit",
-      "bron": "experiment"
-     }
-    ]
-   },
    {
     "id": "2026-12-25-2",
     "ref": "Psalm 22:5",
