@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-24T22:03",
+ "gegenereerd": "2026-12-25T06:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1749,8 +1749,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-25-1.mp4"
    ],
    "thumb": "thumbs/2026-12-25-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhXCCWqo-el/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1781,11 +1785,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-25T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-25T06:32+01:00"
   },
   {
    "id": "2026-12-24-5",
@@ -48607,16 +48613,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-22T19:04:53",
-   "soort": "info",
-   "tekst": "2026-12-22-2 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-22T19:04:53",
-   "soort": "info",
-   "tekst": "2026-12-22-2 online op instagram: Psalm 96:1"
-  },
-  {
    "t": "2026-12-22T19:05:02",
    "soort": "info",
    "tekst": "2026-12-22-3 online op facebook: Psalm 104:33"
@@ -48905,6 +48901,16 @@
    "t": "2026-12-24T21:45:56",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-25T06:32:22",
+   "soort": "info",
+   "tekst": "2026-12-25-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-25T06:32:22",
+   "soort": "info",
+   "tekst": "2026-12-25-1 online op instagram: Lukas 2:11"
   }
  ],
  "recente_fouten": [],
@@ -49049,9 +49055,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-24T20:32",
+   "ok": "2026-12-25T06:32",
    "laatst_ok": true,
-   "detail": "Spreuken 3:3 geplaatst",
+   "detail": "Lukas 2:11 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -49078,7 +49084,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-24T22:01",
+   "ok": "2026-12-24T23:02",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
@@ -49426,21 +49432,21 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 4333,
-   "views": 4949,
-   "likes": 148,
+   "posts": 30,
+   "reach": 3705,
+   "views": 4226,
+   "likes": 137,
    "comments": 0,
    "saves": 8,
    "shares": 5
   },
   "vorige": {
    "posts": 35,
-   "reach": 4479,
-   "views": 5056,
-   "likes": 103,
+   "reach": 4551,
+   "views": 5159,
+   "likes": 104,
    "comments": 0,
-   "saves": 20,
+   "saves": 13,
    "shares": 4
   }
  },
@@ -54617,7 +54623,7 @@
   ],
   "zonder_tekst": 277,
   "mac": {
-   "t": "2026-12-24T19:10+00:00",
+   "t": "2026-12-25T02:24+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -55474,19 +55480,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-25-1",
-    "ref": "Lukas 2:11",
-    "datum": "2026-12-25",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-25-5",
     "ref": "Spreuken 1:33",
