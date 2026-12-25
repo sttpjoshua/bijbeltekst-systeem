@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:17:34",
+ "updated": "2026-12-25T12:31:36",
  "agents": {
   "verskiezer": {
    "t": "2026-12-25T09:03:27",
@@ -27,8 +27,8 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-24T12:26:58",
-   "task": "Las cijfers van 21 posts",
+   "t": "2026-12-25T12:30:06",
+   "task": "Las cijfers van 20 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 1,
   "posts_total": 237,
-  "reach_7d": 3476,
+  "reach_7d": 4112,
   "best_time": "19:00",
   "next_post": "2026-12-25T06:30:00"
  },
  "learned": "De kortere reels (sinds 13 dec, nu gemiddeld 16 s) worden ongeveer even lang bekeken (3,1 s), maar daarmee wel een groter deel van de video (ongeveer 20% tegen 16%). Een voorzichtig goed teken, nog niet zeker na een week.",
  "platforms": {
-  "instagram": 13780,
+  "instagram": 14421,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "12:31",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "12:30",
+   "msg": "Statistieken opgehaald voor 20 posts"
+  },
   {
    "t": "12:17",
    "msg": "2026-12-25-4 online op facebook: Psalm 31:15"
@@ -95,14 +103,6 @@
   {
    "t": "20:32",
    "msg": "2026-12-24-4 online op instagram: Spreuken 3:3"
-  },
-  {
-   "t": "20:32",
-   "msg": "2026-12-24-4 ook als story geplaatst"
-  },
-  {
-   "t": "20:15",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -148,7 +148,6 @@
   "totaal": 63,
   "week": 14,
   "reeks": [
-   26,
    27,
    30,
    33,
@@ -161,6 +160,7 @@
    55,
    61,
    61,
+   63,
    63
   ]
  },
@@ -168,7 +168,7 @@
   "ref": "1 Thessalonicenzen 5:18",
   "thumb": "thumbs/2026-12-20-3.jpg",
   "bereik": 208,
-  "score": 1.94,
+  "score": 1.9,
   "formaat": "video"
  },
  "snel_leren": null
