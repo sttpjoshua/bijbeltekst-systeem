@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T14:31",
+ "gegenereerd": "2026-12-25T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -911,7 +911,7 @@
    "goedgekeurd": null,
    "reeks": "Vers van de week",
    "reeks_label": "VERS VAN DE WEEK",
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 27:13",
    "caption": "Vers van de week: Voor iedereen bij wie het nu even tegenzit.\n\n\"Dankt God in alles; want dit is de wil van God in Christus Jezus over u.\"\n1 Thessalonicenzen 5:18\n\nOok op een zware dag is er iets om dankbaar voor te zijn.\n\nWaar kun jij vandaag dankbaar voor zijn, ondanks alles?",
    "uitleg": "Dank God in alle omstandigheden. Dat is wat Hij voor je wil.",
    "media": "docs/media/2026-12/2026-12-27-5.mp4",
@@ -1003,7 +1003,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 3:5",
    "caption": "Wie liet jou zien wat vertrouwen op God is?\n\n\"HEERE! Gij zijt ons geweest een Toevlucht van geslacht tot geslacht.\"\nPsalm 90:1\n\nGod is een thuis, al eeuwen.\n\nVan wie heb jij geleerd op God te vertrouwen?",
    "uitleg": "Heer, U bent ons thuis geweest, van generatie op generatie.",
    "media": "docs/media/2026-12/2026-12-27-4.mp4",
@@ -1095,7 +1095,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Job 12:12",
    "caption": "Wanneer was jij voor het laatst onder de indruk van de natuur?\n\n\"Hoe groot zijn Uw werken, o HEERE! Gij hebt ze alle met wijsheid gemaakt; het aardrijk is vol van Uw goederen.\"\nPsalm 104:24\n\nAlles met wijsheid gemaakt.\n\nWat in de natuur maakt jou stil?",
    "uitleg": "Wat zijn Gods werken groot. Alles heeft Hij met wijsheid gemaakt.",
    "media": "docs/media/2026-12/2026-12-27-3.mp4",
@@ -1187,7 +1187,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 119:151",
    "caption": "Hoe gaat het echt met jou?\n\n\"De raad in het hart eens mans is als diepe wateren; maar een man van verstand zal dien uithalen.\"\nSpreuken 20:5\n\nGoede vragen halen het diepe boven.\n\nWie stelde jou ooit precies de goede vraag?",
    "uitleg": "Wat iemand diep vanbinnen denkt, is als diep water. Een wijs mens haalt het boven.",
    "media": "docs/media/2026-12/2026-12-27-2.mp4",
@@ -1279,7 +1279,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 40:2",
    "caption": "Goedemorgen. Mag deze dag goed beginnen.\n\n\"Laat ons Zijn aangezicht tegemoet gaan met lof; laat ons Hem juichen met psalmen.\"\nPsalm 95:2\n\nGod tegemoet gaan met vreugde.\n\nWelk lied zing jij het liefst voor God?",
    "uitleg": "Laten we met dank bij Hem komen en juichen met liederen.",
    "media": "docs/media/2026-12/2026-12-27-1.mp4",
@@ -49392,16 +49392,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-23T07:46:07",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-23T09:04:04",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-25 (teksten uit de tekstbank)."
-  },
-  {
    "t": "2026-12-23T12:16:01",
    "soort": "info",
    "tekst": "2026-12-23-1 online op facebook: Johannes 1:14"
@@ -49690,6 +49680,16 @@
    "t": "2026-12-25T13:31:11",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-25T14:34:39",
+   "soort": "info",
+   "tekst": "Privé repo bibleverse-materiaal niet gekoppeld in deze run (add_repo ontbrak); GitHub Actions vult muziek zo nodig aan"
+  },
+  {
+   "t": "2026-12-25T14:34:39",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 26 en 27 dec gecontroleerd (zelfstandig gemaakt), reserveverzen 27 dec ingevuld"
   }
  ],
  "recente_fouten": [],
@@ -49885,7 +49885,7 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-24T14:34",
+   "ok": "2026-12-25T14:34",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
