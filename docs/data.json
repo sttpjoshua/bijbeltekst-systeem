@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T22:03",
+ "gegenereerd": "2026-12-26T06:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1747,8 +1747,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-26-1.mp4"
    ],
    "thumb": "thumbs/2026-12-26-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhZm3KWJDf0/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1779,11 +1783,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-26T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-26T06:32+01:00"
   },
   {
    "id": "2026-12-25-5",
@@ -49566,16 +49572,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-23T17:47:43",
-   "soort": "info",
-   "tekst": "2026-12-23-4 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-23T17:47:43",
-   "soort": "info",
-   "tekst": "2026-12-23-4 online op instagram: Psalm 103:8"
-  },
-  {
    "t": "2026-12-23T18:49:39",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -49864,6 +49860,16 @@
    "t": "2026-12-25T21:45:57",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-26T06:32:12",
+   "soort": "info",
+   "tekst": "2026-12-26-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-26T06:32:12",
+   "soort": "info",
+   "tekst": "2026-12-26-1 online op instagram: Lukas 2:14"
   }
  ],
  "recente_fouten": [],
@@ -50008,9 +50014,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-25T20:33",
+   "ok": "2026-12-26T06:32",
    "laatst_ok": true,
-   "detail": "Psalm 139:6 geplaatst",
+   "detail": "Lukas 2:14 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -50037,7 +50043,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-25T22:01",
+   "ok": "2026-12-25T23:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
@@ -50391,22 +50397,22 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 4660,
-   "views": 5256,
-   "likes": 174,
+   "posts": 30,
+   "reach": 3921,
+   "views": 4417,
+   "likes": 157,
    "comments": 0,
    "saves": 9,
-   "shares": 6
+   "shares": 5
   },
   "vorige": {
    "posts": 35,
-   "reach": 4551,
-   "views": 5159,
-   "likes": 104,
+   "reach": 4673,
+   "views": 5319,
+   "likes": 113,
    "comments": 0,
-   "saves": 13,
-   "shares": 4
+   "saves": 12,
+   "shares": 5
   }
  },
  "inzichten_data": [
@@ -55582,7 +55588,7 @@
   ],
   "zonder_tekst": 277,
   "mac": {
-   "t": "2026-12-25T20:15+00:00",
+   "t": "2026-12-26T03:20+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
