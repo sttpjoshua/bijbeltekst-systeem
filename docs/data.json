@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-26T14:31",
+ "gegenereerd": "2026-12-26T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -912,7 +912,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 24:5",
    "caption": "Welke vraag houdt jou bezig?\n\n\"Bij Hem is wijsheid en macht; Hij heeft raad en verstand.\"\nJob 12:13\n\nGod weet raad.\n\nWelke vraag zou jij God willen stellen?",
    "uitleg": "Bij God is wijsheid en kracht. Hij weet raad en begrijpt alles.",
    "media": "docs/media/2026-12/2026-12-28-5.mp4",
@@ -1004,7 +1004,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 19:20",
    "caption": "Welke klus vraagt vandaag veel van je?\n\n\"Het is God, Die mij met kracht omgordt; en Hij heeft mijn weg volkomen gemaakt.\"\nPsalm 18:33\n\nGod geeft de kracht voor vandaag.\n\nWaar heb jij vandaag kracht voor nodig?",
    "uitleg": "God geeft mij kracht als een riem om mijn middel en maakt mijn weg goed.",
    "media": "docs/media/2026-12/2026-12-28-4.mp4",
@@ -1097,7 +1097,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Klaagliederen 5:21",
    "caption": "Waar verlang jij stiekem naar?\n\n\"HEERE! Gij hebt den wens der zachtmoedigen gehoord; Gij zult hun hart sterken, Uw oor zal opmerken.\"\nPsalm 10:17\n\nGod hoort de zachte stem.\n\nWaar verlang jij op dit moment naar?",
    "uitleg": "God, U hoort wat de zachtmoedigen verlangen. U maakt hun hart sterk en luistert.",
    "media": "docs/media/2026-12/2026-12-28-3.mp4",
@@ -1190,7 +1190,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 3:13",
    "caption": "Wie leerde jou de belangrijkste lessen van je leven?\n\n\"Ik onderwijs u in den weg der wijsheid; ik doe u treden in de rechte sporen.\"\nSpreuken 4:11\n\nGod zet je op het goede spoor.\n\nWie zette jou op het goede spoor?",
    "uitleg": "Ik leer je de weg van wijsheid en zet je op het goede spoor.",
    "media": "docs/media/2026-12/2026-12-28-2.mp4",
@@ -1283,7 +1283,7 @@
    "goedgekeurd": null,
    "reeks": "Moed voor de week",
    "reeks_label": "MOED VOOR DE WEEK",
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 116:5",
    "caption": "Moed voor de week. Goedemorgen. Even dit, voor de dag begint.\n\n\"De HEERE is mijn Sterkte en Psalm, want Hij is mij tot heil geweest.\"\nPsalm 118:14\n\nGod is je kracht en je lied.\n\nWat is jouw lied over God?",
    "uitleg": "God is mijn kracht en mijn lied. Hij is mijn redding geworden.",
    "media": "docs/media/2026-12/2026-12-28-1.mp4",
@@ -50256,16 +50256,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-23T21:46:01",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-24T06:33:05",
-   "soort": "info",
-   "tekst": "2026-12-24-1 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-24T06:33:05",
    "soort": "info",
    "tekst": "2026-12-24-1 online op instagram: Lukas 2:10"
@@ -50554,6 +50544,16 @@
    "t": "2026-12-26T13:31:04",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-26T14:34:17",
+   "soort": "info",
+   "tekst": "Privé repo bibleverse-materiaal niet gekoppeld in deze run (add_repo ontbrak); GitHub Actions vult muziek zo nodig aan"
+  },
+  {
+   "t": "2026-12-26T14:34:17",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 27 en 28 dec gecontroleerd (zelfstandig gemaakt), reserveverzen 28 dec ingevuld"
   }
  ],
  "recente_fouten": [],
@@ -50749,9 +50749,9 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-25T14:34",
+   "ok": "2026-12-26T14:34",
    "laatst_ok": true,
-   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
+   "detail": "10 posts voor 27 en 28 dec klaargezet"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",
