@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-26T20:19",
+ "gegenereerd": "2026-12-26T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1796,7 +1796,7 @@
    "ref": "Psalm 37:5",
    "tekst": "Wentel uw weg op den HEERE, en vertrouw op Hem; Hij zal het maken.",
    "hook": "De dag is bijna om en dit vers is nog niet klaar met mij.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "hoop",
@@ -1845,10 +1845,12 @@
    ],
    "thumb": "thumbs/2026-12-26-5.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/Dha85_dBBEQ/"
+    "instagram": "https://www.instagram.com/reel/Dha85_dBBEQ/",
+    "facebook": "https://www.facebook.com/2076153579748974"
    },
    "totaal": {
     "views": 114,
@@ -1914,7 +1916,8 @@
     }
    },
    "pub": {
-    "instagram": "2026-12-26T19:04+01:00"
+    "instagram": "2026-12-26T19:04+01:00",
+    "facebook": "2026-12-26T20:31+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2082,7 +2085,7 @@
    "ref": "2 Petrus 3:13",
    "tekst": "Maar wij verwachten, naar Zijn belofte, nieuwe hemelen en een nieuwe aarde, in dewelke gerechtigheid woont.",
    "hook": "Waar verlang jij het meest naar?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "hoop",
@@ -2131,10 +2134,12 @@
    ],
    "thumb": "thumbs/2026-12-26-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/4334207250043499"
+    "facebook": "https://www.facebook.com/4334207250043499",
+    "instagram": "https://www.instagram.com/reel/DhbG_g8pnYE/"
    },
    "totaal": {
     "views": 0,
@@ -2198,7 +2203,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-26T19:04+01:00"
+    "facebook": "2026-12-26T19:04+01:00",
+    "instagram": "2026-12-26T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -50443,21 +50449,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-24T12:29:05",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "2026-12-24T13:31:09",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-24T14:34:27",
-   "soort": "info",
-   "tekst": "Privé repo bibleverse-materiaal niet gekoppeld in deze run (add_repo ontbrak); GitHub Actions vult muziek zo nodig aan"
-  },
-  {
    "t": "2026-12-24T14:34:28",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 25 en 26 dec gecontroleerd (zelfstandig gemaakt), reserveverzen 26 dec ingevuld"
@@ -50741,6 +50732,21 @@
    "t": "2026-12-26T20:16:02",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-26T20:31:14",
+   "soort": "info",
+   "tekst": "2026-12-26-5 online op facebook: Psalm 37:5"
+  },
+  {
+   "t": "2026-12-26T20:32:23",
+   "soort": "info",
+   "tekst": "2026-12-26-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-26T20:32:23",
+   "soort": "info",
+   "tekst": "2026-12-26-3 online op instagram: 2 Petrus 3:13"
   }
  ],
  "recente_fouten": [],
@@ -50885,9 +50891,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-26T19:04",
+   "ok": "2026-12-26T20:32",
    "laatst_ok": true,
-   "detail": "Psalm 37:5 geplaatst",
+   "detail": "2 Petrus 3:13 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -50920,9 +50926,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-26T19:04",
+   "ok": "2026-12-26T20:31",
    "laatst_ok": true,
-   "detail": "2 Petrus 3:13 geplaatst",
+   "detail": "Psalm 37:5 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -51274,10 +51280,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
-   "reach": 4250,
-   "views": 4838,
-   "likes": 171,
+   "posts": 35,
+   "reach": 4318,
+   "views": 4952,
+   "likes": 176,
    "comments": 0,
    "saves": 10,
    "shares": 6
@@ -57182,8 +57188,8 @@
      },
      {
       "optie": "bosgroen",
-      "online": 10,
-      "gepland": 7,
+      "online": 12,
+      "gepland": 5,
       "n": 27,
       "gem": 1.58,
       "oordeel": "waarschijnlijk beter"
