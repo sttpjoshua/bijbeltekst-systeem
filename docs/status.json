@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:45:57",
+ "updated": "2026-12-26T11:58:21",
  "agents": {
   "verskiezer": {
    "t": "2026-12-26T09:03:50",
@@ -27,8 +27,8 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-25T12:30:06",
-   "task": "Las cijfers van 20 posts",
+   "t": "2026-12-26T11:57:15",
+   "task": "Las cijfers van 15 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 0,
   "posts_total": 241,
-  "reach_7d": 3491,
+  "reach_7d": 4163,
   "best_time": "19:00",
   "next_post": "2026-12-26T06:30:00"
  },
  "learned": "De kortere reels (sinds 13 dec, nu gemiddeld 16 s) worden ongeveer even lang bekeken (3,1 s), maar daarmee wel een groter deel van de video (ongeveer 20% tegen 16%). Een voorzichtig goed teken, nog niet zeker na een week.",
  "platforms": {
-  "instagram": 14421,
+  "instagram": 15100,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "11:58",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "11:57",
+   "msg": "Statistieken opgehaald voor 15 posts"
+  },
   {
    "t": "09:05",
    "msg": "Zelfstandig 5 posts klaargezet voor 2026-12-28 (teksten uit de tekstbank)."
@@ -95,14 +103,6 @@
   {
    "t": "19:04",
    "msg": "2026-12-25-2 online op instagram: Psalm 22:5"
-  },
-  {
-   "t": "19:04",
-   "msg": "2026-12-25-2 ook als story geplaatst"
-  },
-  {
-   "t": "19:03",
-   "msg": "2026-12-25-1 online op facebook: Lukas 2:11"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 63,
+  "ig": 64,
   "fb": 0,
-  "totaal": 63,
-  "week": 14,
+  "totaal": 64,
+  "week": 15,
   "reeks": [
-   27,
    30,
    33,
    36,
@@ -161,14 +160,15 @@
    61,
    61,
    63,
-   63
+   63,
+   64
   ]
  },
  "top_post": {
   "ref": "1 Thessalonicenzen 5:18",
   "thumb": "thumbs/2026-12-20-3.jpg",
   "bereik": 209,
-  "score": 1.9,
+  "score": 1.89,
   "formaat": "video"
  },
  "snel_leren": null
