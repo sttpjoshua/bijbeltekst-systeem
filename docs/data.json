@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-26T17:31",
+ "gegenereerd": "2026-12-26T17:47",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2111,7 +2111,7 @@
    "ref": "Psalm 27:10",
    "tekst": "Want mijn vader en mijn moeder hebben mij verlaten, maar de HEERE zal mij aannemen.",
    "hook": "Voel jij je weleens alleen gelaten?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "moed",
@@ -2159,8 +2159,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-26-2.mp4"
    ],
    "thumb": "thumbs/2026-12-26-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dha0E2cNmQd/",
+    "facebook": "https://www.facebook.com/949470041493852"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2191,11 +2197,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-26T17:47+01:00",
+    "facebook": "2026-12-26T17:47+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-26T17:47+01:00"
   },
   {
    "id": "2026-12-26-1",
@@ -50256,21 +50265,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-24T06:33:05",
-   "soort": "info",
-   "tekst": "2026-12-24-1 online op instagram: Lukas 2:10"
-  },
-  {
-   "t": "2026-12-24T06:33:15",
-   "soort": "info",
-   "tekst": "2026-12-24-4 online op facebook: Spreuken 3:3"
-  },
-  {
-   "t": "2026-12-24T07:45:59",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
    "t": "2026-12-24T09:04:53",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-26 (teksten uit de tekstbank)."
@@ -50554,6 +50548,21 @@
    "t": "2026-12-26T14:34:17",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 27 en 28 dec gecontroleerd (zelfstandig gemaakt), reserveverzen 28 dec ingevuld"
+  },
+  {
+   "t": "2026-12-26T17:47:47",
+   "soort": "info",
+   "tekst": "2026-12-26-2 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-26T17:47:47",
+   "soort": "info",
+   "tekst": "2026-12-26-2 online op instagram: Psalm 27:10"
+  },
+  {
+   "t": "2026-12-26T17:47:54",
+   "soort": "info",
+   "tekst": "2026-12-26-2 online op facebook: Psalm 27:10"
   }
  ],
  "recente_fouten": [],
@@ -50698,9 +50707,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-26T12:17",
+   "ok": "2026-12-26T17:47",
    "laatst_ok": true,
-   "detail": "Spreuken 16:16 geplaatst",
+   "detail": "Psalm 27:10 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -50733,9 +50742,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-25T20:33",
+   "ok": "2026-12-26T17:47",
    "laatst_ok": true,
-   "detail": "Psalm 139:6 geplaatst",
+   "detail": "Psalm 27:10 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -51087,7 +51096,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
+   "posts": 31,
    "reach": 3956,
    "views": 4441,
    "likes": 158,
@@ -56995,8 +57004,8 @@
      },
      {
       "optie": "bosgroen",
-      "online": 8,
-      "gepland": 9,
+      "online": 9,
+      "gepland": 8,
       "n": 25,
       "gem": 1.63,
       "oordeel": "waarschijnlijk beter"
@@ -57135,24 +57144,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-26-2",
-    "ref": "Psalm 27:10",
-    "datum": "2026-12-26",
-    "tijdslot": "17:45",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "bosgroen",
-      "bron": "experiment"
-     },
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-26-5",
     "ref": "Psalm 37:5",
