@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-26T12:01",
+ "gegenereerd": "2026-12-26T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1936,8 +1936,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-26-4.mp4"
    ],
    "thumb": "thumbs/2026-12-26-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhaOT0murFX/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1968,11 +1972,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-26T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-26T12:17+01:00"
   },
   {
    "id": "2026-12-26-3",
@@ -50217,16 +50223,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-23T20:16:01",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-23T20:33:04",
-   "soort": "info",
-   "tekst": "2026-12-23-3 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-23T20:33:04",
    "soort": "info",
    "tekst": "2026-12-23-3 online op instagram: 2 Korinthe 9:15"
@@ -50515,6 +50511,16 @@
    "t": "2026-12-26T11:58:21",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-26T12:17:06",
+   "soort": "info",
+   "tekst": "2026-12-26-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-26T12:17:06",
+   "soort": "info",
+   "tekst": "2026-12-26-4 online op instagram: Spreuken 16:16"
   }
  ],
  "recente_fouten": [],
@@ -50659,9 +50665,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-26T06:32",
+   "ok": "2026-12-26T12:17",
    "laatst_ok": true,
-   "detail": "Lukas 2:14 geplaatst",
+   "detail": "Spreuken 16:16 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -57096,19 +57102,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-26-4",
-    "ref": "Spreuken 16:16",
-    "datum": "2026-12-26",
-    "tijdslot": "12:15",
-    "tests": [
-     {
-      "dimensie": "huisstijl",
-      "optie": "bosgroen",
-      "bron": "experiment"
-     }
-    ]
-   },
    {
     "id": "2026-12-26-2",
     "ref": "Psalm 27:10",
