@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-27T12:10",
+ "gegenereerd": "2026-12-27T12:17",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1799,7 +1799,7 @@
    "ref": "1 Thessalonicenzen 5:18",
    "tekst": "Dankt God in alles; want dit is de wil van God in Christus Jezus over u.",
    "hook": "Vers van de week: Voor iedereen bij wie het nu even tegenzit.",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "dankbaarheid",
@@ -1847,8 +1847,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-27-5.mp4"
    ],
    "thumb": "thumbs/2026-12-27-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhczJ9QCJ5S/",
+    "facebook": "https://www.facebook.com/1684432820014874"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1879,11 +1885,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-27T12:17+01:00",
+    "facebook": "2026-12-27T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-27T12:17+01:00"
   },
   {
    "id": "2026-12-27-4",
@@ -2068,8 +2077,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-27-3.mp4"
    ],
    "thumb": "thumbs/2026-12-27-3.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1169946559134707"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2100,11 +2113,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-27T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-27T12:17+01:00"
   },
   {
    "id": "2026-12-27-2",
@@ -2160,8 +2175,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-27-2.mp4"
    ],
    "thumb": "thumbs/2026-12-27-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/1525812919463607"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2192,11 +2211,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-27T12:17+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-27T12:17+01:00"
   },
   {
    "id": "2026-12-27-1",
@@ -51205,31 +51226,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-24T21:45:56",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-25T06:32:22",
-   "soort": "info",
-   "tekst": "2026-12-25-1 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-25T06:32:22",
-   "soort": "info",
-   "tekst": "2026-12-25-1 online op instagram: Lukas 2:11"
-  },
-  {
-   "t": "2026-12-25T07:46:07",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-25T09:04:50",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-27 (teksten uit de tekstbank)."
-  },
-  {
    "t": "2026-12-25T12:17:19",
    "soort": "info",
    "tekst": "2026-12-25-5 ook als story geplaatst"
@@ -51503,6 +51499,31 @@
    "t": "2026-12-27T12:10:00",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-27T12:17:38",
+   "soort": "info",
+   "tekst": "2026-12-27-5 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-27T12:17:38",
+   "soort": "info",
+   "tekst": "2026-12-27-5 online op instagram: 1 Thessalonicenzen 5:18"
+  },
+  {
+   "t": "2026-12-27T12:17:45",
+   "soort": "info",
+   "tekst": "2026-12-27-5 online op facebook: 1 Thessalonicenzen 5:18"
+  },
+  {
+   "t": "2026-12-27T12:17:51",
+   "soort": "info",
+   "tekst": "2026-12-27-2 online op facebook: Spreuken 20:5"
+  },
+  {
+   "t": "2026-12-27T12:17:57",
+   "soort": "info",
+   "tekst": "2026-12-27-3 online op facebook: Psalm 104:24"
   }
  ],
  "recente_fouten": [],
@@ -51647,9 +51668,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-27T06:32",
+   "ok": "2026-12-27T12:17",
    "laatst_ok": true,
-   "detail": "Psalm 95:2 geplaatst",
+   "detail": "1 Thessalonicenzen 5:18 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -51682,9 +51703,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-27T06:32",
+   "ok": "2026-12-27T12:17",
    "laatst_ok": true,
-   "detail": "Psalm 90:1 geplaatst",
+   "detail": "Psalm 104:24 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -52042,7 +52063,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 30,
+   "posts": 31,
    "reach": 3895,
    "views": 4361,
    "likes": 161,
@@ -57918,8 +57939,8 @@
      },
      {
       "optie": "situatie",
-      "online": 0,
-      "gepland": 6,
+      "online": 1,
+      "gepland": 5,
       "n": 80,
       "gem": 1.32,
       "oordeel": "waarschijnlijk beter"
@@ -57994,32 +58015,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-27-2",
-    "ref": "Spreuken 20:5",
-    "datum": "2026-12-27",
-    "tijdslot": "19:00",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
-   {
-    "id": "2026-12-27-3",
-    "ref": "Psalm 104:24",
-    "datum": "2026-12-27",
-    "tijdslot": "20:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-28-1",
     "ref": "Psalm 118:14",
