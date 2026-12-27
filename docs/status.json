@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:04:35",
+ "updated": "2026-12-27T06:32:54",
  "agents": {
   "verskiezer": {
    "t": "2026-12-26T09:03:50",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-26T20:32:23",
-   "task": "Postte 2 Petrus 3:13 op instagram",
+   "t": "2026-12-27T06:32:54",
+   "task": "Postte Psalm 90:1 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,9 +38,9 @@
   }
  },
  "stats": {
-  "posts_today": 5,
+  "posts_today": 0,
   "posts_total": 246,
-  "reach_7d": 4163,
+  "reach_7d": 3539,
   "best_time": "19:00",
   "next_post": "2026-12-27T06:30:00"
  },
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:32",
+   "msg": "2026-12-27-4 online op facebook: Psalm 90:1"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-27-1 online op instagram: Psalm 95:2"
+  },
+  {
+   "t": "06:32",
+   "msg": "2026-12-27-1 ook als story geplaatst"
+  },
   {
    "t": "21:46",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -91,18 +103,6 @@
   {
    "t": "19:04",
    "msg": "2026-12-26-5 ook als story geplaatst"
-  },
-  {
-   "t": "19:03",
-   "msg": "2026-12-26-4 online op facebook: Spreuken 16:16"
-  },
-  {
-   "t": "19:02",
-   "msg": "2026-12-26-1 online op facebook: Lukas 2:14"
-  },
-  {
-   "t": "19:02",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -146,7 +146,7 @@
   "ig": 64,
   "fb": 0,
   "totaal": 64,
-  "week": 15,
+  "week": 14,
   "reeks": [
    30,
    33,
