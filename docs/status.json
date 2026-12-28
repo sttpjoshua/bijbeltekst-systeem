@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:16:08",
+ "updated": "2026-12-28T13:20:43",
  "agents": {
   "verskiezer": {
    "t": "2026-12-28T09:03:50",
@@ -22,8 +22,8 @@
    "state": "done"
   },
   "controller": {
-   "t": "2026-12-28T09:05:13",
-   "task": "Posts klaargezet uit de tekstbank",
+   "t": "2026-12-28T13:20:08",
+   "task": "Controleerde de verbindingen",
    "state": "done"
   },
   "analist": {
@@ -57,6 +57,22 @@
  ],
  "log": [
   {
+   "t": "13:20",
+   "msg": "Statistieken lezen werkt"
+  },
+  {
+   "t": "13:20",
+   "msg": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
+  },
+  {
+   "t": "13:20",
+   "msg": "Token heeft alle rechten, ook voor statistieken"
+  },
+  {
+   "t": "13:20",
+   "msg": "Verbinding met Instagram werkt (@bibleverse_nl)"
+  },
+  {
    "t": "12:17",
    "msg": "2026-12-28-5 online op instagram: Job 12:13"
   },
@@ -87,22 +103,6 @@
   {
    "t": "06:32",
    "msg": "2026-12-28-1 ook als story geplaatst"
-  },
-  {
-   "t": "21:41",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "21:31",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "20:33",
-   "msg": "2026-12-27-3 online op instagram: Psalm 104:24"
-  },
-  {
-   "t": "20:33",
-   "msg": "2026-12-27-3 ook als story geplaatst"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 64,
+  "ig": 65,
   "fb": 0,
-  "totaal": 64,
-  "week": 9,
+  "totaal": 65,
+  "week": 10,
   "reeks": [
-   33,
    36,
    42,
    47,
@@ -161,7 +160,8 @@
    63,
    63,
    64,
-   64
+   64,
+   65
   ]
  },
  "top_post": {

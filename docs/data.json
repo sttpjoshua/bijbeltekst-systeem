@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-28T13:16",
+ "gegenereerd": "2026-12-28T13:20",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2439,7 +2439,7 @@
     "comments": 2,
     "shares": 0,
     "saves": 1,
-    "follows": 0
+    "follows": 0.2
    },
    "per_platform": {
     "instagram": {
@@ -2449,7 +2449,8 @@
      "comments": 2,
      "shares": 0,
      "saves": 1,
-     "follows": null,
+     "follows": 0.2,
+     "follows_geschat": true,
      "t": "2026-12-28T13:01+01:00"
     },
     "facebook": {
@@ -2594,7 +2595,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "follows": 0
+    "follows": 0.2
    },
    "per_platform": {
     "facebook": {
@@ -2614,7 +2615,8 @@
      "comments": 0,
      "shares": 0,
      "saves": 0,
-     "follows": null,
+     "follows": 0.21,
+     "follows_geschat": true,
      "t": "2026-12-28T13:01+01:00"
     }
    },
@@ -2749,7 +2751,7 @@
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "follows": 0
+    "follows": 0.2
    },
    "per_platform": {
     "facebook": {
@@ -2769,7 +2771,8 @@
      "comments": 0,
      "shares": 1,
      "saves": 0,
-     "follows": null,
+     "follows": 0.21,
+     "follows_geschat": true,
      "t": "2026-12-28T13:01+01:00"
     }
    },
@@ -2904,7 +2907,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "follows": 0
+    "follows": 0.2
    },
    "per_platform": {
     "facebook": {
@@ -2924,7 +2927,8 @@
      "comments": 0,
      "shares": 0,
      "saves": 0,
-     "follows": null,
+     "follows": 0.19,
+     "follows_geschat": true,
      "t": "2026-12-28T13:01+01:00"
     }
    },
@@ -3059,7 +3063,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "follows": 0
+    "follows": 0.2
    },
    "per_platform": {
     "instagram": {
@@ -3069,7 +3073,8 @@
      "comments": 0,
      "shares": 0,
      "saves": 0,
-     "follows": null,
+     "follows": 0.19,
+     "follows_geschat": true,
      "t": "2026-12-28T13:01+01:00"
     },
     "facebook": {
@@ -52166,26 +52171,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-26T06:32:12",
-   "soort": "info",
-   "tekst": "2026-12-26-1 online op instagram: Lukas 2:14"
-  },
-  {
-   "t": "2026-12-26T07:46:19",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-26T09:05:48",
-   "soort": "info",
-   "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-28 (teksten uit de tekstbank)."
-  },
-  {
-   "t": "2026-12-26T11:57:15",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 15 posts"
-  },
-  {
    "t": "2026-12-26T11:58:21",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
@@ -52464,6 +52449,26 @@
    "t": "2026-12-28T12:17:08",
    "soort": "info",
    "tekst": "2026-12-28-5 online op instagram: Job 12:13"
+  },
+  {
+   "t": "2026-12-28T13:20:08",
+   "soort": "info",
+   "tekst": "Verbinding met Instagram werkt (@bibleverse_nl)"
+  },
+  {
+   "t": "2026-12-28T13:20:09",
+   "soort": "info",
+   "tekst": "Token heeft alle rechten, ook voor statistieken"
+  },
+  {
+   "t": "2026-12-28T13:20:09",
+   "soort": "info",
+   "tekst": "Verbinding met Facebook-pagina werkt (Bibleversenl)"
+  },
+  {
+   "t": "2026-12-28T13:20:11",
+   "soort": "info",
+   "tekst": "Statistieken lezen werkt"
   }
  ],
  "recente_fouten": [],
@@ -52648,20 +52653,20 @@
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
-   "ok": "2026-12-27T12:09",
+   "ok": "2026-12-28T13:20",
    "laatst_ok": true,
-   "detail": "64 volgers"
+   "detail": "65 volgers"
   },
   "sleutel_instagram": {
    "verloopt": "nooit",
    "geldig": true,
-   "ok": "2026-12-27T12:09",
+   "ok": "2026-12-28T13:20",
    "laatst_ok": true
   },
   "sleutel_facebook": {
    "verloopt": "nooit",
    "geldig": true,
-   "ok": "2026-12-27T12:09",
+   "ok": "2026-12-28T13:20",
    "laatst_ok": true
   },
   "materiaal_actions": {
@@ -52688,7 +52693,7 @@
    "detail": "19 nieuwe metingen"
   },
   "zelftest": {
-   "ok": "2026-12-21T12:09",
+   "ok": "2026-12-28T13:20",
    "laatst_ok": true,
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
@@ -52734,7 +52739,7 @@
    "detail": "analyse gedaan"
   },
   "facebook_pagina": {
-   "ok": "2026-12-27T12:09",
+   "ok": "2026-12-28T13:20",
    "laatst_ok": true,
    "detail": "0 volgers"
   }
@@ -53032,6 +53037,12 @@
    "datum": "2026-12-27",
    "instagram": 64,
    "ig_posts": 248,
+   "facebook": 0
+  },
+  {
+   "datum": "2026-12-28",
+   "instagram": 65,
+   "ig_posts": 254,
    "facebook": 0
   }
  ],
@@ -57685,9 +57696,7 @@
      "ref": "1 Johannes 4:18"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #vrees bestaat niet of is te vaag"
-    ]
+    "fouten": []
    },
    {
     "id": "II_Timothy-1-7-7",
@@ -57716,9 +57725,7 @@
      "ref": "2 Timotheüs 1:7"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #vrees bestaat niet of is te vaag"
-    ]
+    "fouten": []
    },
    {
     "id": "Isaiah-43-19-19",
@@ -57859,9 +57866,7 @@
      "ref": "Spreuken 15:1"
     },
     "t": "2026-11-22T14:02+00:00",
-    "fouten": [
-     "hashtag #reactie bestaat niet of is te vaag"
-    ]
+    "fouten": []
    }
   ],
   "noor": [
