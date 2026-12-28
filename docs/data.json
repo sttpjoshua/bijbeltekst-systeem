@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-28T07:31",
+ "gegenereerd": "2026-12-28T07:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1575,8 +1575,27 @@
    "links": {
     "facebook": "https://www.facebook.com/1821105945846243"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "strategie",
@@ -1604,7 +1623,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "facebook": "2026-12-28T06:32+01:00"
    },
@@ -1767,9 +1798,30 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DhewcPKBvvM/"
    },
-   "totaal": {},
-   "per_platform": {},
-   "score": {},
+   "totaal": {
+    "views": 23,
+    "reach": 20,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 23,
+     "reach": 20,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
+   "score": {
+    "instagram": 0.69
+   },
    "keuzebron": {
     "huisstijl": "ochtend",
     "thema": "reeks",
@@ -1796,7 +1848,19 @@
     "tijdslot": "reeks",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 23,
+      "reach": 20,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-28T06:32+01:00"
    },
@@ -1899,7 +1963,7 @@
     }
    },
    "score": {
-    "instagram": 1.38
+    "instagram": 1.46
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2054,7 +2118,7 @@
     }
    },
    "score": {
-    "instagram": 0.88
+    "instagram": 0.92
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2209,7 +2273,7 @@
     }
    },
    "score": {
-    "instagram": 1.08
+    "instagram": 1.17
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2364,7 +2428,7 @@
     }
    },
    "score": {
-    "instagram": 0.76
+    "instagram": 0.8
    },
    "keuzebron": {
     "huisstijl": "strategie",
@@ -2519,7 +2583,7 @@
     }
    },
    "score": {
-    "instagram": 0.73
+    "instagram": 0.74
    },
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -2674,7 +2738,7 @@
     }
    },
    "score": {
-    "instagram": 1.05
+    "instagram": 1.11
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -2993,7 +3057,7 @@
     }
    },
    "score": {
-    "instagram": 1.36
+    "instagram": 1.46
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -3148,7 +3212,7 @@
     }
    },
    "score": {
-    "instagram": 1.36
+    "instagram": 1.44
    },
    "keuzebron": {
     "huisstijl": "experiment",
@@ -51458,11 +51522,6 @@
   {
    "t": "2026-12-25T20:33:00",
    "soort": "info",
-   "tekst": "2026-12-25-3 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-25T20:33:00",
-   "soort": "info",
    "tekst": "2026-12-25-3 online op instagram: Psalm 139:6"
   },
   {
@@ -51754,6 +51813,11 @@
    "t": "2026-12-28T06:32:52",
    "soort": "info",
    "tekst": "2026-12-28-3 online op facebook: Psalm 10:17"
+  },
+  {
+   "t": "2026-12-28T07:46:10",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -51797,7 +51861,7 @@
   "weekdag": [
    {
     "optie": "zaterdag",
-    "gem": 1.18,
+    "gem": 1.19,
     "n": 36
    },
    {
@@ -51807,13 +51871,13 @@
    },
    {
     "optie": "vrijdag",
-    "gem": 1.14,
+    "gem": 1.15,
     "n": 35
    },
    {
     "optie": "maandag",
-    "gem": 1.01,
-    "n": 35
+    "gem": 1.0,
+    "n": 36
    },
    {
     "optie": "dinsdag",
@@ -51821,21 +51885,21 @@
     "n": 35
    },
    {
-    "optie": "donderdag",
+    "optie": "woensdag",
     "gem": 0.93,
     "n": 35
    },
    {
-    "optie": "woensdag",
-    "gem": 0.92,
+    "optie": "donderdag",
+    "gem": 0.93,
     "n": 35
    }
   ],
   "tijd_ig": [
    {
     "optie": "06:30",
-    "gem": 1.63,
-    "n": 21
+    "gem": 1.6,
+    "n": 22
    },
    {
     "optie": "19:00",
@@ -51844,7 +51908,7 @@
    },
    {
     "optie": "20:30",
-    "gem": 1.14,
+    "gem": 1.15,
     "n": 50
    },
    {
@@ -51869,7 +51933,7 @@
    },
    {
     "optie": "07:30",
-    "gem": 0.57,
+    "gem": 0.56,
     "n": 7
    }
   ],
@@ -51878,7 +51942,7 @@
    {
     "optie": "video",
     "gem": 1.28,
-    "n": 189
+    "n": 190
    },
    {
     "optie": "carrousel",
@@ -52369,8 +52433,8 @@
     },
     {
      "optie": "papier_blauw",
-     "gem": 1.37,
-     "n": 15,
+     "gem": 1.33,
+     "n": 16,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52398,15 +52462,15 @@
      "oordeel": "geen duidelijk verschil"
     },
     {
-     "optie": "schaduw_rood",
-     "gem": 0.83,
-     "n": 9,
+     "optie": "papier_rood",
+     "gem": 0.84,
+     "n": 8,
      "oordeel": "geen duidelijk verschil"
     },
     {
-     "optie": "papier_rood",
+     "optie": "schaduw_rood",
      "gem": 0.83,
-     "n": 8,
+     "n": 9,
      "oordeel": "geen duidelijk verschil"
     },
     {
@@ -52452,7 +52516,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 250
+   "metingen": 251
   },
   {
    "dimensie": "thema",
@@ -52471,7 +52535,7 @@
     },
     {
      "optie": "vertrouwen",
-     "gem": 1.09,
+     "gem": 1.1,
      "n": 23,
      "oordeel": "geen duidelijk verschil"
     },
@@ -52501,8 +52565,8 @@
     },
     {
      "optie": "moed",
-     "gem": 0.84,
-     "n": 19,
+     "gem": 0.83,
+     "n": 20,
      "oordeel": "waarschijnlijk slechter"
     },
     {
@@ -52518,7 +52582,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 251
+   "metingen": 252
   },
   {
    "dimensie": "hook_stijl",
@@ -52526,12 +52590,12 @@
     {
      "optie": "vraag",
      "gem": 1.39,
-     "n": 132,
+     "n": 133,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "herkenning",
-     "gem": 0.79,
+     "gem": 0.8,
      "n": 42,
      "oordeel": "waarschijnlijk slechter"
     },
@@ -52554,15 +52618,15 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 251
+   "metingen": 252
   },
   {
    "dimensie": "formaat",
    "opties": [
     {
      "optie": "video",
-     "gem": 1.29,
-     "n": 189,
+     "gem": 1.28,
+     "n": 190,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52572,7 +52636,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 251
+   "metingen": 252
   },
   {
    "dimensie": "uitleg_op_beeld",
@@ -52580,7 +52644,7 @@
     {
      "optie": true,
      "gem": 1.12,
-     "n": 148,
+     "n": 149,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52590,7 +52654,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 250
+   "metingen": 251
   },
   {
    "dimensie": "achtergrondbron",
@@ -52604,11 +52668,11 @@
     {
      "optie": "verloop",
      "gem": 1.01,
-     "n": 174,
+     "n": 175,
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 250
+   "metingen": 251
   },
   {
    "dimensie": "boekgroep",
@@ -52616,7 +52680,7 @@
     {
      "optie": "psalmen",
      "gem": 1.13,
-     "n": 74,
+     "n": 75,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52633,7 +52697,7 @@
     },
     {
      "optie": "profeten",
-     "gem": 0.95,
+     "gem": 0.96,
      "n": 34,
      "oordeel": "geen duidelijk verschil"
     },
@@ -52650,7 +52714,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 245
+   "metingen": 246
   },
   {
    "dimensie": "lengte",
@@ -52658,7 +52722,7 @@
     {
      "optie": "kort",
      "gem": 1.13,
-     "n": 83,
+     "n": 84,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52674,25 +52738,25 @@
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 245
+   "metingen": 246
   },
   {
    "dimensie": "bron",
    "opties": [
     {
      "optie": "ontdekking",
-     "gem": 1.13,
+     "gem": 1.14,
      "n": 53,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "bekend",
      "gem": 1.01,
-     "n": 192,
+     "n": 193,
      "oordeel": "geen duidelijk verschil"
     }
    ],
-   "metingen": 245
+   "metingen": 246
   },
   {
    "dimensie": "vraag_onderaan",
@@ -52700,7 +52764,7 @@
     {
      "optie": true,
      "gem": 1.08,
-     "n": 182,
+     "n": 183,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52710,25 +52774,25 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 245
+   "metingen": 246
   },
   {
    "dimensie": "reel_stijl",
    "opties": [
     {
      "optie": "situatie",
-     "gem": 1.32,
+     "gem": 1.33,
      "n": 81,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "markeren",
-     "gem": 1.29,
-     "n": 103,
+     "gem": 1.28,
+     "n": 104,
      "oordeel": "waarschijnlijk beter"
     }
    ],
-   "metingen": 184
+   "metingen": 185
   },
   {
    "dimensie": "carrousel_stijl",
@@ -52754,7 +52818,7 @@
     {
      "optie": "mint",
      "gem": 1.42,
-     "n": 66,
+     "n": 67,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52782,7 +52846,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 121
+   "metingen": 122
   },
   {
    "dimensie": "markeer_achtergrond",
@@ -52790,7 +52854,7 @@
     {
      "optie": "papier",
      "gem": 1.33,
-     "n": 85,
+     "n": 86,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52812,7 +52876,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 128
+   "metingen": 129
   },
   {
    "dimensie": "markeer_streep",
@@ -52820,7 +52884,7 @@
     {
      "optie": "woord",
      "gem": 1.16,
-     "n": 99,
+     "n": 100,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52830,7 +52894,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 128
+   "metingen": 129
   },
   {
    "dimensie": "markeer_opening",
@@ -52838,7 +52902,7 @@
     {
      "optie": "vers",
      "gem": 1.22,
-     "n": 86,
+     "n": 87,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52848,7 +52912,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 128
+   "metingen": 129
   },
   {
    "dimensie": "reel_plaatsing",
@@ -52898,11 +52962,11 @@
     {
      "optie": "geen",
      "gem": 1.3,
-     "n": 184,
+     "n": 185,
      "oordeel": "waarschijnlijk beter"
     }
    ],
-   "metingen": 184
+   "metingen": 185
   },
   {
    "dimensie": "opening",
@@ -52934,7 +52998,7 @@
     {
      "optie": "mix",
      "gem": 1.35,
-     "n": 143,
+     "n": 144,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -52950,7 +53014,7 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 225
+   "metingen": 226
   },
   {
    "dimensie": "toon",
@@ -52958,25 +53022,25 @@
     {
      "optie": "standaard",
      "gem": 1.21,
-     "n": 126,
+     "n": 127,
      "oordeel": "waarschijnlijk beter"
     },
     {
      "optie": "noor",
-     "gem": 1.16,
+     "gem": 1.17,
      "n": 19,
      "oordeel": "waarschijnlijk beter"
     }
    ],
-   "metingen": 145
+   "metingen": 146
   },
   {
    "dimensie": "tijdslot",
    "opties": [
     {
      "optie": "06:30",
-     "gem": 1.69,
-     "n": 21,
+     "gem": 1.65,
+     "n": 22,
      "oordeel": "waarschijnlijk beter"
     },
     {
@@ -53022,11 +53086,11 @@
      "oordeel": "waarschijnlijk slechter"
     }
    ],
-   "metingen": 251
+   "metingen": 252
   }
  ],
  "min_posts_voor_leren": 6,
- "gemeten_posts": 251,
+ "gemeten_posts": 252,
  "snel_leren": null,
  "voorraad": {
   "verzen": {
@@ -58206,15 +58270,15 @@
       "online": 2,
       "gepland": 4,
       "n": 81,
-      "gem": 1.32,
+      "gem": 1.33,
       "oordeel": "waarschijnlijk beter"
      },
      {
       "optie": "markeren",
       "online": 3,
       "gepland": 6,
-      "n": 103,
-      "gem": 1.29,
+      "n": 104,
+      "gem": 1.28,
       "oordeel": "waarschijnlijk beter"
      }
     ]
@@ -58230,13 +58294,13 @@
    {
     "dimensie": "hashtag_stijl",
     "optie": "mix",
-    "n": 143,
+    "n": 144,
     "voorkeur": true
    },
    {
     "dimensie": "hook_stijl",
     "optie": "vraag",
-    "n": 132,
+    "n": 133,
     "voorkeur": true
    },
    {
@@ -58248,19 +58312,19 @@
    {
     "dimensie": "reel_haak",
     "optie": "geen",
-    "n": 184,
+    "n": 185,
     "voorkeur": true
    },
    {
     "dimensie": "uitleg_op_beeld",
     "optie": true,
-    "n": 148,
+    "n": 149,
     "voorkeur": true
    },
    {
     "dimensie": "vraag_onderaan",
     "optie": true,
-    "n": 182,
+    "n": 183,
     "voorkeur": true
    }
   ],
