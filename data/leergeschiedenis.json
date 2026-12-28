@@ -2969,5 +2969,150 @@
     "noor": 1.213
    }
   }
+ },
+ {
+  "datum": "2026-12-28",
+  "versie": 23,
+  "gewichten": {
+   "huisstijl": {
+    "avond": 0.734,
+    "zand": 0.61,
+    "salie": 0.972,
+    "zonsopgang": 0.632,
+    "hemelsblauw": 0.891,
+    "paars": 0.607,
+    "roze": 0.738,
+    "bosgroen": 1.564,
+    "mint": 0.758,
+    "perzik": 0.88,
+    "papier_rood": 0.895,
+    "papier_groen": 0.934,
+    "papier_blauw": 1.266,
+    "schaduw_rood": 0.89,
+    "schaduw_groen": 1.582,
+    "schaduw_blauw": 1.3,
+    "postit": 1.438
+   },
+   "thema": {
+    "troost": 0.971,
+    "moed": 0.861,
+    "liefde": 1.181,
+    "hoop": 1.04,
+    "vertrouwen": 1.082,
+    "wijsheid": 0.874,
+    "humor_herkenbaar": 0.816,
+    "dankbaarheid": 1.243,
+    "identiteit": 0.98,
+    "vrede_rust": 0.859
+   },
+   "hook_stijl": {
+    "vraag": 1.383,
+    "herkenning": 0.814,
+    "uitdaging": 0.733,
+    "rustig": 0.728,
+    "geen": 0.549
+   },
+   "formaat": {
+    "video": 1.292,
+    "carrousel": 0.363
+   },
+   "uitleg_op_beeld": {
+    "True": 1.12,
+    "False": 0.906
+   },
+   "achtergrondbron": {
+    "verloop": 1.011,
+    "beeld": 1.133
+   },
+   "boekgroep": {
+    "psalmen": 1.121,
+    "spreuken": 0.889,
+    "wijsheid": 0.921,
+    "profeten": 0.962,
+    "evangelien": 1.091,
+    "brieven": 1.026
+   },
+   "lengte": {
+    "kort": 1.124,
+    "middel": 0.985,
+    "lang": 1.004
+   },
+   "bron": {
+    "bekend": 1.009,
+    "ontdekking": 1.127
+   },
+   "vraag_onderaan": {
+    "True": 1.079,
+    "False": 0.97
+   },
+   "reel_stijl": {
+    "klassiek": 1.0,
+    "kinetisch": 1.0,
+    "beeld": 1.0,
+    "situatie": 1.31,
+    "markeren": 1.304
+   },
+   "carrousel_stijl": {
+    "standaard": 0.465,
+    "markeren": 0.43
+   },
+   "reel_kleur": {
+    "abrikoos": 0.984,
+    "mint": 1.431,
+    "hemel": 0.654,
+    "roze": 0.934,
+    "goud": 0.801
+   },
+   "markeer_achtergrond": {
+    "kleur": 0.646,
+    "papier": 1.335,
+    "schaduw": 0.685,
+    "foto": 0.53
+   },
+   "markeer_streep": {
+    "regel": 0.748,
+    "woord": 1.154
+   },
+   "markeer_opening": {
+    "vers": 1.211,
+    "sterk": 0.751
+   },
+   "reel_plaatsing": {
+    "midden": 1.421,
+    "boven": 0.839
+   },
+   "reel_scene": {
+    "natuur": 1.61,
+    "dichtbij": 0.798,
+    "onderweg": 0.857
+   },
+   "reel_haak": {
+    "geen": 1.313,
+    "vraag": 1.0
+   },
+   "opening": {
+    "vers": 0.389,
+    "stopper": 0.547,
+    "verhaal": 0.443
+   },
+   "hashtag_stijl": {
+    "mix": 1.336,
+    "zoekwoord": 1.168,
+    "zonder": 1.122
+   },
+   "tijdslot": {
+    "04:00": 0.88,
+    "12:15": 0.984,
+    "17:45": 1.123,
+    "20:30": 1.141,
+    "22:00": 0.986,
+    "19:00": 1.533,
+    "06:30": 1.551
+   },
+   "toon": {
+    "standaard": 1.2,
+    "noor": 1.136
+   }
+  }
  }
 ]
