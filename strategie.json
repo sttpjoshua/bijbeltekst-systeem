@@ -1,145 +1,145 @@
 {
- "versie": 23,
+ "versie": 24,
  "bijgewerkt": "2026-12-28",
  "gewichten": {
   "huisstijl": {
-   "avond": 0.734,
-   "zand": 0.61,
-   "salie": 0.972,
-   "zonsopgang": 0.632,
-   "hemelsblauw": 0.891,
-   "paars": 0.607,
-   "roze": 0.738,
-   "bosgroen": 1.564,
-   "mint": 0.758,
-   "perzik": 0.88,
-   "papier_rood": 0.895,
-   "papier_groen": 0.934,
-   "papier_blauw": 1.266,
-   "schaduw_rood": 0.89,
-   "schaduw_groen": 1.582,
+   "avond": 0.72,
+   "zand": 0.592,
+   "salie": 0.944,
+   "zonsopgang": 0.618,
+   "hemelsblauw": 0.869,
+   "paars": 0.601,
+   "roze": 0.719,
+   "bosgroen": 1.466,
+   "mint": 0.738,
+   "perzik": 0.856,
+   "papier_rood": 0.916,
+   "papier_groen": 0.91,
+   "papier_blauw": 1.228,
+   "schaduw_rood": 0.857,
+   "schaduw_groen": 1.519,
    "schaduw_blauw": 1.3,
-   "postit": 1.438
+   "postit": 1.386
   },
   "thema": {
-   "troost": 0.971,
-   "moed": 0.861,
-   "liefde": 1.181,
-   "hoop": 1.04,
+   "troost": 0.96,
+   "moed": 0.869,
+   "liefde": 1.165,
+   "hoop": 1.041,
    "vertrouwen": 1.082,
-   "wijsheid": 0.874,
-   "humor_herkenbaar": 0.816,
-   "dankbaarheid": 1.243,
-   "identiteit": 0.98,
-   "vrede_rust": 0.859
+   "wijsheid": 0.878,
+   "humor_herkenbaar": 0.814,
+   "dankbaarheid": 1.246,
+   "identiteit": 0.978,
+   "vrede_rust": 0.853
   },
   "hook_stijl": {
-   "vraag": 1.383,
-   "herkenning": 0.814,
-   "uitdaging": 0.733,
-   "rustig": 0.728,
-   "geen": 0.549
+   "vraag": 1.347,
+   "herkenning": 0.8,
+   "uitdaging": 0.711,
+   "rustig": 0.709,
+   "geen": 0.536
   },
   "formaat": {
-   "video": 1.292,
-   "carrousel": 0.363
+   "video": 1.248,
+   "carrousel": 0.361
   },
   "uitleg_op_beeld": {
-   "True": 1.12,
-   "False": 0.906
+   "True": 1.119,
+   "False": 0.9
   },
   "achtergrondbron": {
-   "verloop": 1.011,
-   "beeld": 1.133
+   "verloop": 0.997,
+   "beeld": 1.089
   },
   "boekgroep": {
-   "psalmen": 1.121,
+   "psalmen": 1.123,
    "spreuken": 0.889,
-   "wijsheid": 0.921,
-   "profeten": 0.962,
-   "evangelien": 1.091,
-   "brieven": 1.026
+   "wijsheid": 0.911,
+   "profeten": 0.954,
+   "evangelien": 1.076,
+   "brieven": 1.027
   },
   "lengte": {
-   "kort": 1.124,
-   "middel": 0.985,
-   "lang": 1.004
+   "kort": 1.131,
+   "middel": 0.977,
+   "lang": 0.996
   },
   "bron": {
-   "bekend": 1.009,
-   "ontdekking": 1.127
+   "bekend": 1.001,
+   "ontdekking": 1.14
   },
   "vraag_onderaan": {
-   "True": 1.079,
+   "True": 1.075,
    "False": 0.97
   },
   "reel_stijl": {
    "klassiek": 1.0,
    "kinetisch": 1.0,
    "beeld": 1.0,
-   "situatie": 1.31,
-   "markeren": 1.304
+   "situatie": 1.287,
+   "markeren": 1.238
   },
   "carrousel_stijl": {
-   "standaard": 0.465,
-   "markeren": 0.43
+   "standaard": 0.46,
+   "markeren": 0.429
   },
   "reel_kleur": {
-   "abrikoos": 0.984,
-   "mint": 1.431,
-   "hemel": 0.654,
-   "roze": 0.934,
-   "goud": 0.801
+   "abrikoos": 0.938,
+   "mint": 1.364,
+   "hemel": 0.637,
+   "roze": 0.905,
+   "goud": 0.784
   },
   "markeer_achtergrond": {
-   "kleur": 0.646,
-   "papier": 1.335,
-   "schaduw": 0.685,
-   "foto": 0.53
+   "kleur": 0.632,
+   "papier": 1.284,
+   "schaduw": 0.673,
+   "foto": 0.523
   },
   "markeer_streep": {
-   "regel": 0.748,
-   "woord": 1.154
+   "regel": 0.727,
+   "woord": 1.127
   },
   "markeer_opening": {
-   "vers": 1.211,
-   "sterk": 0.751
+   "vers": 1.185,
+   "sterk": 0.725
   },
   "reel_plaatsing": {
-   "midden": 1.421,
-   "boven": 0.839
+   "midden": 1.394,
+   "boven": 0.803
   },
   "reel_scene": {
-   "natuur": 1.61,
-   "dichtbij": 0.798,
-   "onderweg": 0.857
+   "natuur": 1.532,
+   "dichtbij": 0.773,
+   "onderweg": 0.815
   },
   "reel_haak": {
-   "geen": 1.313,
+   "geen": 1.265,
    "vraag": 1.0
   },
   "opening": {
-   "vers": 0.389,
-   "stopper": 0.547,
-   "verhaal": 0.443
+   "vers": 0.388,
+   "stopper": 0.542,
+   "verhaal": 0.442
   },
   "hashtag_stijl": {
-   "mix": 1.336,
+   "mix": 1.312,
    "zoekwoord": 1.168,
    "zonder": 1.122
   },
   "tijdslot": {
    "04:00": 0.88,
-   "12:15": 0.984,
-   "17:45": 1.123,
-   "20:30": 1.141,
+   "12:15": 0.966,
+   "17:45": 1.111,
+   "20:30": 1.113,
    "22:00": 0.986,
-   "19:00": 1.533,
-   "06:30": 1.551
+   "19:00": 1.501,
+   "06:30": 1.525
   },
   "toon": {
-   "standaard": 1.2,
-   "noor": 1.136
+   "standaard": 1.188,
+   "noor": 1.128
   }
  },
  "metingen": {
@@ -353,109 +353,109 @@
   "huisstijl": {
    "avond": {
     "n": 6,
-    "gem": 0.56,
+    "gem": 0.53,
     "oordeel": "waarschijnlijk slechter"
    },
    "zand": {
     "n": 26,
-    "gem": 0.55,
+    "gem": 0.53,
     "oordeel": "waarschijnlijk slechter"
    },
    "salie": {
     "n": 9,
-    "gem": 0.96,
+    "gem": 0.92,
     "oordeel": "geen duidelijk verschil"
    },
    "zonsopgang": {
     "n": 11,
-    "gem": 0.5,
+    "gem": 0.48,
     "oordeel": "waarschijnlijk slechter"
    },
    "hemelsblauw": {
     "n": 9,
-    "gem": 0.84,
+    "gem": 0.81,
     "oordeel": "geen duidelijk verschil"
    },
    "paars": {
     "n": 6,
-    "gem": 0.34,
+    "gem": 0.33,
     "oordeel": "waarschijnlijk slechter"
    },
    "roze": {
     "n": 12,
-    "gem": 0.65,
+    "gem": 0.63,
     "oordeel": "waarschijnlijk slechter"
    },
    "bosgroen": {
     "n": 32,
-    "gem": 1.46,
+    "gem": 1.52,
     "oordeel": "waarschijnlijk beter"
    },
    "mint": {
     "n": 15,
-    "gem": 0.69,
+    "gem": 0.67,
     "oordeel": "waarschijnlijk slechter"
    },
    "perzik": {
     "n": 17,
-    "gem": 0.85,
+    "gem": 0.82,
     "oordeel": "geen duidelijk verschil"
    },
    "postit": {
     "n": 23,
-    "gem": 1.51,
+    "gem": 1.45,
     "oordeel": "waarschijnlijk beter"
    },
    "papier_rood": {
     "n": 8,
-    "gem": 0.84,
+    "gem": 0.87,
     "oordeel": "geen duidelijk verschil"
    },
    "papier_groen": {
     "n": 12,
-    "gem": 0.91,
+    "gem": 0.88,
     "oordeel": "geen duidelijk verschil"
    },
    "papier_blauw": {
     "n": 16,
-    "gem": 1.33,
+    "gem": 1.29,
     "oordeel": "waarschijnlijk beter"
    },
    "schaduw_rood": {
     "n": 9,
-    "gem": 0.83,
+    "gem": 0.79,
     "oordeel": "geen duidelijk verschil"
    },
    "schaduw_groen": {
     "n": 36,
-    "gem": 1.65,
+    "gem": 1.58,
     "oordeel": "waarschijnlijk beter"
    },
    "schaduw_blauw": {
     "n": 4,
-    "gem": 0.53,
+    "gem": 0.52,
     "oordeel": "weinig data"
    }
   },
   "thema": {
    "troost": {
     "n": 29,
-    "gem": 0.97,
+    "gem": 0.95,
     "oordeel": "geen duidelijk verschil"
    },
    "moed": {
     "n": 20,
-    "gem": 0.83,
+    "gem": 0.84,
     "oordeel": "waarschijnlijk slechter"
    },
    "liefde": {
     "n": 47,
-    "gem": 1.2,
+    "gem": 1.18,
     "oordeel": "waarschijnlijk beter"
    },
    "hoop": {
     "n": 33,
-    "gem": 1.04,
+    "gem": 1.05,
     "oordeel": "geen duidelijk verschil"
    },
    "vertrouwen": {
@@ -465,12 +465,12 @@
    },
    "wijsheid": {
     "n": 17,
-    "gem": 0.84,
+    "gem": 0.85,
     "oordeel": "waarschijnlijk slechter"
    },
    "humor_herkenbaar": {
     "n": 18,
-    "gem": 0.78,
+    "gem": 0.77,
     "oordeel": "waarschijnlijk slechter"
    },
    "dankbaarheid": {
@@ -485,41 +485,41 @@
    },
    "vrede_rust": {
     "n": 18,
-    "gem": 0.83,
+    "gem": 0.82,
     "oordeel": "waarschijnlijk slechter"
    }
   },
   "hook_stijl": {
    "vraag": {
     "n": 133,
-    "gem": 1.39,
+    "gem": 1.36,
     "oordeel": "waarschijnlijk beter"
    },
    "herkenning": {
     "n": 42,
-    "gem": 0.8,
+    "gem": 0.78,
     "oordeel": "waarschijnlijk slechter"
    },
    "uitdaging": {
     "n": 24,
-    "gem": 0.69,
+    "gem": 0.66,
     "oordeel": "waarschijnlijk slechter"
    },
    "rustig": {
     "n": 19,
-    "gem": 0.67,
+    "gem": 0.65,
     "oordeel": "waarschijnlijk slechter"
    },
    "geen": {
     "n": 34,
-    "gem": 0.5,
+    "gem": 0.48,
     "oordeel": "waarschijnlijk slechter"
    }
   },
   "formaat": {
    "video": {
     "n": 190,
-    "gem": 1.28,
+    "gem": 1.25,
     "oordeel": "waarschijnlijk beter"
    },
    "carrousel": {
@@ -543,13 +543,13 @@
   "achtergrondbron": {
    "verloop": {
     "n": 175,
-    "gem": 1.01,
+    "gem": 1.0,
     "oordeel": "geen duidelijk verschil"
    },
    "beeld": {
     "n": 76,
-    "gem": 1.14,
-    "oordeel": "waarschijnlijk beter"
+    "gem": 1.09,
+    "oordeel": "geen duidelijk verschil"
    }
   },
   "boekgroep": {
@@ -565,17 +565,17 @@
    },
    "wijsheid": {
     "n": 9,
-    "gem": 0.89,
+    "gem": 0.87,
     "oordeel": "geen duidelijk verschil"
    },
    "profeten": {
     "n": 34,
-    "gem": 0.96,
+    "gem": 0.95,
     "oordeel": "geen duidelijk verschil"
    },
    "evangelien": {
     "n": 32,
-    "gem": 1.1,
+    "gem": 1.09,
     "oordeel": "geen duidelijk verschil"
    },
    "brieven": {
@@ -587,7 +587,7 @@
   "lengte": {
    "kort": {
     "n": 84,
-    "gem": 1.13,
+    "gem": 1.14,
     "oordeel": "waarschijnlijk beter"
    },
    "middel": {
@@ -604,12 +604,12 @@
   "bron": {
    "bekend": {
     "n": 193,
-    "gem": 1.01,
+    "gem": 1.0,
     "oordeel": "geen duidelijk verschil"
    },
    "ontdekking": {
     "n": 53,
-    "gem": 1.14,
+    "gem": 1.15,
     "oordeel": "waarschijnlijk beter"
    }
   },
@@ -638,12 +638,12 @@
    },
    "situatie": {
     "n": 81,
-    "gem": 1.33,
+    "gem": 1.3,
     "oordeel": "waarschijnlijk beter"
    },
    "markeren": {
     "n": 104,
-    "gem": 1.28,
+    "gem": 1.25,
     "oordeel": "waarschijnlijk beter"
    }
   },
@@ -662,109 +662,109 @@
   "reel_kleur": {
    "abrikoos": {
     "n": 21,
-    "gem": 0.96,
+    "gem": 0.93,
     "oordeel": "geen duidelijk verschil"
    },
    "mint": {
     "n": 67,
-    "gem": 1.42,
+    "gem": 1.39,
     "oordeel": "waarschijnlijk beter"
    },
    "hemel": {
     "n": 17,
-    "gem": 0.57,
+    "gem": 0.55,
     "oordeel": "waarschijnlijk slechter"
    },
    "roze": {
     "n": 11,
-    "gem": 0.91,
+    "gem": 0.87,
     "oordeel": "geen duidelijk verschil"
    },
    "goud": {
     "n": 6,
-    "gem": 0.67,
+    "gem": 0.64,
     "oordeel": "waarschijnlijk slechter"
    }
   },
   "markeer_achtergrond": {
    "kleur": {
     "n": 22,
-    "gem": 0.58,
+    "gem": 0.56,
     "oordeel": "waarschijnlijk slechter"
    },
    "papier": {
     "n": 86,
-    "gem": 1.33,
+    "gem": 1.3,
     "oordeel": "waarschijnlijk beter"
    },
    "schaduw": {
     "n": 10,
-    "gem": 0.56,
+    "gem": 0.54,
     "oordeel": "waarschijnlijk slechter"
    },
    "foto": {
     "n": 11,
-    "gem": 0.36,
+    "gem": 0.35,
     "oordeel": "waarschijnlijk slechter"
    }
   },
   "markeer_streep": {
    "regel": {
     "n": 29,
-    "gem": 0.71,
+    "gem": 0.69,
     "oordeel": "waarschijnlijk slechter"
    },
    "woord": {
     "n": 100,
-    "gem": 1.16,
+    "gem": 1.13,
     "oordeel": "waarschijnlijk beter"
    }
   },
   "markeer_opening": {
    "vers": {
     "n": 87,
-    "gem": 1.22,
+    "gem": 1.19,
     "oordeel": "waarschijnlijk beter"
    },
    "sterk": {
     "n": 42,
-    "gem": 0.73,
+    "gem": 0.7,
     "oordeel": "waarschijnlijk slechter"
    }
   },
   "reel_plaatsing": {
    "midden": {
     "n": 67,
-    "gem": 1.44,
+    "gem": 1.42,
     "oordeel": "waarschijnlijk beter"
    },
    "boven": {
     "n": 14,
-    "gem": 0.79,
-    "oordeel": "geen duidelijk verschil"
+    "gem": 0.75,
+    "oordeel": "waarschijnlijk slechter"
    }
   },
   "reel_scene": {
    "natuur": {
     "n": 55,
-    "gem": 1.59,
+    "gem": 1.57,
     "oordeel": "waarschijnlijk beter"
    },
    "dichtbij": {
     "n": 13,
-    "gem": 0.74,
+    "gem": 0.7,
     "oordeel": "waarschijnlijk slechter"
    },
    "onderweg": {
     "n": 13,
-    "gem": 0.8,
+    "gem": 0.76,
     "oordeel": "waarschijnlijk slechter"
    }
   },
   "reel_haak": {
    "geen": {
     "n": 185,
-    "gem": 1.3,
+    "gem": 1.27,
     "oordeel": "waarschijnlijk beter"
    },
    "vraag": {
@@ -793,47 +793,47 @@
   "hashtag_stijl": {
    "mix": {
     "n": 144,
-    "gem": 1.35,
+    "gem": 1.32,
     "oordeel": "waarschijnlijk beter"
    }
   },
   "toon": {
    "standaard": {
     "n": 127,
-    "gem": 1.21,
+    "gem": 1.19,
     "oordeel": "waarschijnlijk beter"
    },
    "noor": {
     "n": 19,
-    "gem": 1.17,
+    "gem": 1.16,
     "oordeel": "waarschijnlijk beter"
    }
   },
   "tijdslot": {
    "06:30": {
     "n": 22,
-    "gem": 1.65,
+    "gem": 1.62,
     "oordeel": "waarschijnlijk beter"
    },
    "12:15": {
     "n": 46,
-    "gem": 0.98,
+    "gem": 0.96,
     "oordeel": "geen duidelijk verschil"
    },
    "17:45": {
     "n": 49,
-    "gem": 1.13,
+    "gem": 1.12,
     "oordeel": "geen duidelijk verschil"
    },
    "19:00": {
     "n": 25,
-    "gem": 1.62,
+    "gem": 1.58,
     "oordeel": "waarschijnlijk beter"
    },
    "20:30": {
     "n": 50,
-    "gem": 1.15,
-    "oordeel": "waarschijnlijk beter"
+    "gem": 1.12,
+    "oordeel": "geen duidelijk verschil"
    }
   }
  }
