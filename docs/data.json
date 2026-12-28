@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-28T20:02",
+ "gegenereerd": "2026-12-28T20:16",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1885,6 +1885,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-28T19:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -1923,6 +1933,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -2261,8 +2282,8 @@
     "instagram": "https://www.instagram.com/reel/DhgGhDuxUvR/"
    },
    "totaal": {
-    "views": 0,
-    "reach": 0,
+    "views": 15,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2279,6 +2300,16 @@
      "saves": null,
      "follows": null,
      "t": "2026-12-28T19:01+01:00"
+    },
+    "instagram": {
+     "views": 15,
+     "reach": 9,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
     }
    },
    "score": {},
@@ -2317,6 +2348,17 @@
       "comments": null,
       "shares": null,
       "saves": null,
+      "follows": null
+     }
+    },
+    "instagram": {
+     "1u": {
+      "views": 15,
+      "reach": 9,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
       "follows": null
      }
     }
@@ -2412,6 +2454,16 @@
      "saves": 0,
      "follows": null,
      "t": "2026-12-28T19:01+01:00"
+    },
+    "facebook": {
+     "views": 0,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "saves": null,
+     "follows": null,
+     "t": null
     }
    },
    "score": {
@@ -2452,6 +2504,17 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
       "follows": null
      }
     }
@@ -52663,11 +52726,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-26T19:04:20",
-   "soort": "info",
-   "tekst": "2026-12-26-3 online op facebook: 2 Petrus 3:13"
-  },
-  {
    "t": "2026-12-26T20:16:02",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 4 posts vastgelegd"
@@ -52961,6 +53019,11 @@
    "t": "2026-12-28T19:04:41",
    "soort": "info",
    "tekst": "2026-12-28-2 online op instagram: Spreuken 4:11"
+  },
+  {
+   "t": "2026-12-28T20:16:16",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
@@ -53541,8 +53604,8 @@
  "weken": {
   "deze": {
    "posts": 33,
-   "reach": 4146,
-   "views": 4642,
+   "reach": 4155,
+   "views": 4657,
    "likes": 165,
    "comments": 2,
    "saves": 10,
