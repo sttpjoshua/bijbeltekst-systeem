@@ -2,11 +2,6 @@
  {
   "t": "2026-12-11T14:35:06",
   "soort": "info",
-  "tekst": "Materiaal-repo niet gekoppeld (add_repo ontbreekt in deze sessie); geen probleem, Actions vult muziek aan."
- },
- {
-  "t": "2026-12-11T14:35:06",
-  "soort": "info",
   "tekst": "Zelf opgelost: bij posts in de persoonlijke toon (noor) viel de reeksnaam weg uit de caption. tekstbank.py zet nu altijd 'Advent, dag N.' ervoor; caption van 2026-12-13-4 hersteld."
  },
  {
@@ -2504,5 +2499,10 @@
   "t": "2026-12-29T13:29:51",
   "soort": "info",
   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+ },
+ {
+  "t": "2026-12-29T13:33:21",
+  "soort": "info",
+  "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
  }
 ]

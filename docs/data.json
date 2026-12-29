@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-29T13:29",
+ "gegenereerd": "2026-12-29T13:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2006,7 +2006,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "instagram": {}
+    "instagram": {
+     "1u": {
+      "views": 33,
+      "reach": 18,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "instagram": "2026-12-29T12:19+01:00"
@@ -53445,11 +53455,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-27T12:10:00",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
    "t": "2026-12-27T12:17:38",
    "soort": "info",
    "tekst": "2026-12-27-5 ook als story geplaatst"
@@ -53743,6 +53748,11 @@
    "t": "2026-12-29T13:29:51",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-29T13:33:21",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
