@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-28T22:03",
+ "gegenereerd": "2026-12-29T06:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1765,8 +1765,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-29-1.mp4"
    ],
    "thumb": "thumbs/2026-12-29-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhhVRfshqcH/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1797,11 +1801,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-29T06:33+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-29T06:33+01:00"
   },
   {
    "id": "2026-12-28-5",
@@ -52776,16 +52782,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-26T21:46:28",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-27T06:32:45",
-   "soort": "info",
-   "tekst": "2026-12-27-1 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-27T06:32:45",
    "soort": "info",
    "tekst": "2026-12-27-1 online op instagram: Psalm 95:2"
@@ -53074,6 +53070,16 @@
    "t": "2026-12-28T21:46:00",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-29T06:33:01",
+   "soort": "info",
+   "tekst": "2026-12-29-1 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-29T06:33:01",
+   "soort": "info",
+   "tekst": "2026-12-29-1 online op instagram: Psalm 136:1"
   }
  ],
  "recente_fouten": [],
@@ -53252,9 +53258,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-28T20:33",
+   "ok": "2026-12-29T06:33",
    "laatst_ok": true,
-   "detail": "Psalm 10:17 geplaatst",
+   "detail": "Psalm 136:1 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -53281,7 +53287,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-28T22:02",
+   "ok": "2026-12-28T23:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
@@ -53653,22 +53659,22 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 4346,
-   "views": 4916,
-   "likes": 178,
+   "posts": 30,
+   "reach": 3700,
+   "views": 4171,
+   "likes": 159,
    "comments": 2,
-   "saves": 10,
-   "shares": 7
+   "saves": 7,
+   "shares": 4
   },
   "vorige": {
    "posts": 35,
-   "reach": 4711,
-   "views": 5324,
+   "reach": 4727,
+   "views": 5383,
    "likes": 149,
    "comments": 0,
-   "saves": 9,
-   "shares": 2
+   "saves": 12,
+   "shares": 5
   }
  },
  "inzichten_data": [
@@ -58844,7 +58850,7 @@
   ],
   "zonder_tekst": 302,
   "mac": {
-   "t": "2026-12-28T20:06+00:00",
+   "t": "2026-12-29T03:20+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -59605,19 +59611,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-29-1",
-    "ref": "Psalm 136:1",
-    "datum": "2026-12-29",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-29-4",
     "ref": "Spreuken 19:20",
