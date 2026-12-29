@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-29T12:01",
+ "gegenereerd": "2026-12-29T12:19",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1951,8 +1951,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-29-4.mp4"
    ],
    "thumb": "thumbs/2026-12-29-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhh8wepB2Ll/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1983,11 +1987,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-29T12:19+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-29T12:19+01:00"
   },
   {
    "id": "2026-12-29-3",
@@ -53276,16 +53282,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-27T07:46:23",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-27T09:03:13",
-   "soort": "info",
-   "tekst": "Experiment deze week: reelstijl"
-  },
-  {
    "t": "2026-12-27T09:04:41",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-29 (teksten uit de tekstbank)."
@@ -53574,6 +53570,16 @@
    "t": "2026-12-29T09:04:52",
    "soort": "info",
    "tekst": "Zelfstandig 5 posts klaargezet voor 2026-12-31 (teksten uit de tekstbank)."
+  },
+  {
+   "t": "2026-12-29T12:19:07",
+   "soort": "info",
+   "tekst": "2026-12-29-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-29T12:19:07",
+   "soort": "info",
+   "tekst": "2026-12-29-4 online op instagram: Spreuken 19:20"
   }
  ],
  "recente_fouten": [],
@@ -53752,9 +53758,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-29T06:33",
+   "ok": "2026-12-29T12:19",
    "laatst_ok": true,
-   "detail": "Psalm 136:1 geplaatst",
+   "detail": "Spreuken 19:20 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -60105,19 +60111,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-29-4",
-    "ref": "Spreuken 19:20",
-    "datum": "2026-12-29",
-    "tijdslot": "12:15",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-29-3",
     "ref": "Psalm 91:4",
