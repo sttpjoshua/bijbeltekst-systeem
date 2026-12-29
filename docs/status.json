@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:46:04",
+ "updated": "2026-12-29T19:06:26",
  "agents": {
   "verskiezer": {
    "t": "2026-12-29T09:03:44",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-29T17:47:33",
-   "task": "Postte Psalm 56:9 op facebook",
+   "t": "2026-12-29T19:06:25",
+   "task": "Postte Psalm 32:8 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 1,
-  "posts_total": 257,
+  "posts_today": 4,
+  "posts_total": 260,
   "reach_7d": 4127,
   "best_time": "06:30",
-  "next_post": "2026-12-29T06:30:00"
+  "next_post": "2026-12-29T20:30:00"
  },
  "learned": "Het bereik per reel ligt deze week opvallend gelijk (rond 130), ongeacht tijdslot, stijl of reekspost. Dat wijst erop dat het bereik vooral komt van een vast publiek en niet van losse keuzes. Groei zal eerder uit delen en nieuwe kijkers komen dan uit verder schaven aan de stijl. Nog een vermoeden, geen bewezen conclusie.",
  "platforms": {
@@ -56,6 +56,30 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "19:06",
+   "msg": "2026-12-29-5 online op facebook: Psalm 32:8"
+  },
+  {
+   "t": "19:06",
+   "msg": "2026-12-29-2 online op instagram: Psalm 56:9"
+  },
+  {
+   "t": "19:06",
+   "msg": "2026-12-29-2 ook als story geplaatst"
+  },
+  {
+   "t": "19:04",
+   "msg": "2026-12-29-3 online op facebook: Psalm 91:4"
+  },
+  {
+   "t": "19:04",
+   "msg": "2026-12-29-1 online op facebook: Psalm 136:1"
+  },
+  {
+   "t": "19:04",
+   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
   {
    "t": "18:46",
    "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
@@ -79,30 +103,6 @@
   {
    "t": "14:34",
    "msg": "Zelfstandig: 10 posts voor 30 en 31 dec gecontroleerd, alle gerenderd"
-  },
-  {
-   "t": "14:34",
-   "msg": "Reserveverzen voor 31 dec ingevuld; reserve van 30 dec 20:30 vervangen (was hetzelfde vers als post 31 dec 17:"
-  },
-  {
-   "t": "14:34",
-   "msg": "Reservevers Spreuken 26:11 afgekeurd (negatief beeld, oordeel over anderen) en uitgesloten"
-  },
-  {
-   "t": "14:33",
-   "msg": "Privé repo bibleverse-materiaal niet gekloond (add_repo ontbreekt in deze sessie); Actions vult muziek aan"
-  },
-  {
-   "t": "13:33",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "13:29",
-   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "13:27",
-   "msg": "Statistieken opgehaald voor 15 posts"
   }
  ],
  "lampen": [
