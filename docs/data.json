@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-29T06:46",
+ "gegenereerd": "2026-12-29T07:46",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1771,8 +1771,27 @@
    "links": {
     "instagram": "https://www.instagram.com/reel/DhhVRfshqcH/"
    },
-   "totaal": {},
-   "per_platform": {},
+   "totaal": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0
+   },
+   "per_platform": {
+    "instagram": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": null,
+     "t": null
+    }
+   },
    "score": {},
    "keuzebron": {
     "huisstijl": "ochtend",
@@ -1800,7 +1819,19 @@
     "tijdslot": "strategie",
     "video_uitleg": "vaste regel"
    },
-   "momenten": {},
+   "momenten": {
+    "instagram": {
+     "1u": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    }
+   },
    "pub": {
     "instagram": "2026-12-29T06:33+01:00"
    },
@@ -52782,11 +52813,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-27T06:32:45",
-   "soort": "info",
-   "tekst": "2026-12-27-1 online op instagram: Psalm 95:2"
-  },
-  {
    "t": "2026-12-27T06:32:54",
    "soort": "info",
    "tekst": "2026-12-27-4 online op facebook: Psalm 90:1"
@@ -53080,6 +53106,11 @@
    "t": "2026-12-29T06:33:01",
    "soort": "info",
    "tekst": "2026-12-29-1 online op instagram: Psalm 136:1"
+  },
+  {
+   "t": "2026-12-29T07:46:27",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
