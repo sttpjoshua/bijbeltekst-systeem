@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-29T22:03",
+ "gegenereerd": "2026-12-30T06:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1673,8 +1673,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-30-2.mp4"
    ],
    "thumb": "thumbs/2026-12-30-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhj6B0EBWzt/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1705,11 +1709,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-30T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-30T06:32+01:00"
   },
   {
    "id": "2026-12-30-1",
@@ -53691,16 +53697,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-28T06:32:41",
-   "soort": "info",
-   "tekst": "2026-12-28-1 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-28T06:32:41",
-   "soort": "info",
-   "tekst": "2026-12-28-1 online op instagram: Psalm 118:14"
-  },
-  {
    "t": "2026-12-28T06:32:52",
    "soort": "info",
    "tekst": "2026-12-28-3 online op facebook: Psalm 10:17"
@@ -53989,6 +53985,16 @@
    "t": "2026-12-29T21:46:01",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-30T06:32:45",
+   "soort": "info",
+   "tekst": "2026-12-30-2 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-30T06:32:45",
+   "soort": "info",
+   "tekst": "2026-12-30-2 online op instagram: Psalm 118:6"
   }
  ],
  "recente_fouten": [],
@@ -54167,9 +54173,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-29T20:32",
+   "ok": "2026-12-30T06:32",
    "laatst_ok": true,
-   "detail": "Psalm 32:8 geplaatst",
+   "detail": "Psalm 118:6 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -54196,7 +54202,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-29T22:01",
+   "ok": "2026-12-29T23:02",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
@@ -54574,19 +54580,19 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 4278,
-   "views": 4814,
-   "likes": 180,
+   "posts": 30,
+   "reach": 3719,
+   "views": 4184,
+   "likes": 162,
    "comments": 2,
-   "saves": 8,
+   "saves": 6,
    "shares": 4
   },
   "vorige": {
    "posts": 35,
-   "reach": 4727,
-   "views": 5384,
-   "likes": 149,
+   "reach": 4643,
+   "views": 5301,
+   "likes": 144,
    "comments": 0,
    "saves": 12,
    "shares": 5
@@ -59765,7 +59771,7 @@
   ],
   "zonder_tekst": 302,
   "mac": {
-   "t": "2026-12-29T17:49+00:00",
+   "t": "2026-12-30T04:34+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -60526,19 +60532,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-30-2",
-    "ref": "Psalm 118:6",
-    "datum": "2026-12-30",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-30-5",
     "ref": "Job 12:12",
