@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:46:07",
+ "updated": "2026-12-30T12:52:28",
  "agents": {
   "verskiezer": {
    "t": "2026-12-30T09:03:27",
@@ -27,8 +27,8 @@
    "state": "done"
   },
   "analist": {
-   "t": "2026-12-29T13:27:48",
-   "task": "Las cijfers van 15 posts",
+   "t": "2026-12-30T12:50:43",
+   "task": "Las cijfers van 21 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 1,
   "posts_total": 262,
-  "reach_7d": 3484,
+  "reach_7d": 3998,
   "best_time": "06:30",
   "next_post": "2026-12-30T06:30:00"
  },
  "learned": "Het bereik per reel ligt deze week opvallend gelijk (rond 130), ongeacht tijdslot, stijl of reekspost. Dat wijst erop dat het bereik vooral komt van een vast publiek en niet van losse keuzes. Groei zal eerder uit delen en nieuwe kijkers komen dan uit verder schaven aan de stijl. Nog een vermoeden, geen bewezen conclusie.",
  "platforms": {
-  "instagram": 17240,
+  "instagram": 17757,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "12:52",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "12:50",
+   "msg": "Statistieken opgehaald voor 21 posts"
+  },
   {
    "t": "12:17",
    "msg": "2026-12-30-3 online op facebook: Spreuken 18:15"
@@ -95,14 +103,6 @@
   {
    "t": "06:32",
    "msg": "2026-12-30-2 ook als story geplaatst"
-  },
-  {
-   "t": "21:46",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "20:32",
-   "msg": "2026-12-29-5 online op instagram: Psalm 32:8"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 67,
+  "ig": 68,
   "fb": 0,
-  "totaal": 67,
-  "week": 6,
+  "totaal": 68,
+  "week": 7,
   "reeks": [
-   42,
    47,
    49,
    49,
@@ -161,14 +160,15 @@
    64,
    64,
    65,
-   67
+   67,
+   68
   ]
  },
  "top_post": {
   "ref": "1 Thessalonicenzen 5:18",
   "thumb": "thumbs/2026-12-27-5.jpg",
   "bereik": 127,
-  "score": 1.8,
+  "score": 1.81,
   "formaat": "video"
  },
  "snel_leren": null
