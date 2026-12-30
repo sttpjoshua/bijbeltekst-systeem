@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:31:13",
+ "updated": "2026-12-30T17:48:33",
  "agents": {
   "verskiezer": {
    "t": "2026-12-30T09:03:27",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-30T12:17:51",
-   "task": "Postte Spreuken 18:15 op facebook",
+   "t": "2026-12-30T17:48:32",
+   "task": "Postte Jesaja 32:18 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,8 +38,8 @@
   }
  },
  "stats": {
-  "posts_today": 1,
-  "posts_total": 262,
+  "posts_today": 2,
+  "posts_total": 263,
   "reach_7d": 3998,
   "best_time": "06:30",
   "next_post": "2026-12-30T06:30:00"
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "17:48",
+   "msg": "2026-12-30-4 online op instagram: Jesaja 32:18"
+  },
+  {
+   "t": "17:48",
+   "msg": "2026-12-30-4 ook als story geplaatst"
+  },
   {
    "t": "14:38",
    "msg": "Zelfstandig: 10 posts voor 31 dec en 1 jan gecontroleerd, alle gerenderd"
@@ -95,14 +103,6 @@
   {
    "t": "12:17",
    "msg": "2026-12-30-4 online op facebook: Jesaja 32:18"
-  },
-  {
-   "t": "12:17",
-   "msg": "2026-12-30-5 online op facebook: Job 12:12"
-  },
-  {
-   "t": "12:17",
-   "msg": "2026-12-30-5 online op instagram: Job 12:12"
   }
  ],
  "lampen": [

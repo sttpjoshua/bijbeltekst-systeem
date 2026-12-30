@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-30T17:31",
+ "gegenereerd": "2026-12-30T17:48",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1967,7 +1967,7 @@
    "ref": "Jesaja 32:18",
    "tekst": "En mijn volk zal in een woonplaats des vredes wonen, en in welverzekerde woningen, en in stille geruste plaatsen.",
    "hook": "Waar vind jij in huis echt rust?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "bosgroen",
     "thema": "vrede_rust",
@@ -2016,10 +2016,12 @@
    ],
    "thumb": "thumbs/2026-12-30-4.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/2517014538826517"
+    "facebook": "https://www.facebook.com/2517014538826517",
+    "instagram": "https://www.instagram.com/reel/DhlHSICpggs/"
    },
    "totaal": {
     "views": 0,
@@ -2083,7 +2085,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-30T12:17+01:00"
+    "facebook": "2026-12-30T12:17+01:00",
+    "instagram": "2026-12-30T17:48+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -54565,16 +54568,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-28T14:34:58",
-   "soort": "info",
-   "tekst": "Dagelijkse run: posts voor 29 en 30 dec (5 per dag) gecontroleerd, reserveverzen voor 30 dec ingevuld"
-  },
-  {
-   "t": "2026-12-28T17:47:51",
-   "soort": "info",
-   "tekst": "2026-12-28-4 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-28T17:47:51",
    "soort": "info",
    "tekst": "2026-12-28-4 online op instagram: Psalm 18:33"
@@ -54863,6 +54856,16 @@
    "t": "2026-12-30T14:38:59",
    "soort": "info",
    "tekst": "Zelfstandig: 10 posts voor 31 dec en 1 jan gecontroleerd, alle gerenderd"
+  },
+  {
+   "t": "2026-12-30T17:48:32",
+   "soort": "info",
+   "tekst": "2026-12-30-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-30T17:48:32",
+   "soort": "info",
+   "tekst": "2026-12-30-4 online op instagram: Jesaja 32:18"
   }
  ],
  "recente_fouten": [],
@@ -55041,9 +55044,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-30T12:17",
+   "ok": "2026-12-30T17:48",
    "laatst_ok": true,
-   "detail": "Job 12:12 geplaatst",
+   "detail": "Jesaja 32:18 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -55454,7 +55457,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 31,
+   "posts": 32,
    "reach": 3922,
    "views": 4392,
    "likes": 169,
@@ -61915,8 +61918,8 @@
      },
      {
       "optie": "situatie",
-      "online": 6,
-      "gepland": 7,
+      "online": 7,
+      "gepland": 6,
       "n": 85,
       "gem": 1.22,
       "oordeel": "waarschijnlijk beter"
