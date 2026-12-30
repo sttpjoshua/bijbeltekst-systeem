@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-30T13:16",
+ "gegenereerd": "2026-12-30T13:31",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1929,8 +1929,28 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "instagram": {},
-    "facebook": {}
+    "instagram": {
+     "1u": {
+      "views": 16,
+      "reach": 13,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "instagram": "2026-12-30T12:17+01:00",
@@ -2050,7 +2070,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "facebook": {}
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "facebook": "2026-12-30T12:17+01:00"
@@ -2170,7 +2200,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "facebook": {}
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "facebook": "2026-12-30T12:17+01:00"
@@ -2418,7 +2458,17 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "facebook": {}
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "facebook": "2026-12-30T12:17+01:00"
@@ -54515,11 +54565,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-28T13:31:10",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-28T14:01:05",
    "soort": "info",
    "tekst": "Statistieken opgehaald voor 28 posts"
@@ -54813,6 +54858,11 @@
    "t": "2026-12-30T12:52:28",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-30T13:31:12",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 5 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
