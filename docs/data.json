@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-30T20:16",
+ "gegenereerd": "2026-12-30T20:32",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2122,7 +2122,7 @@
    "ref": "Spreuken 18:15",
    "tekst": "Het hart der verstandigen bekomt wetenschap, en het oor der wijzen zoekt wetenschap.",
    "hook": "Wat wil jij dit jaar nog leren?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "wijsheid",
@@ -2172,10 +2172,12 @@
    ],
    "thumb": "thumbs/2026-12-30-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/29843822715285182"
+    "facebook": "https://www.facebook.com/29843822715285182",
+    "instagram": "https://www.instagram.com/reel/DhlaK1uzpKO/"
    },
    "totaal": {
     "views": 0,
@@ -2239,7 +2241,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-30T12:17+01:00"
+    "facebook": "2026-12-30T12:17+01:00",
+    "instagram": "2026-12-30T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -54639,16 +54642,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-28T19:04:41",
-   "soort": "info",
-   "tekst": "2026-12-28-2 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-28T19:04:41",
-   "soort": "info",
-   "tekst": "2026-12-28-2 online op instagram: Spreuken 4:11"
-  },
-  {
    "t": "2026-12-28T20:16:16",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 3 posts vastgelegd"
@@ -54937,6 +54930,16 @@
    "t": "2026-12-30T20:16:07",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-30T20:32:49",
+   "soort": "info",
+   "tekst": "2026-12-30-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-30T20:32:49",
+   "soort": "info",
+   "tekst": "2026-12-30-3 online op instagram: Spreuken 18:15"
   }
  ],
  "recente_fouten": [],
@@ -55115,9 +55118,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-30T19:04",
+   "ok": "2026-12-30T20:32",
    "laatst_ok": true,
-   "detail": "Psalm 3:4 geplaatst",
+   "detail": "Spreuken 18:15 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -55528,7 +55531,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 34,
+   "posts": 35,
    "reach": 4127,
    "views": 4616,
    "likes": 174,
@@ -61989,8 +61992,8 @@
      },
      {
       "optie": "situatie",
-      "online": 7,
-      "gepland": 6,
+      "online": 8,
+      "gepland": 5,
       "n": 86,
       "gem": 1.22,
       "oordeel": "waarschijnlijk beter"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:16:08",
+ "updated": "2026-12-30T20:32:49",
  "agents": {
   "verskiezer": {
    "t": "2026-12-30T09:03:27",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-30T19:04:10",
-   "task": "Postte Psalm 3:4 op instagram",
+   "t": "2026-12-30T20:32:49",
+   "task": "Postte Spreuken 18:15 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 4,
-  "posts_total": 265,
+  "posts_today": 5,
+  "posts_total": 266,
   "reach_7d": 3998,
   "best_time": "06:30",
-  "next_post": "2026-12-30T20:30:00"
+  "next_post": "2026-12-31T06:30:00"
  },
  "learned": "Het bereik per reel ligt deze week opvallend gelijk (rond 130), ongeacht tijdslot, stijl of reekspost. Dat wijst erop dat het bereik vooral komt van een vast publiek en niet van losse keuzes. Groei zal eerder uit delen en nieuwe kijkers komen dan uit verder schaven aan de stijl. Nog een vermoeden, geen bewezen conclusie.",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:32",
+   "msg": "2026-12-30-3 online op instagram: Spreuken 18:15"
+  },
+  {
+   "t": "20:32",
+   "msg": "2026-12-30-3 ook als story geplaatst"
+  },
   {
    "t": "20:16",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "14:38",
    "msg": "Tekstbank aangevuld met 65 verzen (nu 469, ongeveer 42 dagen vrij)"
-  },
-  {
-   "t": "14:33",
-   "msg": "Privé repo bibleverse-materiaal niet gekloond (add_repo ontbreekt in deze sessie); Actions vult muziek aan"
-  },
-  {
-   "t": "13:31",
-   "msg": "Eerste-uurcijfers van 5 posts vastgelegd"
   }
  ],
  "lampen": [
