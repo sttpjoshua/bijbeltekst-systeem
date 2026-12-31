@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-31T16:02",
+ "gegenereerd": "2026-12-31T17:48",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1965,7 +1965,7 @@
    "ref": "Psalm 86:7",
    "tekst": "In den dag mijner benauwdheid roep ik U aan, want Gij verhoort mij.",
    "hook": "Wat benauwt jou vandaag?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "troost",
@@ -2014,8 +2014,14 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-31-4.mp4"
    ],
    "thumb": "thumbs/2026-12-31-4.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram",
+    "facebook"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhnsF4KBp6y/",
+    "facebook": "https://www.facebook.com/1232648315761617"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2046,11 +2052,14 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-31T17:48+01:00",
+    "facebook": "2026-12-31T17:48+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-31T17:48+01:00"
   },
   {
    "id": "2026-12-31-3",
@@ -2352,8 +2361,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-31-1.mp4"
    ],
    "thumb": "thumbs/2026-12-31-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/29484139211279212"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -2384,11 +2397,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2026-12-31T17:48+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-31T17:48+01:00"
   },
   {
    "id": "2026-12-30-5",
@@ -55468,26 +55483,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-29T14:33:39",
-   "soort": "info",
-   "tekst": "Privé repo bibleverse-materiaal niet gekloond (add_repo ontbreekt in deze sessie); Actions vult muziek aan"
-  },
-  {
-   "t": "2026-12-29T14:34:58",
-   "soort": "info",
-   "tekst": "Reservevers Spreuken 26:11 afgekeurd (negatief beeld, oordeel over anderen) en uitgesloten"
-  },
-  {
-   "t": "2026-12-29T14:34:58",
-   "soort": "info",
-   "tekst": "Reserveverzen voor 31 dec ingevuld; reserve van 30 dec 20:30 vervangen (was hetzelfde vers als post 31 dec 17:45)"
-  },
-  {
-   "t": "2026-12-29T14:34:58",
-   "soort": "info",
-   "tekst": "Zelfstandig: 10 posts voor 30 en 31 dec gecontroleerd, alle gerenderd"
-  },
-  {
    "t": "2026-12-29T17:46:06",
    "soort": "info",
    "tekst": "2026-12-29-4 online op facebook: Spreuken 19:20"
@@ -55766,6 +55761,26 @@
    "t": "2026-12-31T14:35:34",
    "soort": "info",
    "tekst": "Dagelijkse run: 10 posts voor 1 en 2 januari gecontroleerd, reserveverzen voor 2 januari ingevuld, 1 reactievoorstel"
+  },
+  {
+   "t": "2026-12-31T17:48:19",
+   "soort": "info",
+   "tekst": "2026-12-31-4 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-31T17:48:19",
+   "soort": "info",
+   "tekst": "2026-12-31-4 online op instagram: Psalm 86:7"
+  },
+  {
+   "t": "2026-12-31T17:48:28",
+   "soort": "info",
+   "tekst": "2026-12-31-4 online op facebook: Psalm 86:7"
+  },
+  {
+   "t": "2026-12-31T17:48:34",
+   "soort": "info",
+   "tekst": "2026-12-31-1 online op facebook: Psalm 27:13"
   }
  ],
  "recente_fouten": [],
@@ -55962,9 +55977,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-31T12:18",
+   "ok": "2026-12-31T17:48",
    "laatst_ok": true,
-   "detail": "Psalm 107:29 geplaatst",
+   "detail": "Psalm 86:7 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -55991,15 +56006,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-31T16:01",
+   "ok": "2026-12-31T17:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2026-12-31T12:18",
+   "ok": "2026-12-31T17:48",
    "laatst_ok": true,
-   "detail": "Psalm 107:29 geplaatst",
+   "detail": "Psalm 27:13 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -56381,7 +56396,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 32,
+   "posts": 33,
    "reach": 4033,
    "views": 4498,
    "likes": 164,
@@ -62157,7 +62172,7 @@
   ],
   "zonder_tekst": 237,
   "mac": {
-   "t": "2026-12-31T12:48+00:00",
+   "t": "2026-12-31T16:23+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -62842,8 +62857,8 @@
      },
      {
       "optie": "situatie",
-      "online": 9,
-      "gepland": 6,
+      "online": 10,
+      "gepland": 5,
       "n": 86,
       "gem": 1.21,
       "oordeel": "waarschijnlijk beter"
@@ -62918,19 +62933,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2026-12-31-1",
-    "ref": "Psalm 27:13",
-    "datum": "2026-12-31",
-    "tijdslot": "19:00",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2026-12-31-3",
     "ref": "Prediker 7:19",
