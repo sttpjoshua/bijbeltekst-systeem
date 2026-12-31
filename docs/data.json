@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-31T13:22",
+ "gegenereerd": "2026-12-31T14:01",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1927,8 +1927,28 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {
-    "instagram": {},
-    "facebook": {}
+    "instagram": {
+     "1u": {
+      "views": 30,
+      "reach": 9,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null
+     }
+    },
+    "facebook": {
+     "1u": {
+      "views": 0,
+      "reach": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null
+     }
+    }
    },
    "pub": {
     "instagram": "2026-12-31T12:18+01:00",
@@ -55448,11 +55468,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-29T13:27:48",
-   "soort": "info",
-   "tekst": "Statistieken opgehaald voor 15 posts"
-  },
-  {
    "t": "2026-12-29T13:29:51",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
@@ -55746,11 +55761,34 @@
    "t": "2026-12-31T13:22:22",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2026-12-31T13:31:15",
+   "soort": "info",
+   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "recente_fouten": [],
  "versen_totaal": 300,
  "reacties": [
+  {
+   "id": "17947428021401619",
+   "platform": "instagram",
+   "post": "2026-12-31-5",
+   "ref": "Psalm 107:29",
+   "media_id": "17895226377475613",
+   "tekst": "Amen",
+   "naam": "lorenzo.apd1",
+   "t": "2026-12-31T13:42",
+   "status": "nieuw",
+   "voorstel": "",
+   "opties": [
+    "Amen 🙏 Fijn dat dit vers je raakt.",
+    "Dank je wel! Gods zegen voor vandaag 🤍",
+    "Mooi dat je meeleest. Fijne dag!"
+   ],
+   "gemeld": true
+  },
   {
    "id": "18145352299727533",
    "platform": "instagram",
@@ -55953,9 +55991,9 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-31T13:22",
+   "ok": "2026-12-31T14:01",
    "laatst_ok": true,
-   "detail": "0 nieuwe reacties",
+   "detail": "1 nieuwe reacties",
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
