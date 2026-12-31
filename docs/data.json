@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-31T14:01",
+ "gegenereerd": "2026-12-31T14:35",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -924,7 +924,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 142:3",
    "caption": "Waar gaan jouw gedachten heen als het stil is?\n\n\"Mijn overdenking van Hem zal zoet zijn; ik zal mij in den HEERE verblijden.\"\nPsalm 104:34\n\nAan God denken mag ook gewoon fijn zijn.\n\nWaar denk jij aan als je stil wordt?",
    "uitleg": "Aan God denken maakt mijn hart blij.",
    "media": "docs/media/2027-01/2027-01-02-5.mp4",
@@ -1016,7 +1016,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Spreuken 9:9",
    "caption": "Waar loop jij naartoe in je leven?\n\n\"Welgelukzalig is de mens, wiens sterkte in U is, in welker hart de gebaande wegen zijn.\"\nPsalm 84:6\n\nJe kracht zit in God.\n\nWaar haal jij je kracht vandaan?",
    "uitleg": "Gelukkig wie zijn kracht in God vindt en wiens hart op weg is naar Hem.",
    "media": "docs/media/2027-01/2027-01-02-4.mp4",
@@ -1108,7 +1108,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 71:9",
    "caption": "Waar zou jij opnieuw willen beginnen?\n\n\"Schep mij een rein hart, o God! en vernieuw in het binnenste van mij een vasten geest.\"\nPsalm 51:12\n\nGod geeft een nieuw hart.\n\nWaar heb jij een nieuw begin nodig?",
    "uitleg": "God, maak mijn hart weer schoon en geef me vanbinnen een vaste geest.",
    "media": "docs/media/2027-01/2027-01-02-3.mp4",
@@ -1200,7 +1200,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "1 Korinthe 15:57",
    "caption": "Hoe lang wacht jij al?\n\n\"Ik heb den HEERE lang verwacht; en Hij heeft Zich tot mij geneigd, en mijn geroep gehoord.\"\nPsalm 40:2\n\nGod buigt Zich naar je toe.\n\nWaar wacht jij al lang op?",
    "uitleg": "Ik heb lang op God gewacht. Hij boog Zich naar mij toe en hoorde mij.",
    "media": "docs/media/2027-01/2027-01-02-2.mp4",
@@ -1293,7 +1293,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Filippenzen 4:6",
    "caption": "Goedemorgen. Dit vers voor onderweg.\n\n\"Alles, wat adem heeft, love den HEERE! Hallelujah!\"\nPsalm 150:6\n\nZolang je ademt, mag je God prijzen.\n\nWaar prijs jij God vandaag voor?",
    "uitleg": "Alles wat ademt, prijs God! Halleluja!",
    "media": "docs/media/2027-01/2027-01-02-1.mp4",
@@ -55468,16 +55468,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-29T13:29:51",
-   "soort": "info",
-   "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
-  },
-  {
-   "t": "2026-12-29T13:33:21",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
    "t": "2026-12-29T14:33:39",
    "soort": "info",
    "tekst": "Privé repo bibleverse-materiaal niet gekloond (add_repo ontbreekt in deze sessie); Actions vult muziek aan"
@@ -55766,6 +55756,16 @@
    "t": "2026-12-31T13:31:15",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-31T14:35:34",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); niet nodig, posts waren al zelfstandig gemaakt"
+  },
+  {
+   "t": "2026-12-31T14:35:34",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 1 en 2 januari gecontroleerd, reserveverzen voor 2 januari ingevuld, 1 reactievoorstel"
   }
  ],
  "recente_fouten": [],
@@ -55780,12 +55780,12 @@
    "tekst": "Amen",
    "naam": "lorenzo.apd1",
    "t": "2026-12-31T13:42",
-   "status": "nieuw",
-   "voorstel": "",
+   "status": "voorgesteld",
+   "voorstel": "Amen 🙏 Fijn dat dit vers je raakt, Lorenzo.",
    "opties": [
-    "Amen 🙏 Fijn dat dit vers je raakt.",
-    "Dank je wel! Gods zegen voor vandaag 🤍",
-    "Mooi dat je meeleest. Fijne dag!"
+    "Amen 🙏 Fijn dat dit vers je raakt, Lorenzo.",
+    "Amen! Fijne laatste dag van het jaar.",
+    "Amen. Hij brengt de storm tot stilte, ook vandaag 🤍"
    ],
    "gemeld": true
   },
@@ -56013,15 +56013,15 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-30T14:39",
+   "ok": "2026-12-31T14:35",
    "laatst_ok": true,
-   "detail": "10 posts voor 31 dec en 1 jan klaargezet (zelfstandig), tekstbank aangevuld"
+   "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
   "whatsapp": {
    "fout": "2026-12-09T18:59",
    "laatst_ok": true,
    "detail": "1 bericht(en) verstuurd",
-   "ok": "2026-12-30T21:31"
+   "ok": "2026-12-31T14:01"
   },
   "nieuws": {
    "ok": "2026-12-07T12:02",
@@ -62157,7 +62157,7 @@
   ],
   "zonder_tekst": 237,
   "mac": {
-   "t": "2026-12-31T09:14+00:00",
+   "t": "2026-12-31T12:48+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
