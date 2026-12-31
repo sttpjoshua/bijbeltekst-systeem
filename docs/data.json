@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-31T20:16",
+ "gegenereerd": "2026-12-31T20:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -2119,7 +2119,7 @@
    "ref": "Prediker 7:19",
    "tekst": "De wijsheid versterkt den wijze meer dan tien heerschappers, die in een stad zijn.",
    "hook": "Wat maakt iemand echt sterk?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "wijsheid",
@@ -2169,10 +2169,12 @@
    ],
    "thumb": "thumbs/2026-12-31-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/2719090961939642"
+    "facebook": "https://www.facebook.com/2719090961939642",
+    "instagram": "https://www.instagram.com/reel/Dhn_EiABj2j/"
    },
    "totaal": {
     "views": 0,
@@ -2236,7 +2238,8 @@
     }
    },
    "pub": {
-    "facebook": "2026-12-31T19:05+01:00"
+    "facebook": "2026-12-31T19:05+01:00",
+    "instagram": "2026-12-31T20:34+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -55627,16 +55630,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-29T19:04:28",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-29T19:04:36",
-   "soort": "info",
-   "tekst": "2026-12-29-1 online op facebook: Psalm 136:1"
-  },
-  {
    "t": "2026-12-29T19:04:43",
    "soort": "info",
    "tekst": "2026-12-29-3 online op facebook: Psalm 91:4"
@@ -55925,6 +55918,16 @@
    "t": "2026-12-31T20:16:15",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-31T20:34:21",
+   "soort": "info",
+   "tekst": "2026-12-31-3 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-31T20:34:21",
+   "soort": "info",
+   "tekst": "2026-12-31-3 online op instagram: Prediker 7:19"
   }
  ],
  "recente_fouten": [],
@@ -56121,9 +56124,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-31T19:05",
+   "ok": "2026-12-31T20:34",
    "laatst_ok": true,
-   "detail": "Psalm 27:13 geplaatst",
+   "detail": "Prediker 7:19 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -56540,7 +56543,7 @@
  ],
  "weken": {
   "deze": {
-   "posts": 34,
+   "posts": 35,
    "reach": 4074,
    "views": 4545,
    "likes": 167,
@@ -63009,8 +63012,8 @@
      },
      {
       "optie": "markeren",
-      "online": 14,
-      "gepland": 6,
+      "online": 15,
+      "gepland": 5,
       "n": 111,
       "gem": 1.18,
       "oordeel": "waarschijnlijk beter"

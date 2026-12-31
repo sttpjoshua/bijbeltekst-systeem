@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:16:16",
+ "updated": "2026-12-31T20:34:21",
  "agents": {
   "verskiezer": {
    "t": "2026-12-31T09:03:36",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2026-12-31T19:05:23",
-   "task": "Postte Prediker 7:19 op facebook",
+   "t": "2026-12-31T20:34:21",
+   "task": "Postte Prediker 7:19 op instagram",
    "state": "done"
   },
   "controller": {
@@ -38,11 +38,11 @@
   }
  },
  "stats": {
-  "posts_today": 4,
-  "posts_total": 270,
+  "posts_today": 5,
+  "posts_total": 271,
   "reach_7d": 4094,
   "best_time": "06:30",
-  "next_post": "2026-12-31T20:30:00"
+  "next_post": "2027-01-01T06:30:00"
  },
  "learned": "Het bereik per reel ligt deze week opvallend gelijk (rond 130), ongeacht tijdslot, stijl of reekspost. Dat wijst erop dat het bereik vooral komt van een vast publiek en niet van losse keuzes. Groei zal eerder uit delen en nieuwe kijkers komen dan uit verder schaven aan de stijl. Nog een vermoeden, geen bewezen conclusie.",
  "platforms": {
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "20:34",
+   "msg": "2026-12-31-3 online op instagram: Prediker 7:19"
+  },
+  {
+   "t": "20:34",
+   "msg": "2026-12-31-3 ook als story geplaatst"
+  },
   {
    "t": "20:16",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -95,14 +103,6 @@
   {
    "t": "14:35",
    "msg": "Dagelijkse run: 10 posts voor 1 en 2 januari gecontroleerd, reserveverzen voor 2 januari ingevuld, 1 reactievo"
-  },
-  {
-   "t": "14:35",
-   "msg": "Materiaal-repo niet gekloond (add_repo ontbreekt in deze sessie); niet nodig, posts waren al zelfstandig gemaa"
-  },
-  {
-   "t": "13:31",
-   "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
   }
  ],
  "lampen": [
