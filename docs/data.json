@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-30T22:02",
+ "gegenereerd": "2026-12-31T06:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1676,8 +1676,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2026-12/2026-12-31-2.mp4"
    ],
    "thumb": "thumbs/2026-12-31-2.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhme5RwBKKO/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1708,11 +1712,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2026-12-31T06:34+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2026-12-31T06:34+01:00"
   },
   {
    "id": "2026-12-31-1",
@@ -54663,16 +54669,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-28T20:31:19",
-   "soort": "info",
-   "tekst": "2026-12-28-4 online op facebook: Psalm 18:33"
-  },
-  {
-   "t": "2026-12-28T20:33:35",
-   "soort": "info",
-   "tekst": "2026-12-28-3 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-28T20:33:35",
    "soort": "info",
    "tekst": "2026-12-28-3 online op instagram: Psalm 10:17"
@@ -54961,6 +54957,16 @@
    "t": "2026-12-30T21:46:09",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2026-12-31T06:34:05",
+   "soort": "info",
+   "tekst": "2026-12-31-2 ook als story geplaatst"
+  },
+  {
+   "t": "2026-12-31T06:34:05",
+   "soort": "info",
+   "tekst": "2026-12-31-2 online op instagram: Psalm 34:2"
   }
  ],
  "recente_fouten": [],
@@ -55139,9 +55145,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2026-12-30T20:32",
+   "ok": "2026-12-31T06:34",
    "laatst_ok": true,
-   "detail": "Spreuken 18:15 geplaatst",
+   "detail": "Psalm 34:2 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -55168,7 +55174,7 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2026-12-30T22:01",
+   "ok": "2026-12-30T23:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
@@ -55552,22 +55558,22 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 4243,
-   "views": 4751,
-   "likes": 177,
+   "posts": 30,
+   "reach": 3554,
+   "views": 3979,
+   "likes": 143,
    "comments": 2,
-   "saves": 8,
-   "shares": 4
+   "saves": 7,
+   "shares": 3
   },
   "vorige": {
    "posts": 35,
-   "reach": 4643,
-   "views": 5301,
-   "likes": 144,
+   "reach": 4698,
+   "views": 5317,
+   "likes": 159,
    "comments": 0,
-   "saves": 12,
-   "shares": 5
+   "saves": 8,
+   "shares": 6
   }
  },
  "inzichten_data": [
@@ -61328,7 +61334,7 @@
   ],
   "zonder_tekst": 237,
   "mac": {
-   "t": "2026-12-30T18:57+00:00",
+   "t": "2026-12-31T02:07+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
