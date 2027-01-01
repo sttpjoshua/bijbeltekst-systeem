@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2027-01-01T14:31",
+ "gegenereerd": "2027-01-01T14:34",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -925,7 +925,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 42:9",
    "caption": "Waar zie jij Gods liefde om je heen?\n\n\"HEERE! de aarde is vol van Uw goedertierenheid; leer mij Uw inzettingen.\"\nPsalm 119:64\n\nDe aarde is vol van Zijn goedheid.\n\nWaar zag jij vandaag iets van Gods goedheid?",
    "uitleg": "De hele aarde is vol van Gods liefde. Leer mij Uw wegen.",
    "media": "docs/media/2027-01/2027-01-03-5.mp4",
@@ -1018,7 +1018,7 @@
    "goedgekeurd": null,
    "reeks": "Vers van de week",
    "reeks_label": "VERS VAN DE WEEK",
-   "reserve_ref": null,
+   "reserve_ref": "Job 8:21",
    "caption": "Vers van de week: Voor iedereen die zich door iemand in de steek gelaten voelt.\n\n\"Want mijn vader en mijn moeder hebben mij verlaten, maar de HEERE zal mij aannemen.\"\nPsalm 27:10\n\nGod neemt je aan.\n\nWie heeft jou ooit in de steek gelaten?",
    "uitleg": "Al zouden mijn vader en moeder mij verlaten, de Heer neemt mij aan.",
    "media": "docs/media/2027-01/2027-01-03-4.mp4",
@@ -1111,7 +1111,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Johannes 16:22",
    "caption": "Is jouw hart vandaag klaar?\n\n\"Mijn hart is bereid, o God! mijn hart is bereid; ik zal zingen, en psalmzingen.\"\nPsalm 57:8\n\nJe hart kan klaar zijn, ook als het leven onrustig is.\n\nWaar is jouw hart vandaag klaar voor?",
    "uitleg": "Mijn hart staat klaar, God. Ik ga voor U zingen.",
    "media": "docs/media/2027-01/2027-01-03-3.mp4",
@@ -1204,7 +1204,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 51:10",
    "caption": "Goedemorgen. Neem dit mee in je dag.\n\n\"Loof den HEERE, mijn ziel, en al wat binnen in mij is, Zijn heiligen Naam.\"\nPsalm 103:1\n\nJe mag God prijzen met alles wat je bent.\n\nWaar wil jouw ziel God voor prijzen?",
    "uitleg": "Prijs God, mijn ziel, en alles wat in mij is.",
    "media": "docs/media/2027-01/2027-01-03-2.mp4",
@@ -1296,7 +1296,7 @@
    "goedgekeurd": null,
    "reeks": null,
    "reeks_label": null,
-   "reserve_ref": null,
+   "reserve_ref": "Psalm 25:6",
    "caption": "Waarvoor ben jij je hele leven dankbaar?\n\n\"Ik zal den HEERE prijzen in mijn leven; ik zal mijn God psalmzingen, terwijl ik nog ben.\"\nPsalm 146:2\n\nDank is een levenshouding.\n\nWaarvoor wil jij God je hele leven danken?",
    "uitleg": "Zolang ik leef, wil ik God prijzen.",
    "media": "docs/media/2027-01/2027-01-03-1.mp4",
@@ -56420,16 +56420,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-30T12:17:24",
-   "soort": "info",
-   "tekst": "2026-12-30-5 ook als story geplaatst"
-  },
-  {
-   "t": "2026-12-30T12:17:24",
-   "soort": "info",
-   "tekst": "2026-12-30-5 online op instagram: Job 12:12"
-  },
-  {
    "t": "2026-12-30T12:17:32",
    "soort": "info",
    "tekst": "2026-12-30-5 online op facebook: Job 12:12"
@@ -56718,6 +56708,16 @@
    "t": "2027-01-01T13:47:08",
    "soort": "info",
    "tekst": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "2027-01-01T14:34:40",
+   "soort": "info",
+   "tekst": "Materiaal-repo niet gekoppeld in deze run (add_repo ontbrak); posts waren al gemaakt door het systeem, muziek vult GitHub Actions aan"
+  },
+  {
+   "t": "2027-01-01T14:34:40",
+   "soort": "info",
+   "tekst": "Dagelijkse run: 10 posts voor 2 en 3 januari gecontroleerd, reserveverzen voor 3 januari ingevuld"
   }
  ],
  "recente_fouten": [],
@@ -56965,7 +56965,7 @@
    "detail": "19 onderdelen gemaakt en gecontroleerd"
   },
   "dagelijks": {
-   "ok": "2026-12-31T14:35",
+   "ok": "2027-01-01T14:34",
    "laatst_ok": true,
    "detail": "10 posts voor MORGEN en OVERMORGEN klaargezet"
   },
