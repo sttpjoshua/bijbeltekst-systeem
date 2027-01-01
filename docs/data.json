@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2027-01-01T20:16",
+ "gegenereerd": "2027-01-01T20:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1964,7 +1964,7 @@
    "ref": "Psalm 34:9",
    "tekst": "Smaakt en ziet, dat de HEERE goed is; welgelukzalig is de man, die op Hem betrouwt.",
    "hook": "Heb jij Gods goedheid al eens geproefd?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "vertrouwen",
@@ -2014,10 +2014,12 @@
    ],
    "thumb": "thumbs/2027-01-01-4.jpg",
    "platformen": [
-    "instagram"
+    "instagram",
+    "facebook"
    ],
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhqQ6lChAQk/"
+    "instagram": "https://www.instagram.com/reel/DhqQ6lChAQk/",
+    "facebook": "https://www.facebook.com/1195860499508538"
    },
    "totaal": {
     "views": 35,
@@ -2083,7 +2085,8 @@
     }
    },
    "pub": {
-    "instagram": "2027-01-01T17:47+01:00"
+    "instagram": "2027-01-01T17:47+01:00",
+    "facebook": "2027-01-01T20:32+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -2096,7 +2099,7 @@
    "ref": "Klaagliederen 5:21",
    "tekst": "HEERE, bekeer ons tot U, zo zullen wij bekeerd zijn; vernieuw onze dagen als van ouds.",
    "hook": "Wat mis jij van vroeger?",
-   "status": "gerenderd",
+   "status": "gepubliceerd",
    "variabelen": {
     "huisstijl": "schaduw_groen",
     "thema": "hoop",
@@ -2146,10 +2149,12 @@
    ],
    "thumb": "thumbs/2027-01-01-3.jpg",
    "platformen": [
-    "facebook"
+    "facebook",
+    "instagram"
    ],
    "links": {
-    "facebook": "https://www.facebook.com/1918029789376033"
+    "facebook": "https://www.facebook.com/1918029789376033",
+    "instagram": "https://www.instagram.com/reel/Dhqj2RQJaZx/"
    },
    "totaal": {
     "views": 0,
@@ -2213,7 +2218,8 @@
     }
    },
    "pub": {
-    "facebook": "2027-01-01T12:18+01:00"
+    "facebook": "2027-01-01T12:18+01:00",
+    "instagram": "2027-01-01T20:33+01:00"
    },
    "gemist": [],
    "nood": false,
@@ -56533,21 +56539,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-30T14:38:59",
-   "soort": "info",
-   "tekst": "Reserveverzen voor 1 jan ingevuld (4 posts; de Nieuwjaarspost heeft geen reserve)"
-  },
-  {
-   "t": "2026-12-30T14:38:59",
-   "soort": "info",
-   "tekst": "Zelfstandig: 10 posts voor 31 dec en 1 jan gecontroleerd, alle gerenderd"
-  },
-  {
-   "t": "2026-12-30T17:48:32",
-   "soort": "info",
-   "tekst": "2026-12-30-4 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-30T17:48:32",
    "soort": "info",
    "tekst": "2026-12-30-4 online op instagram: Jesaja 32:18"
@@ -56831,6 +56822,21 @@
    "t": "2027-01-01T20:16:06",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
+  },
+  {
+   "t": "2027-01-01T20:32:00",
+   "soort": "info",
+   "tekst": "2027-01-01-4 online op facebook: Psalm 34:9"
+  },
+  {
+   "t": "2027-01-01T20:33:16",
+   "soort": "info",
+   "tekst": "2027-01-01-3 ook als story geplaatst"
+  },
+  {
+   "t": "2027-01-01T20:33:16",
+   "soort": "info",
+   "tekst": "2027-01-01-3 online op instagram: Klaagliederen 5:21"
   }
  ],
  "recente_fouten": [],
@@ -57027,9 +57033,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2027-01-01T19:04",
+   "ok": "2027-01-01T20:33",
    "laatst_ok": true,
-   "detail": "Psalm 16:1 geplaatst",
+   "detail": "Klaagliederen 5:21 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -57062,9 +57068,9 @@
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2027-01-01T17:46",
+   "ok": "2027-01-01T20:32",
    "laatst_ok": true,
-   "detail": "Spreuken 3:13 geplaatst",
+   "detail": "Psalm 34:9 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -57452,10 +57458,10 @@
  ],
  "weken": {
   "deze": {
-   "posts": 33,
-   "reach": 3979,
-   "views": 4417,
-   "likes": 162,
+   "posts": 35,
+   "reach": 4010,
+   "views": 4452,
+   "likes": 163,
    "comments": 3,
    "saves": 8,
    "shares": 5
@@ -63921,8 +63927,8 @@
      },
      {
       "optie": "markeren",
-      "online": 15,
-      "gepland": 8,
+      "online": 17,
+      "gepland": 6,
       "n": 114,
       "gem": 1.17,
       "oordeel": "waarschijnlijk beter"
