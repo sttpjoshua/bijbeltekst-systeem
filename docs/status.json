@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:17:20",
+ "updated": "2027-01-02T12:27:51",
  "agents": {
   "verskiezer": {
    "t": "2027-01-02T09:03:45",
@@ -27,8 +27,8 @@
    "state": "done"
   },
   "analist": {
-   "t": "2027-01-01T13:45:30",
-   "task": "Las cijfers van 16 posts",
+   "t": "2027-01-02T12:25:57",
+   "task": "Las cijfers van 18 posts",
    "state": "done"
   },
   "community": {
@@ -40,13 +40,13 @@
  "stats": {
   "posts_today": 0,
   "posts_total": 276,
-  "reach_7d": 3401,
+  "reach_7d": 4046,
   "best_time": "06:30",
   "next_post": "2027-01-02T06:30:00"
  },
  "learned": "Het bereik per reel ligt deze week opvallend gelijk (rond 130), ongeacht tijdslot, stijl of reekspost. Dat wijst erop dat het bereik vooral komt van een vast publiek en niet van losse keuzes. Groei zal eerder uit delen en nieuwe kijkers komen dan uit verder schaven aan de stijl. Nog een vermoeden, geen bewezen conclusie.",
  "platforms": {
-  "instagram": 19071,
+  "instagram": 19725,
   "facebook": 4,
   "youtube": 0,
   "tiktok": 0
@@ -56,6 +56,14 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "12:27",
+   "msg": "Opgeruimd: media van 5 oude posts verwijderd (voorvertoning bewaard)"
+  },
+  {
+   "t": "12:25",
+   "msg": "Statistieken opgehaald voor 18 posts"
+  },
   {
    "t": "12:17",
    "msg": "2027-01-02-4 online op instagram: Psalm 84:6"
@@ -95,14 +103,6 @@
   {
    "t": "20:33",
    "msg": "2027-01-01-3 ook als story geplaatst"
-  },
-  {
-   "t": "20:32",
-   "msg": "2027-01-01-4 online op facebook: Psalm 34:9"
-  },
-  {
-   "t": "20:16",
-   "msg": "Eerste-uurcijfers van 1 posts vastgelegd"
   }
  ],
  "lampen": [
@@ -143,12 +143,11 @@
   }
  ],
  "volgers": {
-  "ig": 70,
+  "ig": 72,
   "fb": 0,
-  "totaal": 70,
-  "week": 6,
+  "totaal": 72,
+  "week": 8,
   "reeks": [
-   49,
    50,
    55,
    61,
@@ -161,14 +160,15 @@
    67,
    68,
    68,
-   70
+   70,
+   72
   ]
  },
  "top_post": {
-  "ref": "1 Thessalonicenzen 5:18",
-  "thumb": "thumbs/2026-12-27-5.jpg",
-  "bereik": 129,
-  "score": 1.79,
+  "ref": "Klaagliederen 3:22-23",
+  "thumb": "thumbs/2027-01-01-1.jpg",
+  "bereik": 139,
+  "score": 1.8,
   "formaat": "video"
  },
  "snel_leren": null
