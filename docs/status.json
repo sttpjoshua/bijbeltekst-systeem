@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:02:49",
+ "updated": "2027-01-02T06:33:03",
  "agents": {
   "verskiezer": {
    "t": "2027-01-01T09:03:54",
@@ -17,8 +17,8 @@
    "state": "done"
   },
   "dispatcher": {
-   "t": "2027-01-01T20:33:16",
-   "task": "Postte Klaagliederen 5:21 op instagram",
+   "t": "2027-01-02T06:33:03",
+   "task": "Postte Psalm 104:34 op facebook",
    "state": "done"
   },
   "controller": {
@@ -38,9 +38,9 @@
   }
  },
  "stats": {
-  "posts_today": 5,
+  "posts_today": 0,
   "posts_total": 276,
-  "reach_7d": 4063,
+  "reach_7d": 3401,
   "best_time": "06:30",
   "next_post": "2027-01-02T06:30:00"
  },
@@ -56,6 +56,18 @@
   "facebook"
  ],
  "log": [
+  {
+   "t": "06:33",
+   "msg": "2027-01-02-5 online op facebook: Psalm 104:34"
+  },
+  {
+   "t": "06:32",
+   "msg": "2027-01-02-1 online op instagram: Psalm 150:6"
+  },
+  {
+   "t": "06:32",
+   "msg": "2027-01-02-1 ook als story geplaatst"
+  },
   {
    "t": "21:46",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
@@ -91,18 +103,6 @@
   {
    "t": "18:46",
    "msg": "Eerste-uurcijfers van 2 posts vastgelegd"
-  },
-  {
-   "t": "17:47",
-   "msg": "2027-01-01-4 online op instagram: Psalm 34:9"
-  },
-  {
-   "t": "17:47",
-   "msg": "2027-01-01-4 ook als story geplaatst"
-  },
-  {
-   "t": "17:46",
-   "msg": "2027-01-01-5 online op facebook: Spreuken 3:13"
   }
  ],
  "lampen": [
@@ -146,7 +146,7 @@
   "ig": 70,
   "fb": 0,
   "totaal": 70,
-  "week": 7,
+  "week": 6,
   "reeks": [
    49,
    50,

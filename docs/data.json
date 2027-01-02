@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2027-01-01T22:02",
+ "gegenereerd": "2027-01-02T06:33",
  "repo": "sttpjoshua/bijbeltekst-systeem",
  "config": {
   "pauze": false,
@@ -1397,8 +1397,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2027-01/2027-01-02-5.mp4"
    ],
    "thumb": "thumbs/2027-01-02-5.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "facebook"
+   ],
+   "links": {
+    "facebook": "https://www.facebook.com/4619944015001256"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1429,11 +1433,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "facebook": "2027-01-02T06:33+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2027-01-02T06:33+01:00"
   },
   {
    "id": "2027-01-02-4",
@@ -1766,8 +1772,12 @@
     "https://sttpjoshua.github.io/bijbeltekst-systeem/media/2027-01/2027-01-02-1.mp4"
    ],
    "thumb": "thumbs/2027-01-02-1.jpg",
-   "platformen": [],
-   "links": {},
+   "platformen": [
+    "instagram"
+   ],
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhrobBXKrdi/"
+   },
    "totaal": {},
    "per_platform": {},
    "score": {},
@@ -1798,11 +1808,13 @@
     "video_uitleg": "vaste regel"
    },
    "momenten": {},
-   "pub": {},
+   "pub": {
+    "instagram": "2027-01-02T06:32+01:00"
+   },
    "gemist": [],
    "nood": false,
    "nieuws": null,
-   "online": null
+   "online": "2027-01-02T06:32+01:00"
   },
   {
    "id": "2027-01-01-5",
@@ -56583,21 +56595,6 @@
  },
  "logboek": [
   {
-   "t": "2026-12-30T19:03:01",
-   "soort": "info",
-   "tekst": "Eerste-uurcijfers van 1 posts vastgelegd"
-  },
-  {
-   "t": "2026-12-30T19:03:09",
-   "soort": "info",
-   "tekst": "2026-12-30-2 online op facebook: Psalm 118:6"
-  },
-  {
-   "t": "2026-12-30T19:04:10",
-   "soort": "info",
-   "tekst": "2026-12-30-1 ook als story geplaatst"
-  },
-  {
    "t": "2026-12-30T19:04:10",
    "soort": "info",
    "tekst": "2026-12-30-1 online op instagram: Psalm 3:4"
@@ -56881,6 +56878,21 @@
    "t": "2027-01-01T21:46:15",
    "soort": "info",
    "tekst": "Eerste-uurcijfers van 2 posts vastgelegd"
+  },
+  {
+   "t": "2027-01-02T06:32:55",
+   "soort": "info",
+   "tekst": "2027-01-02-1 ook als story geplaatst"
+  },
+  {
+   "t": "2027-01-02T06:32:55",
+   "soort": "info",
+   "tekst": "2027-01-02-1 online op instagram: Psalm 150:6"
+  },
+  {
+   "t": "2027-01-02T06:33:03",
+   "soort": "info",
+   "tekst": "2027-01-02-5 online op facebook: Psalm 104:34"
   }
  ],
  "recente_fouten": [],
@@ -57077,9 +57089,9 @@
  ],
  "gezondheid": {
   "instagram": {
-   "ok": "2027-01-01T20:33",
+   "ok": "2027-01-02T06:32",
    "laatst_ok": true,
-   "detail": "Klaagliederen 5:21 geplaatst",
+   "detail": "Psalm 150:6 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "instagram_lezen": {
@@ -57106,15 +57118,15 @@
    "ok": "2026-11-16T13:51"
   },
   "reacties": {
-   "ok": "2027-01-01T22:01",
+   "ok": "2027-01-01T23:01",
    "laatst_ok": true,
    "detail": "0 nieuwe reacties",
    "fout": "2026-12-16T15:01"
   },
   "facebook": {
-   "ok": "2027-01-01T20:32",
+   "ok": "2027-01-02T06:33",
    "laatst_ok": true,
-   "detail": "Psalm 34:9 geplaatst",
+   "detail": "Psalm 104:34 geplaatst",
    "fout": "2026-12-14T06:45"
   },
   "statistieken": {
@@ -57502,21 +57514,21 @@
  ],
  "weken": {
   "deze": {
-   "posts": 35,
-   "reach": 4218,
-   "views": 4703,
-   "likes": 172,
+   "posts": 30,
+   "reach": 3529,
+   "views": 3926,
+   "likes": 141,
    "comments": 3,
-   "saves": 8,
-   "shares": 5
+   "saves": 6,
+   "shares": 4
   },
   "vorige": {
    "posts": 35,
-   "reach": 4738,
-   "views": 5345,
-   "likes": 177,
+   "reach": 4688,
+   "views": 5282,
+   "likes": 191,
    "comments": 0,
-   "saves": 10,
+   "saves": 12,
    "shares": 6
   }
  },
@@ -63278,7 +63290,7 @@
   ],
   "zonder_tekst": 237,
   "mac": {
-   "t": "2027-01-01T17:31+00:00",
+   "t": "2027-01-02T04:17+00:00",
    "model": "Qwen2.5-14B-Instruct-4bit",
    "versie": "5",
    "laatste_ronde": {
@@ -64039,19 +64051,6 @@
    }
   ],
   "komend": [
-   {
-    "id": "2027-01-02-1",
-    "ref": "Psalm 150:6",
-    "datum": "2027-01-02",
-    "tijdslot": "06:30",
-    "tests": [
-     {
-      "dimensie": "reel_stijl",
-      "optie": "markeren",
-      "bron": "test markeren"
-     }
-    ]
-   },
    {
     "id": "2027-01-02-4",
     "ref": "Psalm 84:6",
